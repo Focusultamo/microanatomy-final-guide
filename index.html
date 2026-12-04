@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="th" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Microanatomy Final — High-Yield Master Guide (iPad Reader)</title>
+    <meta
+      name="description"
+      content="Interactive iPad-first PWA study atlas for Year 2 Microanatomy Final (DTAN212 Tissues + DTAN203 Organs + @DTMU58 Lectures) with KaTeX, Mermaid diagrams, Slide Carousels, and YouTube Timestamp Player."
+    />
+
+    <!-- PWA & iPadOS Standalone Support -->
+    <link rel="manifest" href="./manifest.json" />
+    <meta name="theme-color" content="#0F5C6E" id="meta-theme-color" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="MicroAnat Y2" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+
+    <!-- Editorial Thai + Code Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <!-- Reading Progress Bar -->
+      <div class="progress-track" aria-hidden="true">
+        <div id="reading-progress" class="progress-fill"></div>
+      </div>
+
+      <!-- Sticky Reader Header -->
+      <header id="top-header" class="top-header">
+        <div class="header-left">
+          <button
+            id="btn-toggle-sidebar"
+            class="icon-btn"
+            type="button"
+            aria-label="Toggle navigation sidebar"
+            aria-expanded="true"
+            title="พับ/เปิดเมนูสารบัญ (⌘\)"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <path d="M9 3v18" />
+            </svg>
+          </button>
+
+          <button id="btn-home-doc" class="brand-chip" type="button" title="กลับหน้า Master Guide">
+            <span class="brand-monogram">MA</span>
+            <span class="brand-meta">
+              <span class="brand-course">DTAN212 + DTAN203</span>
+              <span id="active-doc-title" class="active-doc-title">Master High-Yield Guide</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="header-actions">
+          <button
+            id="btn-open-search"
+            class="action-pill"
+            type="button"
+            aria-label="Search headings and concepts"
+            title="ค้นหาหัวข้อและศัพท์ Microanatomy (⌘K)"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <span class="action-label">ค้นหา</span>
+            <kbd class="kbd-hint">⌘K</kbd>
+          </button>
+
+          <div class="font-controls" role="group" aria-label="Adjust reading font size">
+            <button id="btn-font-dec" class="icon-btn compact" type="button" aria-label="Decrease font size" title="ลดขนาดตัวอักษร">A-</button>
+            <button id="btn-font-inc" class="icon-btn compact" type="button" aria-label="Increase font size" title="เพิ่มขนาดตัวอักษร">A+</button>
+          </div>
+
+          <button
+            id="btn-theme-toggle"
+            class="icon-btn"
+            type="button"
+            aria-label="Toggle Light or Dark mode"
+            title="สลับ Light / Dark Mode"
+          >
+            <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+
+          <button
+            id="btn-pwa-help"
+            class="icon-btn"
+            type="button"
+            aria-label="iPad PWA install guide"
+            title="วิธีเพิ่มลงหน้าจอโฮมบน iPad"
+          >
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="2" width="16" height="20" rx="2" />
+              <path d="M12 18h.01" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Workspace Body: Sidebar + Main Reader -->
+      <div class="workspace-body">
+        <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+        <aside id="sidebar" class="sidebar" aria-label="Document Navigation and Table of Contents">
+          <div class="sidebar-tabs" role="tablist">
+            <button id="tab-toc" class="sidebar-tab is-active" type="button" role="tab" aria-selected="true" data-tab="toc">
+              สารบัญหน้านี้
+            </button>
+            <button id="tab-library" class="sidebar-tab" type="button" role="tab" aria-selected="false" data-tab="library">
+              คลังสรุป (22)
+            </button>
+          </div>
+
+          <div id="panel-toc" class="sidebar-panel is-active" role="tabpanel" aria-labelledby="tab-toc">
+            <div class="toc-doc-banner">
+              <span id="toc-doc-badge" class="doc-badge">MAIN</span>
+              <span id="toc-doc-name" class="toc-doc-name">Master Guide</span>
+            </div>
+            <nav id="toc-list" class="toc-list" aria-label="On-page headings"></nav>
+          </div>
+
+          <div id="panel-library" class="sidebar-panel" role="tabpanel" aria-labelledby="tab-library">
+            <div class="library-filter-wrap">
+              <input
+                id="library-filter"
+                class="library-filter"
+                type="search"
+                placeholder="กรองชื่อบทหรือหัวข้อ..."
+                aria-label="Filter library documents"
+              />
+            </div>
+            <nav id="library-list" class="library-list" aria-label="All study chapters"></nav>
+          </div>
+        </aside>
+
+        <main id="reader-main" class="reader-main" tabindex="-1">
+          <!-- Markdown Document View -->
+          <div id="reader-container" class="reader-container">
+            <div id="doc-loading" class="doc-loading" hidden>กำลังโหลดเนื้อหาสรุป...</div>
+            <article id="markdown-content" class="prose"></article>
+
+            <nav id="chapter-pager" class="chapter-pager" aria-label="Chapter navigation">
+              <button id="btn-prev-doc" class="pager-btn" type="button" hidden></button>
+              <button id="btn-next-doc" class="pager-btn pager-next" type="button" hidden></button>
+            </nav>
+          </div>
+
+          <!-- Embedded Graphify Interactive Graph View -->
+          <div id="graph-view-container" class="graph-view-container" hidden>
+            <div class="graph-view-toolbar">
+              <div class="graph-view-info">
+                <strong>Graphify Knowledge Graph (1,180 Nodes · 2,143 Edges · 42 Communities)</strong>
+                <span>คลิกที่โหนด ค้นหาคำสำคัญ หรือซูมดูจุดเชื่อมข้ามบท</span>
+              </div>
+              <div class="graph-view-actions">
+                <a class="btn-secondary" href="./content/graphify/graph.html" target="_blank" rel="noopener">เปิดเต็มหน้าต่าง ↗</a>
+                <button id="btn-back-from-graph" class="btn-primary" type="button">กลับหน้าบทความ</button>
+              </div>
+            </div>
+            <iframe
+              id="graph-iframe"
+              class="graph-iframe"
+              title="Graphify Microanatomy Knowledge Graph"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </main>
+      </div>
+
+      <!-- Floating YouTube Timestamp Player Drawer -->
+      <section
+        id="yt-player-modal"
+        class="yt-modal"
+        role="dialog"
+        aria-modal="false"
+        aria-labelledby="yt-modal-title"
+        hidden
+      >
+        <div class="yt-modal-header">
+          <div class="yt-modal-title-wrap">
+            <span class="yt-live-tag">@DTMU58 Lecture</span>
+            <h2 id="yt-modal-title" class="yt-modal-title">Video Clip</h2>
+            <span id="yt-modal-time" class="yt-modal-time">00:00</span>
+          </div>
+          <div class="yt-modal-controls">
+            <button id="btn-yt-rewind" class="yt-ctrl-btn" type="button" title="ย้อนหลัง 10 วินาที">-10s</button>
+            <button id="btn-yt-forward" class="yt-ctrl-btn" type="button" title="เดินหน้า 10 วินาที">+10s</button>
+            <a id="yt-external-link" class="yt-ext-link" href="#" target="_blank" rel="noopener">เปิดใน YouTube ↗</a>
+            <button id="btn-yt-close" class="icon-btn compact" type="button" aria-label="Close video player">✕</button>
+          </div>
+        </div>
+        <div class="yt-aspect">
+          <iframe
+            id="yt-iframe"
+            src=""
+            title="DTMU58 YouTube Lecture Timestamp Player"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
+
+      <!-- Image & Mermaid Zoom Lightbox -->
+      <div id="image-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Zoomed diagram viewer" hidden>
+        <div class="lightbox-bar">
+          <span id="lightbox-caption" class="lightbox-caption"></span>
+          <button id="btn-lightbox-close" class="lightbox-close" type="button" aria-label="Close zoom view">✕ ปิด</button>
+        </div>
+        <div id="lightbox-stage" class="lightbox-stage"></div>
+      </div>
+
+      <!-- Quick Global Search Modal -->
+      <div id="search-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="search-modal-title" hidden>
+        <div class="modal-card search-card">
+          <div class="search-input-row">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <h2 id="search-modal-title" class="sr-only">Search Microanatomy summaries and Knowledge Graph</h2>
+            <input
+              id="global-search-input"
+              class="global-search-input"
+              type="search"
+              placeholder="พิมพ์คำค้นหา เช่น Zone 3, Vagina, Littoral cell, Sarcomere, Purkinje..."
+              autocomplete="off"
+            />
+            <button id="btn-search-close" class="icon-btn compact" type="button" aria-label="Close search">ESC</button>
+          </div>
+          <div id="global-search-results" class="global-search-results"></div>
+        </div>
+      </div>
+
+      <!-- iPad PWA Install Help Modal -->
+      <div id="pwa-help-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="pwa-modal-title" hidden>
+        <div class="modal-card pwa-card">
+          <div class="modal-head">
+            <h2 id="pwa-modal-title">ติดตั้งเป็นแอปอ่านบน iPad (PWA Standalone)</h2>
+            <button id="btn-pwa-close" class="icon-btn compact" type="button" aria-label="Close guide">✕</button>
+          </div>
+          <div class="pwa-body">
+            <p>
+              เว็บนี้ติดตั้ง <code>manifest.json</code> (<code>"display": "standalone"</code>), iOS meta tags และ Service Worker (<code>sw.js</code>) พร้อมใช้งานเป็นแอปเต็มหน้าจอบน iPadOS แล้วครับ
+            </p>
+            <ol>
+              <li>เปิดหน้านี้ด้วย <strong>Safari</strong> บน iPad</li>
+              <li>แตะปุ่ม <strong>Share</strong> (ไอคอนสี่เหลี่ยมมีลูกศรชี้ขึ้นด้านบนขวา)</li>
+              <li>เลือก <strong>Add to Home Screen (เพิ่มไปยังหน้าจอโฮม)</strong> แล้วกด <strong>Add</strong></li>
+              <li>เปิดจากไอคอน <strong>MicroAnat Y2</strong> บนหน้าจอโฮมเพื่ออ่านแบบเต็มจอไม่มีแถบ URL และใช้งานออฟไลน์ได้หลังโหลดบทแล้ว</li>
+            </ol>
+            <div class="pwa-status-box">
+              <span><strong>Service Worker:</strong> <span id="sw-status-text">กำลังตรวจสอบ...</span></span>
+              <span><strong>Display Mode:</strong> <span id="display-mode-text">Browser Tab</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
