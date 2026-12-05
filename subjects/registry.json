@@ -1,0 +1,2575 @@
+{
+  "generatedAt": "2026-12-05T20:25:56.738Z",
+  "platform": {
+    "title": "High-Yield Summary",
+    "subtitle": "คลังสรุปเตรียมสอบเชิงลึกทุกวิชา — อ่านง่ายบน iPad พร้อม KaTeX, Mermaid, Slides & Knowledge Graph"
+  },
+  "totals": {
+    "subjects": 1,
+    "docs": 22,
+    "images": 107
+  },
+  "subjects": [
+    {
+      "slug": "microanatomy",
+      "code": "DTAN212 + DTAN203",
+      "monogram": "MA",
+      "title": "Microanatomy Year 2 Final",
+      "subtitle": "Tissues Final + Organs Final + @DTMU58 Live Lectures + Labfinal 94p",
+      "description": "สรุปเชิงลึก Microanatomy ปี 2 ปลายภาค ครบ 14 บท (Bone, Blood, Hemopoiesis, Muscle, Nerve, GI, Liver/Pancreas, Urinary, Female/Male Repro, Special Senses, Endocrine), คำพูดเน้นจากคลิปสอนสด 6 คลิป, Lab Spotter & ข้อสอบจำลอง 155+ ข้อ พร้อม Graphify Knowledge Graph",
+      "year": "Year 2",
+      "term": "Final",
+      "accentHue": 192,
+      "tags": [
+        "DTAN212",
+        "DTAN203",
+        "Histology",
+        "Lab Spotter",
+        "@DTMU58"
+      ],
+      "defaultDoc": "master-guide",
+      "hasGraph": true,
+      "graphHtmlPath": "./subjects/microanatomy/graphify/graph.html",
+      "graphJsonPath": "./subjects/microanatomy/graphify/graph.json",
+      "quickLinks": [
+        {
+          "label": "Master Guide",
+          "docId": "master-guide"
+        },
+        {
+          "label": "DTAN212 Mock 25 Q",
+          "docId": "dtan212-06_DTAN212_Lab_Spotter_and_Mock_Exam"
+        },
+        {
+          "label": "DTAN203 Labfinal 94p",
+          "docId": "dtan203-15_DTAN203_Lab_Final_Spotter_and_Mock_Exam"
+        },
+        {
+          "label": "Knowledge Graph",
+          "docId": "graph-viewer"
+        }
+      ],
+      "youtubeTitles": {
+        "iOqNTppesuU": "Bone Tissue (2) [06/10/69] — @DTMU58",
+        "ELpIWtdwOnY": "Blood Corpuscles [15/10/69] — @DTMU58",
+        "asQR-8WuNM4": "Hemopoietic Tissue [29/10/69] — @DTMU58",
+        "LgqG1MQAXa8": "Muscle Tissue [04/11/69] — @DTMU58",
+        "zZE2nelugP8": "Nervous Tissue Part 1 [11/11/69] — @DTMU58",
+        "DIKNBTYDWRA": "Nervous Tissue Part 2 [13/11/69] — @DTMU58"
+      },
+      "stats": {
+        "docs": 22,
+        "images": 107,
+        "words": 107825
+      },
+      "docs": [
+        {
+          "id": "master-guide",
+          "title": "Microanatomy Year 2 Final — High-Yield Master Study Guide (DTAN212 + DTAN203)",
+          "shortTitle": "Master Guide (หน้าหลักวิชา)",
+          "group": "Core Overview",
+          "badge": "MAIN",
+          "order": 1,
+          "path": "./subjects/microanatomy/master-guide.md",
+          "relPath": "master-guide.md",
+          "words": 1392,
+          "headings": [
+            {
+              "level": 1,
+              "text": "Microanatomy Year 2 Final — High-Yield Master Study Guide (DTAN212 + DTAN203)"
+            },
+            {
+              "level": 2,
+              "text": "1. แผนที่สรุป High-Yield ทั้ง 14 ไฟล์ + ถอดเทป YouTube (Study Roadmap)"
+            },
+            {
+              "level": 3,
+              "text": "ลิงก์เปิดอ่านสรุปแยกรายบท (DTAN212 Tissues Final + คำพูดอาจารย์ @DTMU58)"
+            },
+            {
+              "level": 3,
+              "text": "ลิงก์เปิดอ่านสรุปแยกรายบท (DTAN203 Organs Final + Labfinal)"
+            },
+            {
+              "level": 2,
+              "text": "2. คลังภาพสไลด์จุดตัดข้อสอบที่ออกบ่อย (High-Yield Slide & Diagram Carousel)"
+            },
+            {
+              "level": 2,
+              "text": "3. ตารางแยกคู่สไลด์และจุดหลอกที่ออกสอบซ้ำทุกปี (Top Cross-Course Exam Traps)"
+            },
+            {
+              "level": 2,
+              "text": "4. สรุปคำใบ้ข้อสอบและจุดเน้นจากคลิปสอนสดอาจารย์ (@DTMU58 DTAN212 Final Playlist)"
+            },
+            {
+              "level": 2,
+              "text": "5. ค้นหาสรุปประหยัด Credit ด้วย Graphify Knowledge Graph"
+            }
+          ]
+        },
+        {
+          "id": "master-index",
+          "title": "Y2 Microanatomy Final — Master High-Yield Index & Source Directory (DTAN212 + DTAN203)",
+          "shortTitle": "สารบัญกลาง & แหล่งอ้างอิง",
+          "group": "Core Overview",
+          "badge": "INDEX",
+          "order": 2,
+          "path": "./subjects/microanatomy/README_MASTER_INDEX.md",
+          "relPath": "README_MASTER_INDEX.md",
+          "words": 3349,
+          "headings": [
+            {
+              "level": 1,
+              "text": "Y2 Microanatomy Final — Master High-Yield Index & Source Directory (DTAN212 + DTAN203)"
+            },
+            {
+              "level": 2,
+              "text": "1. สารบัญไฟล์สรุป High-Yield รายบท (14 ไฟล์ครบ 100%) + ไฟล์ถอดเทป YouTube (5 ไฟล์)"
+            },
+            {
+              "level": 3,
+              "text": "Part A: DTAN212 Fundamental of Human Microanatomy (Tissues Final + YouTube @DTMU58 Integrated)"
+            },
+            {
+              "level": 3,
+              "text": "Part B: DTAN203 Principle of Microanatomy of Organs (Organs Final + Labfinal)"
+            },
+            {
+              "level": 2,
+              "text": "2. แผนผังภาพรวมระบบเนื้อเยื่อและอวัยวะ (Cross-Course Master Architecture)"
+            },
+            {
+              "level": 2,
+              "text": "3. ตารางสรุปข้ามบทระดับ Master (Cross-Course Rapid-Review Cheat Tables)"
+            },
+            {
+              "level": 3,
+              "text": "3.1 ตารางเทคนิคการย้อมสีพิเศษและการเตรียมสไลด์ (Special Stains & Preparations Master Table)"
+            },
+            {
+              "level": 3,
+              "text": "3.2 ตารางเยื่อบุผิว (Epithelial Lining) และตัวบ่งชี้จำเพาะข้ามระบบ (Epithelial & Cell-Marker Master Table)"
+            },
+            {
+              "level": 3,
+              "text": "3.3 ตารางแยกสไลด์หน้าตาคล้ายกัน (Master Look-Alike Differential Matrix)"
+            },
+            {
+              "level": 3,
+              "text": "3.4 ตารางแกนควบคุมฮอร์โมน กลไกแคลเซียม และสัญญาณประสาท-กล้ามเนื้อ (Signaling & Endocrine Axis Master Table)"
+            },
+            {
+              "level": 2,
+              "text": "4. ดัชนีไฟล์ต้นฉบับที่ดาวน์โหลดจาก Google Drive (raw_sources/ — 53 ไฟล์)"
+            },
+            {
+              "level": 3,
+              "text": "4.1 DTAN212 Fundamental of Human Microanatomy (raw_sources/dtan212_tissues_final/)"
+            },
+            {
+              "level": 3,
+              "text": "4.2 DTAN203 Principle of Microanatomy of Organs (raw_sources/dtan203_organs_final/)"
+            },
+            {
+              "level": 3,
+              "text": "4.3 ไฟล์ถอดคำบรรยายสดอาจารย์ YouTube @DTMU58 (youtube_transcripts_dtan212/ — 6 คลิปปลายภาค)"
+            },
+            {
+              "level": 2,
+              "text": "5. ค้นหาสรุปประหยัด Credit ด้วย Graphify Knowledge Graph (graphify-out/)"
+            }
+          ]
+        },
+        {
+          "id": "dtan212-01_Bone_Tissue_and_Ossification",
+          "title": "สรุปเข้มพิชิต Final DTAN212: Bone Tissue and Ossification (เนื้อเยื่อกระดูกและการสร้างกระดูก)",
+          "shortTitle": "Bone Tissue & Ossification",
+          "group": "DTAN212 Tissues Final",
+          "badge": "01",
+          "order": 1,
+          "path": "./subjects/microanatomy/summaries_dtan212_tissues/01_Bone_Tissue_and_Ossification.md",
+          "relPath": "summaries_dtan212_tissues/01_Bone_Tissue_and_Ossification.md",
+          "words": 7554,
+          "headings": [
+            {
+              "level": 1,
+              "text": "สรุปเข้มพิชิต Final DTAN212: Bone Tissue and Ossification (เนื้อเยื่อกระดูกและการสร้างกระดูก)"
+            },
+            {
+              "level": 2,
+              "text": "1. Exam Blueprint & High-Yield Overview (พิมพ์เขียวข้อสอบและจุดออกซ้ำ)"
+            },
+            {
+              "level": 2,
+              "text": "2. Deep Mechanism & Histological Structure (เจาะลึกโครงสร้างและกลไกทางจุลกายวิภาค)"
+            },
+            {
+              "level": 3,
+              "text": "2.1 Bone Extracellular Matrix (ECM): องค์ประกอบและบทบาททางชีวกลศาสตร์"
+            },
+            {
+              "level": 3,
+              "text": "2.2 Macroscopic & Microscopic Organization of Bone"
+            },
+            {
+              "level": 3,
+              "text": "2.3 Periosteum, Endosteum, Sharpey's Fibers และ Bone Marrow"
+            },
+            {
+              "level": 3,
+              "text": "2.4 Bone Cells ทั้ง 4 ชนิด: สายกำเนิด (Dual Lineage), สัณฐานวิทยา และกลไกระดับโมเลกุล"
+            },
+            {
+              "level": 3,
+              "text": "2.5 Ground Section vs Decalcified Section (การเตรียมสไลด์กระดูก)"
+            },
+            {
+              "level": 3,
+              "text": "2.6 Bone Formation / Ossification (การสร้างกระดูกทั้ง 2 รูปแบบ)"
+            },
+            {
+              "level": 3,
+              "text": "2.7 Bone Growth, Modeling, Remodeling, Hormones & Clinical Correlations"
+            },
+            {
+              "level": 2,
+              "text": "3. Visual & Diagram Walkthrough (อธิบายภาพสไลด์จริงและแผนภาพทีละจุด)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 1: Macroscopic Compact vs Spongy Bone (ch01_compact_vs_spongy_bone.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 2: รูปแบบทั้ง 3 ของ Lamellae ใน Mature Compact Bone (ch01_lamellar_osteon_patterns.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 3: Ground Section Cross-Section vs Longitudinal Section (ch01_ground_section_osteon.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 4: เปรียบเทียบ Ground Section vs Decalcified Section ระดับ Osteon (ch01_decalcified_haversian_system.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 5: Dual Lineages ของเซลล์กระดูก (ch01_bone_cell_lineages.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 6: โครงสร้าง Polarized Osteoclast และ Howship's Lacuna (ch01_osteoclast_howship_lacuna.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 7: ขั้นตอน Intramembranous Bone Formation (ch01_intramembranous_ossification.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 8: 5 Zones ของ Endochondral (Intracartilaginous) Ossification (ch01_endochondral_ossification_5zones.png)"
+            },
+            {
+              "level": 3,
+              "text": "แผนภาพ Mermaid 1: สายกำเนิดและการทำงานประสานกันของเซลล์กระดูก (Dual Lineages & Coupling)"
+            },
+            {
+              "level": 3,
+              "text": "แผนภาพ Mermaid 2: เปรียบเทียบการสร้างกระดูกทั้ง 2 แบบและการเติบโตของ Long Bone"
+            },
+            {
+              "level": 2,
+              "text": "4. High-Yield Comparison Tables & Exam Traps (ตารางเปรียบเทียบและกับดักข้อสอบ)"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 1: เปรียบเทียบ Bone Cells ทั้ง 4 ชนิด (Must-Know!)"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 2: Ground Section vs Decalcified Section (ออก Lab โต๊ะกลางทุกปี!)"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 3: Woven (Immature) Bone vs Mature Compact vs Mature Spongy Bone"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 4: Intramembranous vs Intracartilaginous (Endochondral) Ossification"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 5: Red Bone Marrow vs Yellow Bone Marrow"
+            },
+            {
+              "level": 2,
+              "text": "🎙️ เจาะลึกคำพูดและจุดเน้นจากคลิปสอนสดอาจารย์ DTMU58 (Live Lecture Verbal Highlights & Exam Clues)"
+            },
+            {
+              "level": 2,
+              "text": "5. Targeted Mock Questions & Full Distractor Analysis (ข้อสอบจำลองแนว DTMU ขสก.)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 1 (ระดับ 2nd-Order: Bone Matrix & Osteoblast Function)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 2 (ระดับ 3rd-Order: Ground Section vs Decalcified Section & Lamellar Patterns)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 3 (ระดับ 2nd-Order: Endochondral Ossification & 5 Zones of Epiphyseal Plate)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 4 (ระดับ 3rd-Order: Sharpey's Fibers, Periosteum & Osteogenic Potential)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 5 (ระดับ 3rd-Order: Osteoclast Ultrastructure & Genetic Disorder — Osteopetrosis)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 6 (ระดับ 3rd-Order: Clinical Integration — Orthodontic Tooth Movement & Bone Remodeling)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 7 (ระดับ 2nd-Order: Intramembranous vs Endochondral Ossification & Bone Collar)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 8 (ระดับ 3rd-Order: Systemic Calcium Homeostasis, Bone Marrow & Metabolic Disease)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 9 [เก็งจากคำพูดอาจารย์ในคลิป 05:52–08:59] (ระดับ 3rd-Order: Dental Clinical — Hand-Wrist X-Ray & TMJ Cartilage)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 10 [เก็งจากคำพูดอาจารย์ในคลิป 12:40–15:08 & 34:41–39:45] (ระดับ 2nd-Order: Woven vs Mature & Modeling vs Remodeling)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 11 [เก็งจากคำพูดอาจารย์ในคลิป 41:51 & 48:53–50:17] (ระดับ 2nd-Order: Lab Microscope — Bone vs Cartilage & Blasts vs Clasts)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 12 [เก็งจากคำพูดอาจารย์ในคลิป 19:34–23:38 & 44:06–46:23] (ระดับ 3rd-Order: 2-Toned Spicules & Mandatory Osteon Components)"
+            }
+          ]
+        },
+        {
+          "id": "dtan212-02_Blood_Corpuscles",
+          "title": "สรุปเข้มพิชิต Final DTAN212: Blood Corpuscles (เม็ดเลือด เกล็ดเลือด และพลาสมา)",
+          "shortTitle": "Blood Corpuscles",
+          "group": "DTAN212 Tissues Final",
+          "badge": "02",
+          "order": 2,
+          "path": "./subjects/microanatomy/summaries_dtan212_tissues/02_Blood_Corpuscles.md",
+          "relPath": "summaries_dtan212_tissues/02_Blood_Corpuscles.md",
+          "words": 7093,
+          "headings": [
+            {
+              "level": 1,
+              "text": "สรุปเข้มพิชิต Final DTAN212: Blood Corpuscles (เม็ดเลือด เกล็ดเลือด และพลาสมา)"
+            },
+            {
+              "level": 2,
+              "text": "1. Exam Blueprint & High-Yield Overview (พิมพ์เขียวข้อสอบและจุดออกซ้ำ)"
+            },
+            {
+              "level": 2,
+              "text": "2. Deep Mechanism & Histological Structure (เจาะลึกโครงสร้างและกลไกทางจุลกายวิภาค)"
+            },
+            {
+              "level": 3,
+              "text": "2.1 Blood Plasma, Serum และ Lymph (การแยกของเหลวทั้ง 3 ชนิด)"
+            },
+            {
+              "level": 3,
+              "text": "2.2 Peripheral Blood Smear & Romanowsky Staining (สไลด์สเมียร์เลือดและสีที่ใช้ย้อม)"
+            },
+            {
+              "level": 3,
+              "text": "2.3 Erythrocytes (Red Blood Cells / เม็ดเลือดแดง)"
+            },
+            {
+              "level": 3,
+              "text": "2.4 Platelets / Thrombocytes (เกล็ดเลือด)"
+            },
+            {
+              "level": 3,
+              "text": "2.5 Leukocytes (White Blood Cells / เม็ดเลือดขาว)"
+            },
+            {
+              "level": 3,
+              "text": "2.6 Lifespan & Disposal of All Blood Cells (อายุขัยและการกำจัดเม็ดเลือด)"
+            },
+            {
+              "level": 2,
+              "text": "3. Visual & Diagram Walkthrough (อธิบายภาพสไลด์จริงและแผนภาพทีละจุด)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 1: Neutrophils — โครงสร้างและลักษณะบนสไลด์ (ch02_neutrophil_morphology.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 2: Eosinophils — LM & EM Ultrastructure (ch02_eosinophil_morphology.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 3: Basophils — LM & EM Ultrastructure (ch02_basophil_morphology.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 4: Small vs Large Lymphocytes (ch02_lymphocyte_morphology.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 5: Monocytes & Monocyte-to-Macrophage Progression (ch02_monocyte_morphology.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 6: ความผิดปกติของรูปร่างเม็ดเลือดแดง — Poikilocytosis (ch02_rbc_poikilocytosis_shapes.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 7: พฤติกรรมของ RBC ในสารละลาย Isotonic, Hypotonic และ Hypertonic (ch02_rbc_osmotic_tonicity.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 8: โครงสร้างเกล็ดเลือด — Hyalomere vs Granulomere (ch02_platelets_granulomere_hyalomere.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 9: โซนทั้ง 3 บน Blood Smear และตัวอย่างเม็ดเลือด (ch02_wbc_smear_comparison.png)"
+            },
+            {
+              "level": 3,
+              "text": "แผนภาพ Mermaid 1: องค์ประกอบของเลือด กลไกการแข็งตัว และความต่างระหว่าง Plasma – Serum – Lymph"
+            },
+            {
+              "level": 3,
+              "text": "แผนภาพ Mermaid 2: การจำแนก Leukocytes, ต้นกำเนิด Granules และปลายทางในเนื้อเยื่อ"
+            },
+            {
+              "level": 2,
+              "text": "4. High-Yield Comparison Tables & Exam Traps (ตารางเปรียบเทียบและกับดักข้อสอบ)"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 1: เปรียบเทียบ White Blood Cells ทั้ง 5 ชนิด (Complete Differential Cheat Sheet)"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 2: เปรียบเทียบ Basophil vs Mast Cell (คู่แฝดที่มักออกหลอก)"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 3: เปรียบเทียบ Plasma vs Serum vs Lymph"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 4: คำศัพท์ความผิดปกติของ RBC และ Osmotic Tonicity"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 5: ชื่อเรียก Macrophages ตามเนื้อเยื่อต่างๆ (Mononuclear Phagocyte System)"
+            },
+            {
+              "level": 2,
+              "text": "🎙️ เจาะลึกคำพูดและจุดเน้นจากคลิปสอนสดอาจารย์ DTMU58 (Live Lecture Verbal Highlights & Exam Clues)"
+            },
+            {
+              "level": 2,
+              "text": "5. Targeted Mock Questions & Full Distractor Analysis (ข้อสอบจำลองแนว DTMU ขสก.)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 1 (ระดับ 3rd-Order: Clinical Case — Parasitic Infection, Isotonic Fluid & WBC Function)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 2 (ระดับ 2nd-Order: Plasma vs Serum vs Lymph & Plasma Proteins)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 3 (ระดับ 2nd-Order: Erythrocytes, Reticulocytes, Cytoskeleton & Disposal)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 4 (ระดับ 3rd-Order: Blood Smear Lab Spotter — Granules, Barr Body & Motility)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 5 (ระดับ 3rd-Order: Basophil vs Mast Cell & Agranulocytes)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 6 (ระดับ 3rd-Order: Platelets Zones, Hemostasis & Dental Aspirin Management)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 7 (ระดับ 2nd-Order: RBC Osmotic Behavior, Rouleaux & Agglutination)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 8 (ระดับ 3rd-Order: Granule Origin, Blood Cell Counts & Leukocyte Lifespan Integration)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 9 [เก็งจากคำพูดอาจารย์ในคลิป 16:23–17:05 & 22:54–25:50] (ระดับ 3rd-Order: Neutrophil Tertiary Granule, Basophil Motility & Lymphocyte Viral Response)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 10 [เก็งจากคำพูดอาจารย์ในคลิป 48:30–53:47] (ระดับ 2nd-Order: Lab Blood Smear Zone Selection & Differential Count Protocol)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 11 [เก็งจากคำพูดอาจารย์ในคลิป 36:20–39:20] (ระดับ 2nd-Order: Rouleaux vs Agglutination & Thrombopoiesis Clinical)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 12 [เก็งจากคำพูดอาจารย์ในคลิป 44:30–46:20 & 18:26] (ระดับ 3rd-Order: RBC Recycling Fate, Plasma Proteins & Sex Prediction)"
+            }
+          ]
+        },
+        {
+          "id": "dtan212-03_Hemopoiesis_and_Bone_Marrow",
+          "title": "บทที่ 3: การสร้างเม็ดเลือดและไขกระดูก (Hemopoiesis and Bone Marrow) — DTAN212 High-Yield Summary",
+          "shortTitle": "Hemopoiesis & Bone Marrow",
+          "group": "DTAN212 Tissues Final",
+          "badge": "03",
+          "order": 3,
+          "path": "./subjects/microanatomy/summaries_dtan212_tissues/03_Hemopoiesis_and_Bone_Marrow.md",
+          "relPath": "summaries_dtan212_tissues/03_Hemopoiesis_and_Bone_Marrow.md",
+          "words": 5883,
+          "headings": [
+            {
+              "level": 1,
+              "text": "บทที่ 3: การสร้างเม็ดเลือดและไขกระดูก (Hemopoiesis and Bone Marrow) — DTAN212 High-Yield Summary"
+            },
+            {
+              "level": 2,
+              "text": "1. Exam Blueprint & High-Yield Overview"
+            },
+            {
+              "level": 2,
+              "text": "2. Deep Mechanism & Histological Structure"
+            },
+            {
+              "level": 3,
+              "text": "2.1 ทฤษฎีการกำเนิดเม็ดเลือด (Theories of Hemopoiesis) และอวัยวะที่สร้างเม็ดเลือด"
+            },
+            {
+              "level": 3,
+              "text": "2.2 โครงสร้างจุลกายวิภาคของ Myeloid Tissue (Bone Marrow Stroma & Niche)"
+            },
+            {
+              "level": 3,
+              "text": "2.3 ลำดับขั้น Stem Cell & Progenitor Hierarchy (HSC → CMP / CLP → CFU)"
+            },
+            {
+              "level": 3,
+              "text": "2.4 การสร้างเม็ดเลือดแดง (Erythropoiesis)"
+            },
+            {
+              "level": 3,
+              "text": "2.5 การสร้างเม็ดเลือดขาวชนิดมีแกรนูล (Granulopoiesis)"
+            },
+            {
+              "level": 3,
+              "text": "2.6 การสร้างเกล็ดเลือด (Thrombopoiesis / Megakaryocytopoiesis)"
+            },
+            {
+              "level": 3,
+              "text": "2.7 การสร้างเม็ดเลือดขาวชนิดไม่มีแกรนูล (Monocytopoiesis & Lymphopoiesis)"
+            },
+            {
+              "level": 2,
+              "text": "3. Visual & Diagram Walkthrough (เจาะลึกภาพจริงและแผนภาพกลไก)"
+            },
+            {
+              "level": 3,
+              "text": "3.1 แผนภาพสายการพัฒนาเม็ดเลือดทั้งหมด (Unitarian Hemopoiesis Lineage Map)"
+            },
+            {
+              "level": 3,
+              "text": "3.2 ภาพสไลด์ทฤษฎีและ Hemocytoblast (ch03_hemocytoblast_lineage_tree.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.3 ภาพสไลด์ Polychromatophilic Erythroblast (ch03_erythropoiesis_stages.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.4 ภาพสไลด์ Erythroblast Enucleation (ch03_erythroblast_enucleation.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.5 แผนภาพกลไกการสร้างฮีโมโกลบิน การขับนิวเคลียส และการควบคุมด้วย EPO"
+            },
+            {
+              "level": 3,
+              "text": "3.6 ภาพสไลด์การพัฒนาสาย Granulocyte (ch03_granulopoiesis_stages.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.7 ภาพสไลด์ Megakaryocyte และ Demarcation Membrane (ch03_megakaryocyte_demarcation.png)"
+            },
+            {
+              "level": 2,
+              "text": "4. High-Yield Comparison Tables & Exam Traps"
+            },
+            {
+              "level": 3,
+              "text": "4.1 ตารางเปรียบเทียบแนวโน้มและจุดตัดของ Erythropoiesis vs Granulopoiesis"
+            },
+            {
+              "level": 3,
+              "text": "4.2 ตารางเปรียบเทียบภาวะผิดปกติของเม็ดเลือดและไขกระดูกที่ออกสอบบ่อย"
+            },
+            {
+              "level": 3,
+              "text": "4.3 กับดักข้อสอบ DTMU (Exam Traps — ห้ามพลาด!)"
+            },
+            {
+              "level": 2,
+              "text": "🎙️ เจาะลึกคำพูดและจุดเน้นจากคลิปสอนสดอาจารย์ DTMU58 (Live Lecture Verbal Highlights & Exam Clues)"
+            },
+            {
+              "level": 2,
+              "text": "5. Targeted Mock Questions & Full Distractor Analysis (11 ข้อแนว DTMU Final + เก็งจากคลิปสอนสด)"
+            },
+            {
+              "level": 3,
+              "text": "คำถาม (Questions)"
+            },
+            {
+              "level": 3,
+              "text": "เฉลยละเอียดและวิเคราะห์ตัวเลือก (Answer Key & Distractor Analysis)"
+            }
+          ]
+        },
+        {
+          "id": "dtan212-04_Muscle_Tissue",
+          "title": "บทที่ 4: เนื้อเยื่อกล้ามเนื้อ (Muscle Tissue) — DTAN212 High-Yield Summary",
+          "shortTitle": "Muscle Tissue",
+          "group": "DTAN212 Tissues Final",
+          "badge": "04",
+          "order": 4,
+          "path": "./subjects/microanatomy/summaries_dtan212_tissues/04_Muscle_Tissue.md",
+          "relPath": "summaries_dtan212_tissues/04_Muscle_Tissue.md",
+          "words": 6437,
+          "headings": [
+            {
+              "level": 1,
+              "text": "บทที่ 4: เนื้อเยื่อกล้ามเนื้อ (Muscle Tissue) — DTAN212 High-Yield Summary"
+            },
+            {
+              "level": 2,
+              "text": "1. Exam Blueprint & High-Yield Overview"
+            },
+            {
+              "level": 2,
+              "text": "2. Deep Mechanism & Histological Structure"
+            },
+            {
+              "level": 3,
+              "text": "2.1 ศัพท์พื้นฐานและองค์ประกอบทั่วไปของเนื้อเยื่อกล้ามเนื้อ"
+            },
+            {
+              "level": 3,
+              "text": "2.2 กล้ามเนื้อลาย (Skeletal Muscle): โครงสร้าง, Sarcomere และกลไกการหดตัว"
+            },
+            {
+              "level": 3,
+              "text": "2.3 กล้ามเนื้อหัวใจ (Cardiac Muscle)"
+            },
+            {
+              "level": 3,
+              "text": "2.4 กล้ามเนื้อเรียบ (Smooth Muscle)"
+            },
+            {
+              "level": 3,
+              "text": "2.5 การซ่อมแซมและการตอบสนองต่อภาระงาน (Regeneration & Functional Overload)"
+            },
+            {
+              "level": 2,
+              "text": "3. Visual & Diagram Walkthrough (เจาะลึกภาพจริงและแผนภาพกลไก)"
+            },
+            {
+              "level": 3,
+              "text": "3.1 ภาพรวมเปรียบเทียบกล้ามเนื้อ 3 ชนิด (ch04_muscle_3types_overview.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.2 ภาพ EM และแผนผังแถบ Sarcomere (ch04_sarcomere_em_bands.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.3 ภาพระบบ SR, T-tubule และ Triad ในกล้ามเนื้อลาย (ch04_sarcoplasmic_reticulum_triad.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.4 แผนภาพเปรียบเทียบกลไก E-C Coupling ของกล้ามเนื้อทั้ง 3 ชนิด"
+            },
+            {
+              "level": 3,
+              "text": "3.5 ภาพชั้นเนื้อเยื่อเกี่ยวพันหุ้มกล้ามเนื้อลาย (ch04_skeletal_ct_layers.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.6 ภาพกล้ามเนื้อหัวใจ: Intercalated Disc & Diad (ch04_cardiac_intercalated_disc.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.7 ภาพกล้ามเนื้อเรียบ: Smooth vs Collagen & Filament Lattice (ch04_smooth_muscle_filaments_dense_bodies.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.8 ภาพ EM และกลไก Caveolae ในกล้ามเนื้อเรียบ (ch04_smooth_muscle_caveolae.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.9 แผนภาพการซ่อมแซมและการปรับตัวต่อภาระงาน (Regeneration & Functional Overload)"
+            },
+            {
+              "level": 2,
+              "text": "4. High-Yield Comparison Tables & Exam Traps"
+            },
+            {
+              "level": 3,
+              "text": "4.1 ตารางเปรียบเทียบกล้ามเนื้อทั้ง 3 ชนิดฉบับสมบูรณ์ (DTAN212 Master Matrix)"
+            },
+            {
+              "level": 3,
+              "text": "4.2 กับดักข้อสอบ DTMU (Exam Traps — อ่านก่อนเข้าห้องสอบ!)"
+            },
+            {
+              "level": 2,
+              "text": "🎙️ เจาะลึกคำพูดและจุดเน้นจากคลิปสอนสดอาจารย์ DTMU58 (Live Lecture Verbal Highlights & Exam Clues)"
+            },
+            {
+              "level": 2,
+              "text": "5. Targeted Mock Questions & Full Distractor Analysis (11 ข้อแนว DTMU Final + เก็งจากคลิปสอนสด)"
+            },
+            {
+              "level": 3,
+              "text": "คำถาม (Questions)"
+            },
+            {
+              "level": 3,
+              "text": "เฉลยละเอียดและวิเคราะห์ตัวเลือก (Answer Key & Distractor Analysis)"
+            }
+          ]
+        },
+        {
+          "id": "dtan212-05_Nervous_Tissue",
+          "title": "บทที่ 5: เนื้อเยื่อประสาท (Nervous Tissue I & II) — DTAN212 High-Yield Summary",
+          "shortTitle": "Nervous Tissue",
+          "group": "DTAN212 Tissues Final",
+          "badge": "05",
+          "order": 5,
+          "path": "./subjects/microanatomy/summaries_dtan212_tissues/05_Nervous_Tissue.md",
+          "relPath": "summaries_dtan212_tissues/05_Nervous_Tissue.md",
+          "words": 7341,
+          "headings": [
+            {
+              "level": 1,
+              "text": "บทที่ 5: เนื้อเยื่อประสาท (Nervous Tissue I & II) — DTAN212 High-Yield Summary"
+            },
+            {
+              "level": 2,
+              "text": "1. Exam Blueprint & High-Yield Overview"
+            },
+            {
+              "level": 2,
+              "text": "2. Deep Mechanism & Histological Structure"
+            },
+            {
+              "level": 3,
+              "text": "2.1 การจัดระบบของประสาท (Nervous System Organization) และองค์ประกอบของ Nervous Tissue"
+            },
+            {
+              "level": 3,
+              "text": "2.2 โครงสร้างเซลล์ประสาท (Neuron Structure) และ Axonal Transport"
+            },
+            {
+              "level": 3,
+              "text": "2.3 Synapse, Motor Endings และ Sensory Receptors"
+            },
+            {
+              "level": 3,
+              "text": "2.4 Neuroglia (Glial Cells) & การหุ้มเส้นใยประสาท (Myelination & Conduction)"
+            },
+            {
+              "level": 3,
+              "text": "2.5 โครงสร้างการจัดเรียงของ PNS (Nerve Sheaths & Ganglia) และ CNS (Spinal Cord, Cerebrum, Cerebellum, Meninges)"
+            },
+            {
+              "level": 3,
+              "text": "2.6 การตอบสนองต่อการบาดเจ็บและการงอกใหม่ (Nerve Injury & Regeneration)"
+            },
+            {
+              "level": 2,
+              "text": "3. Visual & Diagram Walkthrough (เจาะลึกภาพจริงและแผนภาพกลไก)"
+            },
+            {
+              "level": 3,
+              "text": "3.1 ภาพชนิดโครงสร้างของ Neuron (ch05_neuron_structural_types.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.2 ภาพ Meissner's Corpuscle (ch05_meissner_corpuscle.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.3 ภาพ Pacinian Corpuscle (ch05_pacinian_corpuscle.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.4 ภาพ Astrocytes และ Blood-Brain Barrier (ch05_astrocyte_blood_brain_barrier.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.5 ภาพ Myelinated Nerve Fiber และ Nerve Conduction (ch05_myelinated_axon_schwann.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.6 แผนภาพเปรียบเทียบการพัน Myelin (CNS vs PNS) และ Blood-Brain vs Blood-Nerve Barrier"
+            },
+            {
+              "level": 3,
+              "text": "3.7 ภาพเยื่อหุ้มเส้นประสาท (Connective Tissue Sheath of Peripheral Nerve) (ch05_peripheral_nerve_sheaths.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.8 ภาพเปรียบเทียบปมประสาท Craniospinal vs Autonomic (ch05_ganglia_sensory_vs_autonomic.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.9 ภาพชั้นของสมองน้อยและ Purkinje Cell (ch05_cerebellum_layers_purkinje.png)"
+            },
+            {
+              "level": 3,
+              "text": "3.10 แผนภาพกระบวนการบาดเจ็บและการงอกใหม่ของเส้นประสาท (PNS vs CNS Repair)"
+            },
+            {
+              "level": 2,
+              "text": "4. High-Yield Comparison Tables & Exam Traps"
+            },
+            {
+              "level": 3,
+              "text": "4.1 ตารางเปรียบเทียบเซลล์ Neuroglia ทั้ง 6 ชนิด (CNS vs PNS)"
+            },
+            {
+              "level": 3,
+              "text": "4.2 ตารางเปรียบเทียบโครงสร้างของปมประสาท (Ganglia) และองค์กรใน CNS"
+            },
+            {
+              "level": 3,
+              "text": "4.3 กับดักข้อสอบ DTMU (Exam Traps — ต้องระวัง!)"
+            },
+            {
+              "level": 2,
+              "text": "🎙️ เจาะลึกคำพูดและจุดเน้นจากคลิปสอนสดอาจารย์ DTMU58 (Live Lecture Verbal Highlights & Exam Clues)"
+            },
+            {
+              "level": 3,
+              "text": "จุดเน้นและคำใบ้ข้อสอบจาก Part 1 (zZE2nelugP8)"
+            },
+            {
+              "level": 3,
+              "text": "จุดเน้นและคำใบ้ข้อสอบจาก Part 2 (DIKNBTYDWRA)"
+            },
+            {
+              "level": 2,
+              "text": "5. Targeted Mock Questions & Full Distractor Analysis (12 ข้อแนว DTMU Final + เก็งจากคลิปสอนสด)"
+            },
+            {
+              "level": 3,
+              "text": "คำถาม (Questions)"
+            },
+            {
+              "level": 3,
+              "text": "เฉลยละเอียดและวิเคราะห์ตัวเลือก (Answer Key & Distractor Analysis)"
+            }
+          ]
+        },
+        {
+          "id": "dtan212-06_DTAN212_Lab_Spotter_and_Mock_Exam",
+          "title": "DTAN212 Lab Spotter & Past-Paper Master Guide (คู่มือพิชิตข้อสอบแล็บและแนวข้อสอบจริง DTMU 51–68)",
+          "shortTitle": "DTAN212 Lab Spotter & Mock (25 Q)",
+          "group": "DTAN212 Tissues Final",
+          "badge": "06",
+          "order": 6,
+          "path": "./subjects/microanatomy/summaries_dtan212_tissues/06_DTAN212_Lab_Spotter_and_Mock_Exam.md",
+          "relPath": "summaries_dtan212_tissues/06_DTAN212_Lab_Spotter_and_Mock_Exam.md",
+          "words": 10324,
+          "headings": [
+            {
+              "level": 1,
+              "text": "DTAN212 Lab Spotter & Past-Paper Master Guide (คู่มือพิชิตข้อสอบแล็บและแนวข้อสอบจริง DTMU 51–68)"
+            },
+            {
+              "level": 2,
+              "text": "1. DTAN212 Final Exam Pattern Analysis (วิเคราะห์สถิติและแนวข้อสอบจริง DTMU 51–68)"
+            },
+            {
+              "level": 3,
+              "text": "วิวัฒนาการของโครงสร้างข้อสอบ DTAN212 (รุ่น 51–54 vs รุ่น 55–68)"
+            },
+            {
+              "level": 3,
+              "text": "ตารางวิเคราะห์ความถี่หัวข้อที่ออกสอบซ้ำทุกปี (High-Frequency Topic Matrix: DTMU 51–68)"
+            },
+            {
+              "level": 2,
+              "text": "2. Rapid Lab Spotter Identification Algorithm (คู่มือดูสไลด์แล็บแบบ Step-by-Step Low Power → High Power)"
+            },
+            {
+              "level": 3,
+              "text": "ผังตัดสินใจ 5 วินาทีสำหรับสไลด์ DTAN212 Final (Decision Tree)"
+            },
+            {
+              "level": 3,
+              "text": "คู่มือแยกแยะสไลด์ละเอียดรายหัวข้อ (Slide-by-Slide Differential Guide)"
+            },
+            {
+              "level": 2,
+              "text": "3. Special Stains & Preparation Cheat Sheet (ตารางสรุปสีย้อมและเทคนิคเตรียมสไลด์)"
+            },
+            {
+              "level": 2,
+              "text": "4. Visual Spotter Walkthroughs (เจาะจุดชี้แล็บจริงทีละ Landmark จากภาพ 8 สไลด์หลัก)"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 1: Ground Bone Section — Cross & Longitudinal Section (กระดูกทึบแบบขัดบาง)"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 2: Decalcified Compact Bone — LM & TEM (กระดูกทึบแบบละลายแคลเซียม)"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 3: Endochondral (Intracartilaginous) Ossification — 5 Zones of Epiphyseal Plate"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 4: Peripheral Blood Smear (Wright-Giemsa) — แยก 5 WBCs + Band Neutrophil + Platelet"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 5: Cardiac Muscle (Cross & Longitudinal Section + 3D Ultrastructure)"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 6: Skeletal Muscle Sarcomere — TEM & Banding Architecture"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 7: Craniospinal (DRG) vs. Autonomic Ganglion (แยกปมประสาท 2 วินาที!)"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 8: Cerebral Cortex — Silver-Stained Pyramidal Cells (เซลล์พีระมิดในเปลือกสมองใหญ่)"
+            },
+            {
+              "level": 2,
+              "text": "5. Top 20 Recurring ขสก. Exam Traps (20 กับดักข้อสอบจริง DTMU 51–68 ที่ต้องระวัง!)"
+            },
+            {
+              "level": 3,
+              "text": "Trap 1: Osmotic Tonicity ของ RBC — Hypertonic vs. Hypotonic"
+            },
+            {
+              "level": 3,
+              "text": "Trap 2: ความเร็วในการนำกระแสประสาท — Myelinated Diameter vs. Unmyelinated C Fiber"
+            },
+            {
+              "level": 3,
+              "text": "Trap 3: ชื่อลูกหลานของ Monocyte ตามอวัยวะต่างๆ (Mononuclear Phagocytic System)"
+            },
+            {
+              "level": 3,
+              "text": "Trap 4: Endochondral Ossification — เซลล์ใน Zone 3 มีชีวิตหรือไม่? เทียบกับ Zone 4!"
+            },
+            {
+              "level": 3,
+              "text": "Trap 5: Osteoblast vs. Osteoclast (เอนไซม์, แหล่งกำเนิด, RANK vs. RANKL)"
+            },
+            {
+              "level": 3,
+              "text": "Trap 6: Interstitial vs. Appositional Growth และ Osteogenic Potential ของ Epiphyseal Cartilage"
+            },
+            {
+              "level": 3,
+              "text": "Trap 7: ทิศทางและชั้นที่ Sharpey's Fiber ยึดเกาะ"
+            },
+            {
+              "level": 3,
+              "text": "Trap 8: Tooth Bud / Bone Collar = Intramembranous; Reversal Line vs. Resting Line"
+            },
+            {
+              "level": 3,
+              "text": "Trap 9: สิ่งที่ \"เห็น\" และ \"ไม่เห็น\" ใน Ground Bone vs. Decalcified Bone"
+            },
+            {
+              "level": 3,
+              "text": "Trap 10: Granules ในเม็ดเลือดขาว & ฝั่งของ Golgi Apparatus (Cis vs. Trans)"
+            },
+            {
+              "level": 3,
+              "text": "Trap 11: Erythropoiesis Checkpoints — Ribosome, Mitosis, Nucleus, Reticulocyte!"
+            },
+            {
+              "level": 3,
+              "text": "Trap 12: Granulopoiesis Checkpoints & Clinical Blood Smear"
+            },
+            {
+              "level": 3,
+              "text": "Trap 13: Megakaryocyte — จำนวนนิวเคลียส vs. Ploidy & ชะตากรรมที่ปอด"
+            },
+            {
+              "level": 3,
+              "text": "Trap 14: Plasma Proteins, Serum, Salts/Sugar & RBC Morphology Terms"
+            },
+            {
+              "level": 3,
+              "text": "Trap 15: Leukocyte Lifespan, Diapedesis, Motility & Undercooked Pork Case"
+            },
+            {
+              "level": 3,
+              "text": "Trap 16: Sarcomere Contraction Math (A-band ห้ามเปลี่ยนความยาว!)"
+            },
+            {
+              "level": 3,
+              "text": "Trap 17: Triad vs. Diad vs. Caveolae & Analogous Structures ใน 3 กล้ามเนื้อ"
+            },
+            {
+              "level": 3,
+              "text": "Trap 18: Smooth Muscle Innervation (Axon Varicosities) & Muscle Repair/Overload"
+            },
+            {
+              "level": 3,
+              "text": "Trap 19: Myelin ใน CNS vs. PNS, Schwann Sheath, BBB & BNB"
+            },
+            {
+              "level": 3,
+              "text": "Trap 20: Ganglia, Sensory Receptors & Fibrous Astrocyte Traps"
+            },
+            {
+              "level": 2,
+              "text": "🎙️ ตารางสรุปจุดเน้นและคำใบ้ข้อสอบจากปากอาจารย์ผู้สอน (@DTMU58 Cross-Chapter Verbal Prediction Matrix)"
+            },
+            {
+              "level": 2,
+              "text": "6. Full 25-Question DTAN212 Final Mock Exam (ข้อสอบจำลองเสมือนจริง 25 ข้อ + เฉลยวิเคราะห์ทุกตัวเลือก)"
+            },
+            {
+              "level": 3,
+              "text": "Part A: Lecture 2nd/3rd-Order MCQs (ข้อ 1–10)"
+            },
+            {
+              "level": 3,
+              "text": "Part B: Lab Spotter Two-Part Questions ก./ข. (ข้อ 11–20)"
+            },
+            {
+              "level": 3,
+              "text": "Part C: Exhaustive Answer Key & Distractor Analysis (เฉลยละเอียดพร้อมวิเคราะห์จุดตัดตัวเลือกผิดทุกข้อ)"
+            },
+            {
+              "level": 3,
+              "text": "Part D: Professor-Spoken High-Yield Prediction Questions (ข้อ 21–25: เจาะจุดเน้นจากคลิปอาจารย์ @DTMU58)"
+            }
+          ]
+        },
+        {
+          "id": "yt-01_Bone_Lecture_Verbal_Notes",
+          "title": "YouTube Lecture Verbal Notes — Chapter 01: Bone Tissue (2) (DTAN212)",
+          "shortTitle": "Bone Tissue (2) Verbal Notes",
+          "group": "@DTMU58 YouTube Lectures",
+          "badge": "YT 01",
+          "order": 1,
+          "path": "./subjects/microanatomy/youtube_transcripts_dtan212/01_Bone_Lecture_Verbal_Notes.md",
+          "relPath": "youtube_transcripts_dtan212/01_Bone_Lecture_Verbal_Notes.md",
+          "words": 780,
+          "headings": [
+            {
+              "level": 1,
+              "text": "YouTube Lecture Verbal Notes — Chapter 01: Bone Tissue (2) (DTAN212)"
+            },
+            {
+              "level": 2,
+              "text": "1. สรุปคำพูดจุดเน้นออกสอบ จุดหลอก และ Q&A ในห้องเรียน ([MM:SS])"
+            },
+            {
+              "level": 2,
+              "text": "2. สรุปเนื้อหาตามลำดับเวลา ([MM:SS–MM:SS])"
+            }
+          ]
+        },
+        {
+          "id": "yt-02_Blood_Lecture_Verbal_Notes",
+          "title": "YouTube Lecture Verbal Notes — Chapter 02: Blood Corpuscles (DTAN212)",
+          "shortTitle": "Blood Corpuscles Verbal Notes",
+          "group": "@DTMU58 YouTube Lectures",
+          "badge": "YT 02",
+          "order": 2,
+          "path": "./subjects/microanatomy/youtube_transcripts_dtan212/02_Blood_Lecture_Verbal_Notes.md",
+          "relPath": "youtube_transcripts_dtan212/02_Blood_Lecture_Verbal_Notes.md",
+          "words": 610,
+          "headings": [
+            {
+              "level": 1,
+              "text": "YouTube Lecture Verbal Notes — Chapter 02: Blood Corpuscles (DTAN212)"
+            },
+            {
+              "level": 2,
+              "text": "1. สรุปคำพูดจุดเน้นออกสอบ จุดหลอก และเทคนิคแยกสไลด์ ([MM:SS])"
+            },
+            {
+              "level": 2,
+              "text": "2. สรุปเนื้อหาตามลำดับเวลา ([MM:SS–MM:SS])"
+            }
+          ]
+        },
+        {
+          "id": "yt-03_Hemopoiesis_Lecture_Verbal_Notes",
+          "title": "YouTube Lecture Verbal Notes — Chapter 03: Hemopoietic Tissue (DTAN212)",
+          "shortTitle": "Hemopoiesis Verbal Notes",
+          "group": "@DTMU58 YouTube Lectures",
+          "badge": "YT 03",
+          "order": 3,
+          "path": "./subjects/microanatomy/youtube_transcripts_dtan212/03_Hemopoiesis_Lecture_Verbal_Notes.md",
+          "relPath": "youtube_transcripts_dtan212/03_Hemopoiesis_Lecture_Verbal_Notes.md",
+          "words": 726,
+          "headings": [
+            {
+              "level": 1,
+              "text": "YouTube Lecture Verbal Notes — Chapter 03: Hemopoietic Tissue (DTAN212)"
+            },
+            {
+              "level": 2,
+              "text": "1. สรุปคำพูดจุดเน้นออกสอบ จุดหลอก และข้อควรระวัง ([MM:SS])"
+            },
+            {
+              "level": 2,
+              "text": "2. สรุปเนื้อหาตามลำดับเวลา ([MM:SS–MM:SS])"
+            }
+          ]
+        },
+        {
+          "id": "yt-04_Muscle_Lecture_Verbal_Notes",
+          "title": "YouTube Lecture Verbal Notes — Chapter 04: Muscle Tissue (DTAN212)",
+          "shortTitle": "Muscle Tissue Verbal Notes",
+          "group": "@DTMU58 YouTube Lectures",
+          "badge": "YT 04",
+          "order": 4,
+          "path": "./subjects/microanatomy/youtube_transcripts_dtan212/04_Muscle_Lecture_Verbal_Notes.md",
+          "relPath": "youtube_transcripts_dtan212/04_Muscle_Lecture_Verbal_Notes.md",
+          "words": 630,
+          "headings": [
+            {
+              "level": 1,
+              "text": "YouTube Lecture Verbal Notes — Chapter 04: Muscle Tissue (DTAN212)"
+            },
+            {
+              "level": 2,
+              "text": "1. สรุปคำพูดจุดเน้นออกสอบ จุดหลอก และเทคนิคแยกสไลด์ ([MM:SS])"
+            },
+            {
+              "level": 2,
+              "text": "2. สรุปเนื้อหาตามลำดับเวลา ([MM:SS–MM:SS])"
+            }
+          ]
+        },
+        {
+          "id": "yt-05_Nervous_Part1_and_Part2_Verbal_Notes",
+          "title": "YouTube Lecture Verbal Notes — Chapter 05: Nervous Tissue (Part 1 & Part 2) (DTAN212)",
+          "shortTitle": "Nervous (Pt 1 & 2) Verbal Notes",
+          "group": "@DTMU58 YouTube Lectures",
+          "badge": "YT 05",
+          "order": 5,
+          "path": "./subjects/microanatomy/youtube_transcripts_dtan212/05_Nervous_Part1_and_Part2_Verbal_Notes.md",
+          "relPath": "youtube_transcripts_dtan212/05_Nervous_Part1_and_Part2_Verbal_Notes.md",
+          "words": 978,
+          "headings": [
+            {
+              "level": 1,
+              "text": "YouTube Lecture Verbal Notes — Chapter 05: Nervous Tissue (Part 1 & Part 2) (DTAN212)"
+            },
+            {
+              "level": 2,
+              "text": "1. สรุปคำพูดจุดเน้นออกสอบ จุดหลอก และเทคนิคแล็บ ([MM:SS])"
+            },
+            {
+              "level": 3,
+              "text": "Part 1 (zZE2nelugP8)"
+            },
+            {
+              "level": 3,
+              "text": "Part 2 (DIKNBTYDWRA)"
+            },
+            {
+              "level": 2,
+              "text": "2. สรุปเนื้อหาตามลำดับเวลา ([MM:SS–MM:SS])"
+            },
+            {
+              "level": 3,
+              "text": "Part 1 (zZE2nelugP8: Neuron, Synapse & Sensory Receptors)"
+            },
+            {
+              "level": 3,
+              "text": "Part 2 (DIKNBTYDWRA: Neuroglia, Fibers, Ganglia, CNS & Meninges)"
+            }
+          ]
+        },
+        {
+          "id": "dtan203-08_GI_Tract_Esophagus_Stomach_Intestine",
+          "title": "บทที่ 8: จุลกายวิภาคศาสตร์ของทางเดินอาหาร (Esophagus, Stomach, Small & Large Intestine, and GI Junctions)",
+          "shortTitle": "GI Tract (Esophagus–Intestine)",
+          "group": "DTAN203 Organs Final",
+          "badge": "08",
+          "order": 8,
+          "path": "./subjects/microanatomy/summaries_dtan203_organs/08_GI_Tract_Esophagus_Stomach_Intestine.md",
+          "relPath": "summaries_dtan203_organs/08_GI_Tract_Esophagus_Stomach_Intestine.md",
+          "words": 5829,
+          "headings": [
+            {
+              "level": 1,
+              "text": "บทที่ 8: จุลกายวิภาคศาสตร์ของทางเดินอาหาร (Esophagus, Stomach, Small & Large Intestine, and GI Junctions)"
+            },
+            {
+              "level": 2,
+              "text": "1. Exam Blueprint & High-Yield Overview"
+            },
+            {
+              "level": 2,
+              "text": "2. Deep Mechanism & Histological Structure"
+            },
+            {
+              "level": 3,
+              "text": "2.1 โครงสร้างพื้นฐาน 4 ชั้นของท่อทางเดินอาหาร (General 4-Layer Plan)"
+            },
+            {
+              "level": 3,
+              "text": "2.2 หลอดอาหาร (Esophagus) — Slide no. 57, 58, 59 & D3-70"
+            },
+            {
+              "level": 3,
+              "text": "2.3 กระเพาะอาหาร (Stomach) — Slide no. 61, 62 & D3-86, D3-87, D3-88"
+            },
+            {
+              "level": 3,
+              "text": "2.4 ลำไส้เล็ก (Small Intestine) — Slide no. 67, 68, 69 & D3-94–99"
+            },
+            {
+              "level": 3,
+              "text": "2.5 ลำไส้ใหญ่ ไส้ติ่ง ไส้ตรง และทวารหนัก (Large Intestine, Appendix, Rectum & Anal Canal)"
+            },
+            {
+              "level": 3,
+              "text": "2.6 สรุป 4 จุดรอยต่อสำคัญของทางเดินอาหาร (The 4 GI Junctions)"
+            },
+            {
+              "level": 2,
+              "text": "3. Visual & Diagram Walkthrough"
+            },
+            {
+              "level": 3,
+              "text": "แผนภาพที่ 1: ผังกลไกการแยกอวัยวะในท่อทางเดินอาหารอย่างเป็นระบบ (GI Identification Flowchart)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 1: โครงสร้าง 4 ชั้นมาตรฐานของทางเดินอาหาร (ch08_gi_general_4layers.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 2: จุลกายวิภาคศาสตร์ของหลอดอาหาร (ch08_esophagus_histology.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 3: รอยต่อระหว่างหลอดอาหารและกระเพาะอาหาร (ch08_gastroesophageal_junction.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 4: ชนิดเซลล์ใน Fundic Gland ของกระเพาะอาหาร (ch08_stomach_fundic_gland_cells.png)"
+            },
+            {
+              "level": 3,
+              "text": "แผนภาพที่ 2: กลไกการทำงานร่วมกันของเซลล์ใน Fundic Gland และการสร้าง/ป้องกันกรด"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 5: โครงสร้างชั้นผนังของลำไส้เล็ก (ch08_small_intestine_layers.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 6: ตารางสรุปเปรียบเทียบ 3 ส่วนของลำไส้เล็ก (ch08_duodenum_jejunum_ileum_diff.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 6B: สไลด์เปรียบเทียบ Duodenum vs Jejunum vs Ileum (ch08_duodenum_jejunum_ileum_micrographs.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 7: ไส้ติ่งและเนื้อเยื่อน้ำเหลือง MALT (ch08_colon_appendix_malt.png)"
+            },
+            {
+              "level": 2,
+              "text": "4. Comparison Tables & Exam Traps"
+            },
+            {
+              "level": 3,
+              "text": "ตารางเปรียบเทียบที่ 1: สรุปภาพรวม 4 อวัยวะหลักตลอดทางเดินอาหาร (Master GI Summary Matrix)"
+            },
+            {
+              "level": 3,
+              "text": "ตารางเปรียบเทียบที่ 2: เซลล์สำคัญใน Stomach vs Small Intestine (Cell-by-Cell High-Yield Contrast)"
+            },
+            {
+              "level": 2,
+              "text": "5. Targeted Mock Questions & Full Distractor Analysis"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 1 (แนว Dual-Statement A/B แบบ 57_Micro_final)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 2 (แนว Dual-Statement A/B แบบ 57_Micro_final)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 3 (Clinical + Pathophysiology Integration — 3rd-Order Question)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 4 (แนว Dual-Statement A/B แบบ 57_Micro_final — GI Junctions)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 5 (Histological Comparison & Lab Identification)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 6 (Lab Practical Simulation — Differential Small Intestine & Colon)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 7 (Lab Cross-Organ Trap — 57_Micro_final Lab Q34 Style)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 8 (Anal Canal Transition & Sphincters — Lab & Lecture Integration)"
+            }
+          ]
+        },
+        {
+          "id": "dtan203-09_Pancreas_Liver_Gallbladder",
+          "title": "บทที่ 9: จุลกายวิภาคศาสตร์ของตับอ่อน ตับ และถุงน้ำดี (Pancreas, Liver, and Gallbladder)",
+          "shortTitle": "Pancreas, Liver & Gallbladder",
+          "group": "DTAN203 Organs Final",
+          "badge": "09",
+          "order": 9,
+          "path": "./subjects/microanatomy/summaries_dtan203_organs/09_Pancreas_Liver_Gallbladder.md",
+          "relPath": "summaries_dtan203_organs/09_Pancreas_Liver_Gallbladder.md",
+          "words": 4946,
+          "headings": [
+            {
+              "level": 1,
+              "text": "บทที่ 9: จุลกายวิภาคศาสตร์ของตับอ่อน ตับ และถุงน้ำดี (Pancreas, Liver, and Gallbladder)"
+            },
+            {
+              "level": 2,
+              "text": "1. Exam Blueprint & High-Yield Overview"
+            },
+            {
+              "level": 2,
+              "text": "2. Deep Mechanism & Histological Structure"
+            },
+            {
+              "level": 3,
+              "text": "2.1 ตับอ่อน (Pancreas) — Slide no. 64"
+            },
+            {
+              "level": 3,
+              "text": "2.2 ตับ (Liver) — Slide no. 65 & D4-12, D4-13, D4-15"
+            },
+            {
+              "level": 3,
+              "text": "2.3 ถุงน้ำดี (Gallbladder) — Slide no. 66"
+            },
+            {
+              "level": 2,
+              "text": "3. Visual & Diagram Walkthrough"
+            },
+            {
+              "level": 3,
+              "text": "แผนภาพที่ 1: เปรียบเทียบการควบคุมตับอ่อนและกลไกพยาธิสภาพตับ (Pancreatic Control & Liver Fibrosis)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 1: ตับอ่อน Exocrine Acini, Centroacinar Cells และเปรียบเทียบกับ Parotid Gland (ch09_pancreas_acini_centroacinar.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 2: โครงสร้างการจัดเรียงตัวของตับหมู vs ตับคน และองค์ประกอบพื้นฐาน (ch09_liver_structural_organization.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 3: รายละเอียด Portal Triad ในสไลด์ตับ (ch09_portal_triad_histology.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 4: Sinusoid, Space of Disse และ Kupffer Cells (ch09_sinusoid_space_of_disse.png)"
+            },
+            {
+              "level": 3,
+              "text": "แผนภาพที่ 2: ทิศทางการไหลของเลือดและน้ำดี (Opposite Counter-Current Flow in Hepatic Lobule)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 5: เปรียบเทียบ 3 โมเดลของ Liver Lobules (ch09_hepatic_lobule_vs_portal_vs_acinus.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 6: ผนังของถุงน้ำดี (ch09_gallbladder_mucosa_wall.png)"
+            },
+            {
+              "level": 2,
+              "text": "4. Comparison Tables & Exam Traps"
+            },
+            {
+              "level": 3,
+              "text": "ตารางเปรียบเทียบที่ 1: Pancreas vs Parotid Gland (ออกสอบบ่อยทั้ง Lecture & Lab!)"
+            },
+            {
+              "level": 3,
+              "text": "ตารางเปรียบเทียบที่ 2: เซลล์สำคัญในตับ — Hepatocyte vs Kupffer Cell vs Ito Cell (Hepatic Stellate Cell)"
+            },
+            {
+              "level": 2,
+              "text": "5. Targeted Mock Questions & Full Distractor Analysis"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 1 (Clinical-Histology Integration — 57_Micro_final Q5 Style)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 2 (Endocrine & Exocrine Pancreas — 57_Micro_final Q1 & Q4 Integration)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 3 (Liver Parenchyma & Microanatomy — 57_Micro_final Q2 & Q3 Style)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 4 (Liver Acinus of Rappaport & Zone Pathophysiology)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 5 (Lab Practical — Liver Pig vs Human & Sinusoid Cells: 57_Micro_final Lab Q6 & Lab X)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 6 (Lab Practical — Pancreas vs Parotid & Islets of Langerhans: Quiz 7 Q5 & 57_Micro_final Lab Q1, Q9)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 7 (Lab Practical — Portal Triad & Gallbladder Diverticula: Quiz 7 Q2 & Q4)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 8 (Pathway Ordering & Liver Lobule Models — 2nd-Order Question)"
+            }
+          ]
+        },
+        {
+          "id": "dtan203-10_Urinary_System",
+          "title": "บทที่ 10: จุลกายวิภาคศาสตร์ของระบบขับถ่ายปัสสาวะ (Urinary System)",
+          "shortTitle": "Urinary System & Kidney",
+          "group": "DTAN203 Organs Final",
+          "badge": "10",
+          "order": 10,
+          "path": "./subjects/microanatomy/summaries_dtan203_organs/10_Urinary_System.md",
+          "relPath": "summaries_dtan203_organs/10_Urinary_System.md",
+          "words": 5979,
+          "headings": [
+            {
+              "level": 1,
+              "text": "บทที่ 10: จุลกายวิภาคศาสตร์ของระบบขับถ่ายปัสสาวะ (Urinary System)"
+            },
+            {
+              "level": 2,
+              "text": "1. Exam Blueprint & High-Yield Overview"
+            },
+            {
+              "level": 2,
+              "text": "2. Deep Mechanism & Histological Structure"
+            },
+            {
+              "level": 3,
+              "text": "2.1 โครงสร้างมหภาคและจุลภาคของไต (Kidney Architecture: Cortex, Medulla, Lobes & Lobules)"
+            },
+            {
+              "level": 3,
+              "text": "2.2 หน่วยไตและท่อรวมปัสสาวะ (Uriniferous Tubule = Nephron + Collecting System)"
+            },
+            {
+              "level": 3,
+              "text": "2.3 Renal Corpuscle & Glomerular Filtration Barrier (Slide 73, 74)"
+            },
+            {
+              "level": 3,
+              "text": "2.4 ลักษณะจุลกายวิภาคศาสตร์และหน้าที่ของท่อไตแต่ละส่วน (Tubular Segments)"
+            },
+            {
+              "level": 3,
+              "text": "2.5 ระบบไหลเวียนเลือดของไต (Renal Blood Supply — 57_Micro_final Q3)"
+            },
+            {
+              "level": 3,
+              "text": "2.6 ทางเดินปัสสาวะส่วนขับออก (Excretory Passages: Calyces, Pelvis, Ureter, Bladder, Urethra)"
+            },
+            {
+              "level": 2,
+              "text": "3. Visual & Diagram Walkthrough"
+            },
+            {
+              "level": 3,
+              "text": "แผนภาพที่ 1: โครงสร้าง Uriniferous Tubule, Nephron และเส้นทางเลือดไต"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 1: ความสัมพันธ์ระหว่าง Uriniferous Tubule, Nephron และ Collecting Tubule (ch10_uriniferous_tubule_nephron.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 2: Podocytes, Pedicels และ Filtration Slit Diaphragm (ch10_podocyte_pedicels.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 3: กลไกการกรอง 3 ชั้นของ Glomerular Filtration Barrier (ch10_glomerular_filtration_barrier.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 4: การแยก PCT vs DCT และ Cortical Labyrinth vs Medullary Ray (ch10_pct_vs_dct_cortical_labyrinth.png)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 5: Juxtaglomerular Apparatus (JGA) และการควบคุมความดันเลือด (ch10_juxtaglomerular_apparatus.png)"
+            },
+            {
+              "level": 3,
+              "text": "แผนภาพที่ 2: กลไก RAAS ของ JGA และการเปลี่ยนแปลงของกล้ามเนื้อและเยื่อบุในทางเดินปัสสาวะ"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 6: Urinary Bladder และ Urothelium (Transitional Epithelium) (ch10_urinary_bladder_urothelium.png)"
+            },
+            {
+              "level": 2,
+              "text": "4. Comparison Tables & Exam Traps"
+            },
+            {
+              "level": 3,
+              "text": "ตารางเปรียบเทียบที่ 1: การแยกท่อส่วนต่างๆ ของไต (Histological Differential Matrix of Renal Tubules)"
+            },
+            {
+              "level": 3,
+              "text": "ตารางเปรียบเทียบที่ 2: ทางเดินปัสสาวะส่วนขับออก (Excretory Passages Comparison)"
+            },
+            {
+              "level": 2,
+              "text": "5. Targeted Mock Questions & Full Distractor Analysis"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 1 (Renal Corpuscle & Filtration Barrier — 57_Micro_final Q1 & Lab X Integration)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 2 (Renal Blood Supply Exact Ordering — 57_Micro_final Q3 Style)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 3 (Uriniferous Tubule & Functional Nephron Segments — 57_Micro_final Q2, Q5, Q6 Integration)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 4 (Lab Practical — Cortical Labyrinth vs Medullary Ray & PCT vs DCT: Quiz 10 Q1 & Q2)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 5 (Juxtaglomerular Apparatus Mechanism — 57_Micro_final Lab Q26 Integration)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 6 (Excretory Passages, Urothelium & Sphincters — 57_Micro_final Q4 & Quiz 10 Q4)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 7 (Lab Practical — Papillary Duct vs Minor Calyx & Ureter vs Vas Deferens: Quiz 10 Q5 & 57_Micro_final Lab Q36/Lab X)"
+            },
+            {
+              "level": 3,
+              "text": "ข้อที่ 8 (Male vs Female Urethra & Lab Slide 97 Identification)"
+            }
+          ]
+        },
+        {
+          "id": "dtan203-11_Female_Reproductive_System",
+          "title": "Chapter 11: Female Reproductive System — High-Yield Final Exam Summary (DTAN203)",
+          "shortTitle": "Female Reproductive System",
+          "group": "DTAN203 Organs Final",
+          "badge": "11",
+          "order": 11,
+          "path": "./subjects/microanatomy/summaries_dtan203_organs/11_Female_Reproductive_System.md",
+          "relPath": "summaries_dtan203_organs/11_Female_Reproductive_System.md",
+          "words": 5537,
+          "headings": [
+            {
+              "level": 1,
+              "text": "Chapter 11: Female Reproductive System — High-Yield Final Exam Summary (DTAN203)"
+            },
+            {
+              "level": 2,
+              "text": "1. Exam Blueprint & High-Yield Overview (เจาะไต๋แนวข้อสอบ อ.อนุพงศ์ & DTMU57)"
+            },
+            {
+              "level": 2,
+              "text": "2. Deep Mechanism & Histological Structure (กลไกและโครงสร้างจุลกายวิภาคเชิงลึก)"
+            },
+            {
+              "level": 3,
+              "text": "2.1 Ovary (รังไข่): Structure, Embryology, Folliculogenesis & Steroidogenesis"
+            },
+            {
+              "level": 3,
+              "text": "2.2 Uterine Tube / Oviduct (ท่อนำไข่)"
+            },
+            {
+              "level": 3,
+              "text": "2.3 Uterus (มดลูก) & Menstrual Cycle"
+            },
+            {
+              "level": 3,
+              "text": "2.4 Cervix (ปากมดลูก) & Transformation Zone"
+            },
+            {
+              "level": 3,
+              "text": "2.5 Vagina (ช่องคลอด) & Placenta (รก)"
+            },
+            {
+              "level": 3,
+              "text": "2.6 Mammary Glands (ต่อมน้ำนม)"
+            },
+            {
+              "level": 2,
+              "text": "3. Visual & Diagram Walkthrough (วิเคราะห์ภาพสไลด์และแผนภาพจริง)"
+            },
+            {
+              "level": 3,
+              "text": "Diagram A: HPG-Ovarian-Endometrial Axis & Meiotic Checkpoint Flow"
+            },
+            {
+              "level": 3,
+              "text": "Visual 1: Primary Multilaminar Follicle (ch11_primary_multilaminar_follicle.png)"
+            },
+            {
+              "level": 3,
+              "text": "Visual 2: Mature / Graafian Follicle (ch11_graafian_follicle.png)"
+            },
+            {
+              "level": 3,
+              "text": "Visual 3: Corpus Luteum & Corpus Hemorrhagicum (ch11_corpus_luteum.png)"
+            },
+            {
+              "level": 3,
+              "text": "Visual 4: Endometrial Cycle — 3 Phases Comparison (ch11_endometrial_phases.png)"
+            },
+            {
+              "level": 3,
+              "text": "Visual 5: Cervix & Transformation Zone (ch11_cervix_transformation_zone.png)"
+            },
+            {
+              "level": 3,
+              "text": "Visual 6: Mammary Glands — Inactive vs Pregnant vs Lactating (ch11_mammary_gland_stages.png)"
+            },
+            {
+              "level": 3,
+              "text": "Diagram B: Epithelial & Wall Layer Fingerprint Across Female Tract vs Esophagus Trap"
+            },
+            {
+              "level": 2,
+              "text": "4. Comparison Tables & Exam Traps (ตารางเปรียบเทียบและจุดดักข้อสอบ)"
+            },
+            {
+              "level": 3,
+              "text": "Table 1: Ovarian Follicle Progression & Meiotic Status"
+            },
+            {
+              "level": 3,
+              "text": "Table 2: Granulosa Lutein vs Theca Lutein Cells in Corpus Luteum"
+            },
+            {
+              "level": 3,
+              "text": "Table 3: Wall Histology Differential Diagnosis (Oviduct vs Uterus vs Cervix vs Vagina vs Esophagus Trap!)"
+            },
+            {
+              "level": 3,
+              "text": "Table 4: Mammary Gland Stages & Secretion Mechanisms"
+            },
+            {
+              "level": 2,
+              "text": "5. Targeted Mock Questions & Full Distractor Analysis (เก็งข้อสอบพร้อมวิเคราะห์ตัวลวง)"
+            },
+            {
+              "level": 3,
+              "text": "Question 1 (2nd-Order Folliculogenesis & Oogenesis — สไตล์ DTMU57 Lec Q4)"
+            },
+            {
+              "level": 3,
+              "text": "Question 2 (Two-Cell Two-Gonadotropin & Luteal Cells — สไตล์ DTMU57 Lec Q5 & Quiz 11 Q5)"
+            },
+            {
+              "level": 3,
+              "text": "Question 3 (Endometrial Cycle & Lab Identification — สไตล์ DTMU57 Lab Q15/Q29)"
+            },
+            {
+              "level": 3,
+              "text": "Question 4 (Cervix Transformation Zone & Clinical Correlation — สไตล์ DTMU57 Lec Q1)"
+            },
+            {
+              "level": 3,
+              "text": "Question 5 (Cross-Organ Lab Trap: Vagina vs Esophagus — สไตล์ DTMU57 Lab Q34!)"
+            },
+            {
+              "level": 3,
+              "text": "Question 6 (Oviduct Regions & Cell Specialization — สไตล์ DTMU57 Lec Q3 & Labfinal p.51)"
+            },
+            {
+              "level": 3,
+              "text": "Question 7 (Mammary Gland Histology & Secretion Mechanism — สไตล์ DTMU57 Lec Q2 & Lab Q24)"
+            },
+            {
+              "level": 3,
+              "text": "Question 8 (Placenta & Ovarian Hormonal Transition — 3rd-Order Clinical Correlation)"
+            },
+            {
+              "level": 3,
+              "text": "Answer Key & Full Distractor Analysis (เฉลยละเอียดและวิเคราะห์ตัวลวง)"
+            }
+          ]
+        },
+        {
+          "id": "dtan203-12_Male_Reproductive_System",
+          "title": "Chapter 12: Male Reproductive System — High-Yield Final Exam Summary (DTAN203)",
+          "shortTitle": "Male Reproductive System",
+          "group": "DTAN203 Organs Final",
+          "badge": "12",
+          "order": 12,
+          "path": "./subjects/microanatomy/summaries_dtan203_organs/12_Male_Reproductive_System.md",
+          "relPath": "summaries_dtan203_organs/12_Male_Reproductive_System.md",
+          "words": 5420,
+          "headings": [
+            {
+              "level": 1,
+              "text": "Chapter 12: Male Reproductive System — High-Yield Final Exam Summary (DTAN203)"
+            },
+            {
+              "level": 2,
+              "text": "1. Exam Blueprint & High-Yield Overview (เจาะไต๋แนวข้อสอบ อ.ปานจิตต์ & DTMU57)"
+            },
+            {
+              "level": 2,
+              "text": "2. Deep Mechanism & Histological Structure (กลไกและโครงสร้างจุลกายวิภาคเชิงลึก)"
+            },
+            {
+              "level": 3,
+              "text": "2.1 Testis (อัณฑะ): Capsule, Seminiferous Tubules, Sertoli Cells & Blood-Testis Barrier"
+            },
+            {
+              "level": 3,
+              "text": "2.2 Spermatogenesis vs Spermiogenesis (กระบวนการสร้างตัวอสุจิ)"
+            },
+            {
+              "level": 3,
+              "text": "2.3 Interstitial Tissue & Leydig Cells (เซลล์สร้างฮอร์โมนเพศชาย)"
+            },
+            {
+              "level": 3,
+              "text": "2.4 Intratesticular & Excurrent Duct System (ทางเดินอสุจิจาก Testis → Urethra)"
+            },
+            {
+              "level": 3,
+              "text": "2.5 Accessory Genital Glands (ต่อมเพศเสริม) & Prostate Zones"
+            },
+            {
+              "level": 3,
+              "text": "2.6 Penis (องคชาต): Erectile Bodies, Glands of Littré & Erection Mechanism"
+            },
+            {
+              "level": 2,
+              "text": "3. Visual & Diagram Walkthrough (วิเคราะห์ภาพสไลด์และแผนภาพจริง)"
+            },
+            {
+              "level": 3,
+              "text": "Diagram A: Spermatogenesis, Spermiogenesis & Blood-Testis Barrier Compartments"
+            },
+            {
+              "level": 3,
+              "text": "Visual 1: Seminiferous Tubule, Sertoli Cells & Spermatogonia (ch12_seminiferous_tubule_sertoli_btb.png)"
+            },
+            {
+              "level": 3,
+              "text": "Visual 2: Germ Cell Stages & 4 Phases of Spermiogenesis (ch12_spermatogenesis_spermiogenesis.png)"
+            },
+            {
+              "level": 3,
+              "text": "Visual 3: Leydig Cells, Blood-Testis Barrier & Excretory Duct Transition (ch12_leydig_cells_interstitium.png)"
+            },
+            {
+              "level": 3,
+              "text": "Visual 4: Intratesticular & Excurrent Ducts Differential (ch12_rete_testis_efferent_epididymis.png)"
+            },
+            {
+              "level": 3,
+              "text": "Visual 5: Ejaculatory Duct, Seminal Vesicle & Prostate Gland (ch12_vas_deferens_seminal_vesicle.png)"
+            },
+            {
+              "level": 3,
+              "text": "Visual 6: Prostatic Concretion, Bulbourethral Gland & Penis (ch12_prostate_corpora_amylacea_penis.png)"
+            },
+            {
+              "level": 3,
+              "text": "Diagram B: Male Excurrent Ducts & Accessory Glands Architectural Fingerprints"
+            },
+            {
+              "level": 2,
+              "text": "4. Comparison Tables & Exam Traps (ตารางเปรียบเทียบและจุดดักข้อสอบ)"
+            },
+            {
+              "level": 3,
+              "text": "Table 1: Spermatogenic Cells & Sertoli vs Leydig Cells (Master Lab ID Table — อิงภาพ Labfinal p.59!)"
+            },
+            {
+              "level": 3,
+              "text": "Table 2: Apical Specializations & Lumen Architecture Trap (Cilia vs Microvilli vs Stereocilia)"
+            },
+            {
+              "level": 3,
+              "text": "Table 3: Male Accessory Glands & Homology Summary"
+            },
+            {
+              "level": 2,
+              "text": "5. Targeted Mock Questions & Full Distractor Analysis (เก็งข้อสอบพร้อมวิเคราะห์ตัวลวง)"
+            },
+            {
+              "level": 3,
+              "text": "Question 1 (Apical Specialization & Excurrent Ducts — สไตล์ DTMU57 Lec Q1, Q4 & Lab Q17)"
+            },
+            {
+              "level": 3,
+              "text": "Question 2 (Seminiferous Tubule Identification & Spermiogenesis — สไตล์ DTMU57 Lab Extra X & Quiz 12 Q1)"
+            },
+            {
+              "level": 3,
+              "text": "Question 3 (Blood-Testis Barrier & Autoimmune Infertility — 2nd/3rd-Order Mechanism)"
+            },
+            {
+              "level": 3,
+              "text": "Question 4 (Spermiogenesis 4 Phases & Ultrastructure — 2nd-Order Concept)"
+            },
+            {
+              "level": 3,
+              "text": "Question 5 (Ductus Deferens vs Ejaculatory Duct vs Seminal Vesicle — สไตล์ Quiz 12 Q3 & DTMU57 Lab Q41)"
+            },
+            {
+              "level": 3,
+              "text": "Question 6 (Prostate Gland Zones, Corpora Amylacea & Stroma — สไตล์ DTMU57 Lec Q2 & Lab Q27)"
+            },
+            {
+              "level": 3,
+              "text": "Question 7 (Homology & Bulbourethral Gland — สไตล์ DTMU57 Lec Q3!)"
+            },
+            {
+              "level": 3,
+              "text": "Question 8 (Penile Erectile Tissue, Glands of Littré & Erection Mechanism — สไตล์ DTMU57 Lab Q23)"
+            },
+            {
+              "level": 3,
+              "text": "Answer Key & Full Distractor Analysis (เฉลยละเอียดและวิเคราะห์ตัวลวง)"
+            }
+          ]
+        },
+        {
+          "id": "dtan203-13_Organs_of_Special_Senses",
+          "title": "บทที่ 13: อวัยวะรับความรู้สึกพิเศษ (Organs of Special Senses)",
+          "shortTitle": "Organs of Special Senses",
+          "group": "DTAN203 Organs Final",
+          "badge": "13",
+          "order": 13,
+          "path": "./subjects/microanatomy/summaries_dtan203_organs/13_Organs_of_Special_Senses.md",
+          "relPath": "summaries_dtan203_organs/13_Organs_of_Special_Senses.md",
+          "words": 6650,
+          "headings": [
+            {
+              "level": 1,
+              "text": "บทที่ 13: อวัยวะรับความรู้สึกพิเศษ (Organs of Special Senses)"
+            },
+            {
+              "level": 2,
+              "text": "1. Exam Blueprint & High-Yield Overview (แผนผังแนวข้อสอบและจุดเน้นสำคัญ)"
+            },
+            {
+              "level": 3,
+              "text": "จุดยุทธศาสตร์ที่ออกสอบจริงใน 57_Micro_final & Quiz 13"
+            },
+            {
+              "level": 2,
+              "text": "2. Deep Mechanism & Histological Structure (กลไกและโครงสร้างทางจุลกายวิภาคศาสตร์เชิงลึก)"
+            },
+            {
+              "level": 3,
+              "text": "2.1 Organ of Vision (อวัยวะรับภาพ: ลูกตาและโครงสร้างประกอบ)"
+            },
+            {
+              "level": 3,
+              "text": "2.2 Organ of Hearing and Balance (หูชั้นใน: การได้ยินและการทรงตัว)"
+            },
+            {
+              "level": 3,
+              "text": "2.3 Organ of Olfaction (อวัยวะรับกลิ่น: Olfactory Mucosa)"
+            },
+            {
+              "level": 3,
+              "text": "2.4 Organ of Gustation (อวัยวะรับรส: Taste Buds)"
+            },
+            {
+              "level": 2,
+              "text": "3. Visual & Diagram Walkthrough (การเจาะลึกภาพจริงและแผนภาพทีละจุด)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 1: โครงสร้าง 5 ชั้นของกระจกตา (Layers of Cornea)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 2: รอยต่อ Corneoscleral Junction (Limbus) และระบบระบาย Aqueous Humor"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 3: จอประสาทตา 10 ชั้น (10 Layers of Neural Retina)"
+            },
+            {
+              "level": 3,
+              "text": "แผนภาพที่ 1: กลไกทางเดินน้ำ Aqueous Humor และทิศทางแสง vs กระแสประสาทใน Retina"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 4: โครงสร้าง Cochlea, Scala Media, Stria Vascularis และ Organ of Corti"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 5: Macula ใน Utricle และ Saccule พร้อม Otolithic Membrane"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 6: Crista Ampullaris และ Cupula (ไม่มี Otoliths!)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 7: โครงสร้างของ Taste Bud (ต่อมรับรส)"
+            },
+            {
+              "level": 2,
+              "text": "4. Comparison Tables & Exam Traps (ตารางเปรียบเทียบและกับดักข้อสอบ)"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 1: เปรียบเทียบโครงสร้างสำคัญในตา (Cornea, Lens, Ciliary Epithelium, Iridial Epithelium)"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 2: สรุป 10 ชั้นของ Neural Retina (เรียงจาก นอก → ใน)"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 3: เปรียบเทียบตัวรับเสียงและการทรงตัวในหูชั้นใน (*Crista ampullaris* vs *Macula* vs *Organ of Corti*) — สไลด์หน้า 33!"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 4: เปรียบเทียบตัวรับเคมี (*Olfactory Mucosa* vs *Respiratory Mucosa* vs *Taste Bud*)"
+            },
+            {
+              "level": 2,
+              "text": "5. Targeted Mock Questions & Full Distractor Analysis (แนวข้อสอบจำลองและวิเคราะห์ตัวเลือก)"
+            },
+            {
+              "level": 3,
+              "text": "คำถามที่ 1 (2nd-order Clinical & Histological Correlation — Retina & Lab Spotter)"
+            },
+            {
+              "level": 3,
+              "text": "คำถามที่ 2 (3rd-order Clinical Integration — Vestibular System)"
+            },
+            {
+              "level": 3,
+              "text": "คำถามที่ 3 (Lab Spotter Upside-Down Orientation — Cochlea)"
+            },
+            {
+              "level": 3,
+              "text": "คำถามที่ 4 (2nd-order Mechanism & Pitfall — Cornea, Limbus & Glaucoma)"
+            },
+            {
+              "level": 3,
+              "text": "คำถามที่ 5 (Lab Paired-Slide Comparison — Olfaction vs Respiratory)"
+            },
+            {
+              "level": 3,
+              "text": "คำถามที่ 6 (Mechanism & Differential — Lens & Retinal Landmarks)"
+            },
+            {
+              "level": 3,
+              "text": "คำถามที่ 7 (Multi-Concept Trap — Taste Buds & Chemoreception)"
+            },
+            {
+              "level": 3,
+              "text": "คำถามที่ 8 (Structure-Function Deep Dive — Iris & Ciliary Body)"
+            },
+            {
+              "level": 3,
+              "text": "เฉลยละเอียดและวิเคราะห์ตัวตัด (Answer Key & Full Distractor Analysis)"
+            }
+          ]
+        },
+        {
+          "id": "dtan203-14_Endocrine_Glands",
+          "title": "บทที่ 14: ระบบต่อมไร้ท่อ (Endocrine Glands)",
+          "shortTitle": "Endocrine Glands",
+          "group": "DTAN203 Organs Final",
+          "badge": "14",
+          "order": 14,
+          "path": "./subjects/microanatomy/summaries_dtan203_organs/14_Endocrine_Glands.md",
+          "relPath": "summaries_dtan203_organs/14_Endocrine_Glands.md",
+          "words": 5540,
+          "headings": [
+            {
+              "level": 1,
+              "text": "บทที่ 14: ระบบต่อมไร้ท่อ (Endocrine Glands)"
+            },
+            {
+              "level": 2,
+              "text": "1. Exam Blueprint & High-Yield Overview (แผนผังแนวข้อสอบและจุดเน้นสำคัญ)"
+            },
+            {
+              "level": 3,
+              "text": "จุดยุทธศาสตร์ที่ออกสอบจริงใน 57_Micro_final & Quiz 14 (และดาวแดง ★ ใน ann_14)"
+            },
+            {
+              "level": 2,
+              "text": "2. Deep Mechanism & Histological Structure (กลไกและโครงสร้างทางจุลกายวิภาคศาสตร์เชิงลึก)"
+            },
+            {
+              "level": 3,
+              "text": "2.0 General Characteristics of Endocrine Glands (ลักษณะทั่วไปของต่อมไร้ท่อ)"
+            },
+            {
+              "level": 3,
+              "text": "2.1 Pituitary Gland / Hypophysis (\"The Master Endocrine Gland\")"
+            },
+            {
+              "level": 3,
+              "text": "2.2 Pineal Gland / Epiphysis Cerebri (\"Biological Clock\")"
+            },
+            {
+              "level": 3,
+              "text": "2.3 Thyroid Gland (ต่อมไทรอยด์)"
+            },
+            {
+              "level": 3,
+              "text": "2.4 Parathyroid Gland (ต่อมพาราไทรอยด์)"
+            },
+            {
+              "level": 3,
+              "text": "2.5 Adrenal / Suprarenal Gland (ต่อมหมวกไต)"
+            },
+            {
+              "level": 3,
+              "text": "2.6 Islets of Langerhans (Endocrine Pancreas) ★"
+            },
+            {
+              "level": 2,
+              "text": "3. Visual & Diagram Walkthrough (การเจาะลึกภาพจริงและแผนภาพทีละจุด)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 1: ระบบไหลเวียน Hypothalamo-hypophyseal Portal System ของต่อมใต้สมองส่วนหน้า"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 2: การจำแนกเซลล์ของ Anterior Lobe (Pars Distalis) บน EM, H&E และ Special Stain"
+            },
+            {
+              "level": 3,
+              "text": "แผนภาพที่ 1: ระบบควบคุมคู่ของ Hypothalamus–Pituitary และอวัยวะเป้าหมาย (พร้อมกับดัก!)"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 3: โครงสร้าง Pars Nervosa — Unmyelinated Axons, Herring Bodies และ Pituicytes"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 4: ต่อมไทรอยด์ — Follicular Cells, Colloid (Scalloped Edge) และกลไกสร้าง T3, T4"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 5: ต่อมพาราไทรอยด์ — Principal (Chief) Cells, Oxyphil Cells และ Adipose Tissue"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 6: ต่อมหมวกไตชั้นนอก (Adrenal Cortex: ZG, ZF, ZR) และ Spongiocytes"
+            },
+            {
+              "level": 3,
+              "text": "แผนภาพที่ 2: การควบคุมสมดุลแคลเซียม (PTH vs Calcitonin) และวงจร Cortisol–Medulla"
+            },
+            {
+              "level": 3,
+              "text": "ภาพที่ 7: ตับอ่อนส่วนไร้ท่อ (Islets of Langerhans) และการย้อม Immunofluorescence (Mouse vs Human)"
+            },
+            {
+              "level": 2,
+              "text": "4. Comparison Tables & Exam Traps (ตารางเปรียบเทียบและกับดักข้อสอบ)"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 1: สรุปจุดกำเนิดทางตัวอ่อน (Embryological Origin) และจุดเก็บฮอร์โมนของต่อมไร้ท่อ"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 2: เปรียบเทียบเซลล์ควบคุมแคลเซียม (Thyroid Follicular vs C Cells vs Parathyroid Chief vs Oxyphil)"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 3: สรุป 4 ชั้นของ Adrenal Gland (ZG vs ZF vs ZR vs Medulla) — ตรงตาม Lab Q40!"
+            },
+            {
+              "level": 3,
+              "text": "ตารางที่ 4: เปรียบเทียบเซลล์ใน Pituitary Pars Distalis (จำด้วยสูตร **\"B-FLAT\"**)"
+            },
+            {
+              "level": 2,
+              "text": "5. Targeted Mock Questions & Full Distractor Analysis (แนวข้อสอบจำลองและวิเคราะห์ตัวเลือก)"
+            },
+            {
+              "level": 3,
+              "text": "คำถามที่ 1 (2nd-order Axis & Pituitary Target Specificity — แนว 57_Micro_final Lec Q3 & Q6)"
+            },
+            {
+              "level": 3,
+              "text": "คำถามที่ 2 (Histology–Hormone Correlation — Adrenal Cortex vs Medulla — แนว 57_Micro_final Lec Q1)"
+            },
+            {
+              "level": 3,
+              "text": "คำถามที่ 3 (Thyroid State & Mechanism Trap — แนว 57_Micro_final Lec Q2 & Lab Q38)"
+            },
+            {
+              "level": 3,
+              "text": "คำถามที่ 4 (Lab Spotter Identification — Pineal Gland — แนว 57_Micro_final Lec Q4 & Lab Q28)"
+            },
+            {
+              "level": 3,
+              "text": "คำถามที่ 5 (Parathyroid & Calcium Homeostasis — แนว 57_Micro_final Lec Q5 & Quiz 14 Q3)"
+            },
+            {
+              "level": 3,
+              "text": "คำถามที่ 6 (Lab Spotter — Adrenal Gland Dual Regulation & Origin — แนว 57_Micro_final Lab Q33 & Q40)"
+            },
+            {
+              "level": 3,
+              "text": "คำถามที่ 7 (Lab Spotter — Islets of Langerhans Immunofluorescence — แนว 57_Micro_final Lab Q1, Q9, Q32)"
+            },
+            {
+              "level": 3,
+              "text": "คำถามที่ 8 (3rd-order Pituitary Histology & Ultrastructure — Pars Distalis vs Pars Nervosa)"
+            },
+            {
+              "level": 3,
+              "text": "เฉลยละเอียดและวิเคราะห์ตัวตัด (Answer Key & Full Distractor Analysis)"
+            }
+          ]
+        },
+        {
+          "id": "dtan203-15_DTAN203_Lab_Final_Spotter_and_Mock_Exam",
+          "title": "DTAN203 Organs Labfinal Spotter & Past-Paper Master Guide",
+          "shortTitle": "DTAN203 Labfinal 94p & Mock (20 Q)",
+          "group": "DTAN203 Organs Final",
+          "badge": "15",
+          "order": 15,
+          "path": "./subjects/microanatomy/summaries_dtan203_organs/15_DTAN203_Lab_Final_Spotter_and_Mock_Exam.md",
+          "relPath": "summaries_dtan203_organs/15_DTAN203_Lab_Final_Spotter_and_Mock_Exam.md",
+          "words": 9629,
+          "headings": [
+            {
+              "level": 1,
+              "text": "DTAN203 Organs Labfinal Spotter & Past-Paper Master Guide"
+            },
+            {
+              "level": 2,
+              "text": "1. DTAN203 Final Exam & Labfinal Blueprint"
+            },
+            {
+              "level": 3,
+              "text": "1.1 โครงสร้างข้อสอบ Lecture (50 ข้อ) และรูปแบบเฉพาะของอาจารย์ผู้สอน"
+            },
+            {
+              "level": 3,
+              "text": "1.2 แผนที่ครบ 94 หน้าของ Labfinal.pdf และความเชื่อมโยงกับ Lab_Manual (60 หน้า) + Quiz_8-14"
+            },
+            {
+              "level": 2,
+              "text": "2. Low-Power to High-Power Rapid Spotter Algorithm"
+            },
+            {
+              "level": 2,
+              "text": "3. Complete Organ-by-Organ Look-Alike Differential Diagnosis Matrix (ตารางแยกสไลด์หน้าตาคล้ายกัน — จุดตาย Labfinal!)"
+            },
+            {
+              "level": 3,
+              "text": "3.1 กลุ่มเยื่อบุหลายชั้น (Stratified Squamous) และทางเดินอาหาร (GI Tract)"
+            },
+            {
+              "level": 3,
+              "text": "3.2 กลุ่มต่อมช่วยย่อยและระบบทางเดินปัสสาวะ (Pancreas / Liver / Gallbladder & Urinary)"
+            },
+            {
+              "level": 3,
+              "text": "3.3 กลุ่มระบบสืบพันธุ์ (Male & Female) และกลุ่มต่อมไร้ท่อ (Endocrine) + รับความรู้สึก (Special Senses)"
+            },
+            {
+              "level": 2,
+              "text": "4. Labfinal Visual Spotter Walkthroughs (เจาะสไลด์แล็ปจริง Point-by-Point)"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 1: Fundic Glands of Stomach (Labfinal.pdf p.12 — Slide no. D3-87)"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 2: Gastro-Duodenal Junction (Labfinal.pdf p.17 — Slide no. 63)"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 3: Colon & Taeniae Coli (Labfinal.pdf p.30 — Slide no. D4-01)"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 4: Pancreas & Liver — Islets Immunofluorescence & Portal Triad / Pig vs Human Liver"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 5: Kidney Special Landmarks & Papillary Duct Trap (Labfinal.pdf p.48 — 0-text Instructor Slide)"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 6: Male Reproductive Spotter Sheet (Labfinal.pdf p.59 — 0-text Instructor Spotter)"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 7: Endometrial Phases (ch11_endometrial_phases.png — ตรงกับ Labfinal p.52 & Quiz 11 Q4 & 57_Micro_final Lab Q15, Q29, p.16)"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 8: Pituitary Gland — Pars Distalis (Labfinal.pdf p.74 — Slide D4-50/52)"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 9: Thyroid Gland — Active State & C Cells (Labfinal.pdf p.82 — Slide 78)"
+            },
+            {
+              "level": 3,
+              "text": "Spotter 10: Adrenal Gland — Cortex Zones & Medulla (Labfinal.pdf p.88 — Slide 80)"
+            },
+            {
+              "level": 2,
+              "text": "5. Top 20 Recurring 57_Micro_final & Quiz_8-14 Exam Traps"
+            },
+            {
+              "level": 3,
+              "text": "กลุ่มที่ 1: ทางเดินอาหาร ตับ ตับอ่อน (Ch 8–9)"
+            },
+            {
+              "level": 3,
+              "text": "กลุ่มที่ 2: ระบบขับถ่ายปัสสาวะ (Ch 10)"
+            },
+            {
+              "level": 3,
+              "text": "กลุ่มที่ 3: ระบบสืบพันธุ์ชาย–หญิง (Ch 11–12)"
+            },
+            {
+              "level": 3,
+              "text": "กลุ่มที่ 4: อวัยวะรับความรู้สึกพิเศษ & ต่อมไร้ท่อ (Ch 13–14)"
+            },
+            {
+              "level": 2,
+              "text": "6. Full 20-Question DTAN203 Final Mock Exam"
+            },
+            {
+              "level": 3,
+              "text": "Part A: Lecture 2nd/3rd-Order MCQs (10 ข้อ)"
+            },
+            {
+              "level": 3,
+              "text": "Part B: Two-Part Lab Spotter Questions (10 ข้อ × ก./ข.)"
+            },
+            {
+              "level": 2,
+              "text": "7. Exhaustive Answer Key & Distractor Analysis (เฉลยละเอียดพร้อมวิเคราะห์จุดตัดตัวเลือกผิด)"
+            },
+            {
+              "level": 3,
+              "text": "เฉลย Part A: Lecture MCQs (ข้อ 1–10)"
+            },
+            {
+              "level": 3,
+              "text": "เฉลย Part B: Lab Spotter Key (ข้อ 11–20)"
+            }
+          ]
+        },
+        {
+          "id": "graphify-report",
+          "title": "Graph Report - microanatomy_final  (2026-12-04)",
+          "shortTitle": "Graphify Audit Report",
+          "group": "Graphify Knowledge Graph",
+          "badge": "GRAPH",
+          "order": 501,
+          "path": "./subjects/microanatomy/graphify/GRAPH_REPORT.md",
+          "relPath": "graphify/GRAPH_REPORT.md",
+          "words": 5198,
+          "headings": [
+            {
+              "level": 1,
+              "text": "Graph Report - microanatomy_final  (2026-12-04)"
+            },
+            {
+              "level": 2,
+              "text": "Corpus Check"
+            },
+            {
+              "level": 2,
+              "text": "Summary"
+            },
+            {
+              "level": 2,
+              "text": "Community Hubs (Navigation)"
+            },
+            {
+              "level": 2,
+              "text": "God Nodes (most connected - your core abstractions)"
+            },
+            {
+              "level": 2,
+              "text": "Surprising Connections (you probably didn't know these)"
+            },
+            {
+              "level": 2,
+              "text": "Hyperedges (group relationships)"
+            },
+            {
+              "level": 2,
+              "text": "Communities (42 total, 1 thin omitted)"
+            },
+            {
+              "level": 3,
+              "text": "Community 0 - \"Blood & Hemopoiesis Core\""
+            },
+            {
+              "level": 3,
+              "text": "Community 1 - \"Female & Male Reproductive Systems\""
+            },
+            {
+              "level": 3,
+              "text": "Community 2 - \"Nervous & Muscle Foundations\""
+            },
+            {
+              "level": 3,
+              "text": "Community 3 - \"Blood & Hemopoiesis Verbal & Lab Rules\""
+            },
+            {
+              "level": 3,
+              "text": "Community 4 - \"GI Tract & Vagina-Esophagus Differentials\""
+            },
+            {
+              "level": 3,
+              "text": "Community 5 - \"DTAN212 Lab Spotter & Top 20 Traps\""
+            },
+            {
+              "level": 3,
+              "text": "Community 6 - \"Blood Corpuscles Chapter Outline\""
+            },
+            {
+              "level": 3,
+              "text": "Community 7 - \"Female Reproductive Chapter Outline\""
+            },
+            {
+              "level": 3,
+              "text": "Community 8 - \"Male Reproductive Chapter Outline\""
+            },
+            {
+              "level": 3,
+              "text": "Community 9 - \"Nervous Tissue Chapter Outline\""
+            },
+            {
+              "level": 3,
+              "text": "Community 10 - \"Urinary System Chapter Outline\""
+            },
+            {
+              "level": 3,
+              "text": "Community 11 - \"Hemopoiesis Chapter Outline\""
+            },
+            {
+              "level": 3,
+              "text": "Community 12 - \"GI Tract Chapter Outline\""
+            },
+            {
+              "level": 3,
+              "text": "Community 13 - \"Urinary Nephron & Tubule Differentials\""
+            },
+            {
+              "level": 3,
+              "text": "Community 14 - \"Endocrine Glands Chapter Outline\""
+            },
+            {
+              "level": 3,
+              "text": "Community 15 - \"Endocrine & Bone Deep Mechanisms\""
+            },
+            {
+              "level": 3,
+              "text": "Community 16 - \"Endocrine Pituitary, Thyroid & Adrenal\""
+            },
+            {
+              "level": 3,
+              "text": "Community 17 - \"DTAN203 Labfinal 94p Blueprint\""
+            },
+            {
+              "level": 3,
+              "text": "Community 18 - \"Bone Cells, Osteon & Remodeling\""
+            },
+            {
+              "level": 3,
+              "text": "Community 19 - \"Bone Tissue Chapter Outline\""
+            },
+            {
+              "level": 3,
+              "text": "Community 20 - \"Pancreas, Liver Lobules & Biliary\""
+            },
+            {
+              "level": 3,
+              "text": "Community 21 - \"Pancreas & Liver Chapter Outline\""
+            },
+            {
+              "level": 3,
+              "text": "Community 22 - \"Special Senses Retina, Cornea & Cochlea\""
+            },
+            {
+              "level": 3,
+              "text": "Community 23 - \"Muscle Tissue Chapter Outline\""
+            },
+            {
+              "level": 3,
+              "text": "Community 24 - \"Nervous Verbal Notes & CNS Spotters\""
+            },
+            {
+              "level": 3,
+              "text": "Community 25 - \"Ground vs Decal Bone Lab Spotters\""
+            },
+            {
+              "level": 3,
+              "text": "Community 26 - \"Bone Verbal Notes & Endochondral Traps\""
+            },
+            {
+              "level": 3,
+              "text": "Community 27 - \"Cardiac Diad vs Skeletal Triad\""
+            },
+            {
+              "level": 3,
+              "text": "Community 28 - \"Master Index & Source Directory\""
+            },
+            {
+              "level": 3,
+              "text": "Community 29 - \"Muscle Verbal Notes & Sarcomere Rules\""
+            },
+            {
+              "level": 3,
+              "text": "Community 30 - \"Vision Organ (Eye) Outline\""
+            },
+            {
+              "level": 3,
+              "text": "Community 31 - \"DTMU58 Cross-Chapter Prediction Matrix\""
+            },
+            {
+              "level": 3,
+              "text": "Community 32 - \"Special Senses Visual Walkthroughs\""
+            },
+            {
+              "level": 3,
+              "text": "Community 33 - \"Special Senses Mock Questions\""
+            },
+            {
+              "level": 3,
+              "text": "Community 34 - \"Special Senses Answer Key\""
+            },
+            {
+              "level": 3,
+              "text": "Community 35 - \"Myelination, Node of Ranvier & CNS Tracts\""
+            },
+            {
+              "level": 3,
+              "text": "Community 36 - \"Nervous YouTube Transcripts Outline\""
+            },
+            {
+              "level": 3,
+              "text": "Community 37 - \"Special Senses Olfaction & Gustation\""
+            },
+            {
+              "level": 3,
+              "text": "Community 38 - \"Hearing & Vestibular Apparatus Outline\""
+            },
+            {
+              "level": 3,
+              "text": "Community 39 - \"Special Senses Comparison Tables\""
+            },
+            {
+              "level": 3,
+              "text": "Community 41 - \"Eye Fibrous Coat (Cornea & Limbus)\""
+            },
+            {
+              "level": 2,
+              "text": "Ambiguous Edges - Review These"
+            },
+            {
+              "level": 2,
+              "text": "Knowledge Gaps"
+            },
+            {
+              "level": 2,
+              "text": "Suggested Questions"
+            },
+            {
+              "level": 3,
+              "text": "Low-confidence Hints"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
