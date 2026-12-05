@@ -1,10 +1,14 @@
 {
   "name": "web_reader",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "sync": "node scripts/sync-content.mjs",
+    "sync": "node scripts/sync-content.mjs && node scripts/build-registry.mjs",
+    "registry": "node scripts/build-registry.mjs",
+    "subject:list": "node scripts/manage-subject.mjs list",
+    "subject:add": "node scripts/manage-subject.mjs add",
+    "subject:remove": "node scripts/manage-subject.mjs remove",
     "predev": "npm run sync",
     "dev": "vite --host 0.0.0.0 --port 5173",
     "prebuild": "npm run sync",

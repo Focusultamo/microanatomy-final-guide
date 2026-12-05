@@ -29,8 +29,7 @@ function directPublicStaticPlugin() {
       server.middlewares.use((req, res, next) => {
         const cleanPath = decodeURIComponent((req.url || '/').split('?')[0]);
         if (
-          cleanPath.startsWith('/content/') ||
-          cleanPath.startsWith('/images/') ||
+          cleanPath.startsWith('/subjects/') ||
           cleanPath.startsWith('/icons/') ||
           cleanPath === '/manifest.json' ||
           cleanPath === '/sw.js'
@@ -41,17 +40,10 @@ function directPublicStaticPlugin() {
             res.statusCode = 200;
             res.setHeader('Content-Type', MIME_MAP[ext] || 'application/octet-stream');
             res.setHeader('Cache-Control', 'no-cache');
-            console.log(`[vite-static] 200 ${req.method} ${cleanPath} (host=${req.headers.host})`);
             fs.createReadStream(target).pipe(res);
             return;
           }
-          console.log(`[vite-static] MISS ${req.method} ${cleanPath} -> next()`);
         }
-        res.on('finish', () => {
-          if (res.statusCode >= 400) {
-            console.log(`[vite-http] ${res.statusCode} ${req.method} ${req.url} (host=${req.headers.host})`);
-          }
-        });
         next();
       });
     },

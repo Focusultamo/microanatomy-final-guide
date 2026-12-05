@@ -1,0 +1,64 @@
+{
+  "slug": "microanatomy",
+  "code": "DTAN212 + DTAN203",
+  "monogram": "MA",
+  "title": "Microanatomy Year 2 Final",
+  "subtitle": "Tissues Final + Organs Final + @DTMU58 Live Lectures + Labfinal 94p",
+  "description": "สรุปเชิงลึก Microanatomy ปี 2 ปลายภาค ครบ 14 บท (Bone, Blood, Hemopoiesis, Muscle, Nerve, GI, Liver/Pancreas, Urinary, Female/Male Repro, Special Senses, Endocrine), คำพูดเน้นจากคลิปสอนสด 6 คลิป, Lab Spotter & ข้อสอบจำลอง 155+ ข้อ พร้อม Graphify Knowledge Graph",
+  "year": "Year 2",
+  "term": "Final",
+  "accentHue": 192,
+  "defaultDoc": "master-guide",
+  "tags": ["DTAN212", "DTAN203", "Histology", "Lab Spotter", "@DTMU58"],
+  "groupOrder": [
+    "Core Overview",
+    "DTAN212 Tissues Final",
+    "@DTMU58 YouTube Lectures",
+    "DTAN203 Organs Final",
+    "Graphify Knowledge Graph"
+  ],
+  "folderGroups": {
+    "summaries_dtan212_tissues": "DTAN212 Tissues Final",
+    "youtube_transcripts_dtan212": "@DTMU58 YouTube Lectures",
+    "summaries_dtan203_organs": "DTAN203 Organs Final",
+    "graphify": "Graphify Knowledge Graph"
+  },
+  "docOverrides": {
+    "master-guide.md": { "id": "master-guide", "shortTitle": "Master Guide (หน้าหลักวิชา)", "group": "Core Overview", "badge": "MAIN", "order": 1 },
+    "README_MASTER_INDEX.md": { "id": "master-index", "shortTitle": "สารบัญกลาง & แหล่งอ้างอิง", "group": "Core Overview", "badge": "INDEX", "order": 2 },
+    "summaries_dtan212_tissues/01_Bone_Tissue_and_Ossification.md": { "id": "dtan212-01_Bone_Tissue_and_Ossification", "shortTitle": "Bone Tissue & Ossification", "badge": "01" },
+    "summaries_dtan212_tissues/02_Blood_Corpuscles.md": { "id": "dtan212-02_Blood_Corpuscles", "shortTitle": "Blood Corpuscles", "badge": "02" },
+    "summaries_dtan212_tissues/03_Hemopoiesis_and_Bone_Marrow.md": { "id": "dtan212-03_Hemopoiesis_and_Bone_Marrow", "shortTitle": "Hemopoiesis & Bone Marrow", "badge": "03" },
+    "summaries_dtan212_tissues/04_Muscle_Tissue.md": { "id": "dtan212-04_Muscle_Tissue", "shortTitle": "Muscle Tissue", "badge": "04" },
+    "summaries_dtan212_tissues/05_Nervous_Tissue.md": { "id": "dtan212-05_Nervous_Tissue", "shortTitle": "Nervous Tissue", "badge": "05" },
+    "summaries_dtan212_tissues/06_DTAN212_Lab_Spotter_and_Mock_Exam.md": { "id": "dtan212-06_DTAN212_Lab_Spotter_and_Mock_Exam", "shortTitle": "DTAN212 Lab Spotter & Mock (25 Q)", "badge": "06" },
+    "youtube_transcripts_dtan212/01_Bone_Lecture_Verbal_Notes.md": { "id": "yt-01_Bone_Lecture_Verbal_Notes", "shortTitle": "Bone Tissue (2) Verbal Notes", "badge": "YT 01" },
+    "youtube_transcripts_dtan212/02_Blood_Lecture_Verbal_Notes.md": { "id": "yt-02_Blood_Lecture_Verbal_Notes", "shortTitle": "Blood Corpuscles Verbal Notes", "badge": "YT 02" },
+    "youtube_transcripts_dtan212/03_Hemopoiesis_Lecture_Verbal_Notes.md": { "id": "yt-03_Hemopoiesis_Lecture_Verbal_Notes", "shortTitle": "Hemopoiesis Verbal Notes", "badge": "YT 03" },
+    "youtube_transcripts_dtan212/04_Muscle_Lecture_Verbal_Notes.md": { "id": "yt-04_Muscle_Lecture_Verbal_Notes", "shortTitle": "Muscle Tissue Verbal Notes", "badge": "YT 04" },
+    "youtube_transcripts_dtan212/05_Nervous_Part1_and_Part2_Verbal_Notes.md": { "id": "yt-05_Nervous_Part1_and_Part2_Verbal_Notes", "shortTitle": "Nervous (Pt 1 & 2) Verbal Notes", "badge": "YT 05" },
+    "summaries_dtan203_organs/08_GI_Tract_Esophagus_Stomach_Intestine.md": { "id": "dtan203-08_GI_Tract_Esophagus_Stomach_Intestine", "shortTitle": "GI Tract (Esophagus–Intestine)", "badge": "08" },
+    "summaries_dtan203_organs/09_Pancreas_Liver_Gallbladder.md": { "id": "dtan203-09_Pancreas_Liver_Gallbladder", "shortTitle": "Pancreas, Liver & Gallbladder", "badge": "09" },
+    "summaries_dtan203_organs/10_Urinary_System.md": { "id": "dtan203-10_Urinary_System", "shortTitle": "Urinary System & Kidney", "badge": "10" },
+    "summaries_dtan203_organs/11_Female_Reproductive_System.md": { "id": "dtan203-11_Female_Reproductive_System", "shortTitle": "Female Reproductive System", "badge": "11" },
+    "summaries_dtan203_organs/12_Male_Reproductive_System.md": { "id": "dtan203-12_Male_Reproductive_System", "shortTitle": "Male Reproductive System", "badge": "12" },
+    "summaries_dtan203_organs/13_Organs_of_Special_Senses.md": { "id": "dtan203-13_Organs_of_Special_Senses", "shortTitle": "Organs of Special Senses", "badge": "13" },
+    "summaries_dtan203_organs/14_Endocrine_Glands.md": { "id": "dtan203-14_Endocrine_Glands", "shortTitle": "Endocrine Glands", "badge": "14" },
+    "summaries_dtan203_organs/15_DTAN203_Lab_Final_Spotter_and_Mock_Exam.md": { "id": "dtan203-15_DTAN203_Lab_Final_Spotter_and_Mock_Exam", "shortTitle": "DTAN203 Labfinal 94p & Mock (20 Q)", "badge": "15" },
+    "graphify/GRAPH_REPORT.md": { "id": "graphify-report", "shortTitle": "Graphify Audit Report", "group": "Graphify Knowledge Graph", "badge": "GRAPH" }
+  },
+  "quickLinks": [
+    { "label": "Master Guide", "docId": "master-guide" },
+    { "label": "DTAN212 Mock 25 Q", "docId": "dtan212-06_DTAN212_Lab_Spotter_and_Mock_Exam" },
+    { "label": "DTAN203 Labfinal 94p", "docId": "dtan203-15_DTAN203_Lab_Final_Spotter_and_Mock_Exam" },
+    { "label": "Knowledge Graph", "docId": "graph-viewer" }
+  ],
+  "youtubeTitles": {
+    "iOqNTppesuU": "Bone Tissue (2) [06/10/69] — @DTMU58",
+    "ELpIWtdwOnY": "Blood Corpuscles [15/10/69] — @DTMU58",
+    "asQR-8WuNM4": "Hemopoietic Tissue [29/10/69] — @DTMU58",
+    "LgqG1MQAXa8": "Muscle Tissue [04/11/69] — @DTMU58",
+    "zZE2nelugP8": "Nervous Tissue Part 1 [11/11/69] — @DTMU58",
+    "DIKNBTYDWRA": "Nervous Tissue Part 2 [13/11/69] — @DTMU58"
+  }
+}
