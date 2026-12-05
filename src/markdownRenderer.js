@@ -3,7 +3,7 @@ import katex from 'katex';
 import 'katex/dist/katex.min.css';
 import mermaid from 'mermaid';
 
-export const YOUTUBE_LECTURE_TITLES = {
+export const DEFAULT_YOUTUBE_TITLES = {
   iOqNTppesuU: 'Bone Tissue (2) [06/10/69] — @DTMU58',
   ELpIWtdwOnY: 'Blood Corpuscles [15/10/69] — @DTMU58',
   'asQR-8WuNM4': 'Hemopoietic Tissue [29/10/69] — @DTMU58',
@@ -19,70 +19,99 @@ export function formatSeconds(sec) {
   return `${String(mins).padStart(2, '0')}:${String(rem).padStart(2, '0')}`;
 }
 
-export function rewriteMarkdownPaths(raw) {
+export function rewriteMarkdownPaths(raw, context = {}) {
+  const slug = context.subjectSlug || 'microanatomy';
+  const subjectDocs = Array.isArray(context.subjectDocs) ? context.subjectDocs : [];
   let text = raw;
 
-  // Artifact images -> ./images/artifact/<file>
+  // Artifact images -> ./subjects/<slug>/images/artifact/<file>
   text = text.replace(
     /(?:file:\/\/)?\/home\/antigravity\/\.gemini\/jetski\/brain\/v1\/default\/jetski_remote_agents_3p_devbox\/fd9fa1e8-4226-4c2f-ac14-3138c3540813\/images\/([A-Za-z0-9_.-]+)/g,
-    './images/artifact/$1'
+    `./subjects/${slug}/images/artifact/$1`
   );
 
-  // Workspace images -> ./images/<dtan212|dtan203>/<file>
+  // Workspace images -> ./subjects/<slug>/images/<dtan212|dtan203>/<file>
   text = text.replace(
-    /(?:file:\/\/\/home\/antigravity\/microanatomy_final\/|\.\.\/)?assets\/images\/(dtan212|dtan203)\/([A-Za-z0-9_.-]+)/g,
-    './images/$1/$2'
+    /(?:file:\/\/\/home\/antigravity\/microanatomy_final\/|\.\.\/|\.\/)?assets\/images\/(dtan212|dtan203)\/([A-Za-z0-9_.-]+)/g,
+    `./subjects/${slug}/images/$1/$2`
   );
 
-  // Master Guide file link -> #doc=master-guide
+  // Generic subject relative images: images/... or ../images/... or ./images/... (for any future subject)
+  text = text.replace(
+    /(!\[[^\]]*\]\()(?:\.\.\/|\.\/)?images\/([^)\s]+)\)/g,
+    `$1./subjects/${slug}/images/$2)`
+  );
+
+  // Generic assets/images/... for future subjects
+  text = text.replace(
+    /(!\[[^\]]*\]\()(?:\.\.\/|\.\/)?assets\/images\/([^)\s]+)\)/g,
+    `$1./subjects/${slug}/images/$2)`
+  );
+
+  // Master Guide & Index links -> #subject=<slug>&doc=<id>
   text = text.replace(
     /file:\/\/\/home\/antigravity\/\.gemini\/jetski\/brain\/v1\/default\/jetski_remote_agents_3p_devbox\/fd9fa1e8-4226-4c2f-ac14-3138c3540813\/Microanatomy_Final_High_Yield_Master_Guide\.md(?:#[^)\s]*)?/g,
-    '#doc=master-guide'
+    `#subject=${slug}&doc=master-guide`
   );
-
-  // Master Index link -> #doc=master-index
   text = text.replace(
     /file:\/\/\/home\/antigravity\/microanatomy_final\/README_MASTER_INDEX\.md(?:#[^)\s]*)?/g,
-    '#doc=master-index'
+    `#subject=${slug}&doc=master-index`
   );
 
-  // DTAN212, DTAN203, YouTube verbal links -> #doc=<id>
+  // DTAN212, DTAN203, YouTube verbal links -> #subject=<slug>&doc=<id>
   text = text.replace(
     /file:\/\/\/home\/antigravity\/microanatomy_final\/summaries_dtan212_tissues\/([A-Za-z0-9_.-]+)\.md(?:#[^)\s]*)?/g,
-    '#doc=dtan212-$1'
+    `#subject=${slug}&doc=dtan212-$1`
   );
   text = text.replace(
     /file:\/\/\/home\/antigravity\/microanatomy_final\/summaries_dtan203_organs\/([A-Za-z0-9_.-]+)\.md(?:#[^)\s]*)?/g,
-    '#doc=dtan203-$1'
+    `#subject=${slug}&doc=dtan203-$1`
   );
   text = text.replace(
     /file:\/\/\/home\/antigravity\/microanatomy_final\/youtube_transcripts_dtan212\/([A-Za-z0-9_.-]+)\.md(?:#[^)\s]*)?/g,
-    '#doc=yt-$1'
+    `#subject=${slug}&doc=yt-$1`
   );
 
-  // Graphify report / html / wiki links
+  // Graphify report / html / wiki / json links
   text = text.replace(
     /file:\/\/\/home\/antigravity\/microanatomy_final\/graphify-out\/GRAPH_REPORT\.md/g,
-    '#doc=graphify-report'
+    `#subject=${slug}&doc=graphify-report`
   );
   text = text.replace(
     /file:\/\/\/home\/antigravity\/microanatomy_final\/graphify-out\/graph\.html/g,
-    '#doc=graph-viewer'
+    `#subject=${slug}&doc=graph-viewer`
   );
   text = text.replace(
     /file:\/\/\/home\/antigravity\/microanatomy_final\/graphify-out\/wiki\/index\.md/g,
-    '#doc=graphify-report'
+    `#subject=${slug}&doc=graphify-report`
   );
   text = text.replace(
     /file:\/\/\/home\/antigravity\/microanatomy_final\/graphify-out\/graph\.json/g,
-    './content/graphify/graph.json'
+    `./subjects/${slug}/graphify/graph.json`
   );
 
-  // Relative links inside summary folders (e.g. ./01_Bone...md or ../summaries_dtan212_tissues/...)
-  text = text.replace(/\((?:\.\.\/)?summaries_dtan212_tissues\/([A-Za-z0-9_.-]+)\.md\)/g, '(#doc=dtan212-$1)');
-  text = text.replace(/\((?:\.\.\/)?summaries_dtan203_organs\/([A-Za-z0-9_.-]+)\.md\)/g, '(#doc=dtan203-$1)');
-  text = text.replace(/\((?:\.\.\/)?youtube_transcripts_dtan212\/([A-Za-z0-9_.-]+)\.md\)/g, '(#doc=yt-$1)');
-  text = text.replace(/\((?:\.\.\/)?README_MASTER_INDEX\.md\)/g, '(#doc=master-index)');
+  // Relative microanatomy folder links
+  text = text.replace(/\((?:\.\.\/|\.\/)?summaries_dtan212_tissues\/([A-Za-z0-9_.-]+)\.md\)/g, `(#subject=${slug}&doc=dtan212-$1)`);
+  text = text.replace(/\((?:\.\.\/|\.\/)?summaries_dtan203_organs\/([A-Za-z0-9_.-]+)\.md\)/g, `(#subject=${slug}&doc=dtan203-$1)`);
+  text = text.replace(/\((?:\.\.\/|\.\/)?youtube_transcripts_dtan212\/([A-Za-z0-9_.-]+)\.md\)/g, `(#subject=${slug}&doc=yt-$1)`);
+  text = text.replace(/\((?:\.\.\/|\.\/)?README_MASTER_INDEX\.md\)/g, `(#subject=${slug}&doc=master-index)`);
+
+  // Generic relative .md links inside any subject -> resolve against subjectDocs
+  if (subjectDocs.length) {
+    text = text.replace(/(\[[^\]]+\]\()([^)\s#]+?\.md)(#[^)\s]*)?\)/g, (full, prefix, mdTarget, hashPart = '') => {
+      if (/^(?:https?:|file:|#)/i.test(mdTarget)) return full;
+      const cleaned = mdTarget.replace(/^(?:\.\.\/|\.\/)+/, '');
+      const base = cleaned.split('/').pop();
+      const hit =
+        subjectDocs.find((d) => d.relPath === cleaned) ||
+        subjectDocs.find((d) => d.relPath.endsWith(`/${cleaned}`)) ||
+        subjectDocs.find((d) => d.relPath.split('/').pop() === base);
+      if (hit) {
+        return `${prefix}#subject=${slug}&doc=${hit.id})`;
+      }
+      return full;
+    });
+  }
 
   return text;
 }
@@ -110,9 +139,8 @@ function renderInlineAndBlockMath(source, katexHtmlStore) {
     return `\n\nKATEXBLOCK${idx}TOKEN\n\n`;
   });
 
-  // Inline math $...$ (single line, avoids empty $$ and currency followed immediately by whitespace)
+  // Inline math $...$
   out = out.replace(/\$(?!\s)([^$\n]+?)(?<!\s)\$/g, (full, expr) => {
-    // Skip bare currency numbers like $100
     if (/^\d[\d,.\s]*$/.test(expr.trim())) {
       return full;
     }
@@ -212,8 +240,8 @@ function buildCarouselHtml(rawBlock, carouselIdx) {
   </section>`;
 }
 
-export function renderMarkdownDocument(rawMarkdown) {
-  let text = rewriteMarkdownPaths(rawMarkdown);
+export function renderMarkdownDocument(rawMarkdown, context = {}) {
+  let text = rewriteMarkdownPaths(rawMarkdown, context);
 
   const carousels = [];
   const mermaidBlocks = [];
@@ -221,46 +249,38 @@ export function renderMarkdownDocument(rawMarkdown) {
   const inlineCodeSpans = [];
   const katexStore = [];
 
-  // 1. Extract 4-backtick carousel blocks first
   text = text.replace(/````carousel\s*\n([\s\S]*?)````/g, (_, body) => {
     const id = carousels.length;
     carousels.push(buildCarouselHtml(body, id));
     return `\n\nCAROUSELSLOT${id}TOKEN\n\n`;
   });
 
-  // 2. Extract mermaid blocks
   text = text.replace(/```mermaid\s*\n([\s\S]*?)```/g, (_, body) => {
     const id = mermaidBlocks.length;
     mermaidBlocks.push(body.trim());
     return `\n\nMERMAIDSLOT${id}TOKEN\n\n`;
   });
 
-  // 3. Protect remaining fenced code blocks (3 or 4 backticks / tildes)
   text = text.replace(/(?:````|```)[\s\S]*?(?:````|```)/g, (block) => {
     const id = codeBlocks.length;
     codeBlocks.push(block);
     return `\n\nCODEBLOCK${id}TOKEN\n\n`;
   });
 
-  // 4. Protect inline code spans before math detection
   text = text.replace(/(`+)([^`\n]+?)\1/g, (span) => {
     const id = inlineCodeSpans.length;
     inlineCodeSpans.push(span);
     return `INLINECODE${id}TOKEN`;
   });
 
-  // 5. Render KaTeX math into protected tokens
   text = renderInlineAndBlockMath(text, katexStore);
 
-  // 6. Restore code blocks, inline code, and escaped dollars before Markdown parse
   text = text.replace(/INLINECODE(\d+)TOKEN/g, (_, i) => inlineCodeSpans[Number(i)]);
   text = text.replace(/CODEBLOCK(\d+)TOKEN/g, (_, i) => codeBlocks[Number(i)]);
   text = text.replace(/ESCAPEDDOLLARTOKEN/g, '$');
 
-  // 7. Parse GFM Markdown
   let html = marked.parse(text, { gfm: true, breaks: false });
 
-  // 8. Swap placeholders back in
   html = html.replace(/(?:<p>)?CAROUSELSLOT(\d+)TOKEN(?:<\/p>)?/g, (_, i) => carousels[Number(i)] || '');
   html = html.replace(/(?:<p>)?MERMAIDSLOT(\d+)TOKEN(?:<\/p>)?/g, (_, i) => {
     const idx = Number(i);
@@ -348,6 +368,8 @@ const ALERT_LABELS = {
 };
 
 export async function hydrateRenderedArticle(container, theme, callbacks) {
+  const ytTitleMap = { ...DEFAULT_YOUTUBE_TITLES, ...(callbacks.youtubeTitles || {}) };
+
   // 1. Transform GitHub Alert blockquotes
   const quotes = Array.from(container.querySelectorAll('blockquote'));
   for (const bq of quotes) {
@@ -388,22 +410,24 @@ export async function hydrateRenderedArticle(container, theme, callbacks) {
     wrap.appendChild(tbl);
   }
 
-  // 3. Upgrade YouTube timestamp links & doc links
+  // 3. Upgrade internal subject/doc links & YouTube timestamp pills
   const links = Array.from(container.querySelectorAll('a[href]'));
   for (const a of links) {
     const href = a.getAttribute('href') || '';
 
-    // Internal doc links (#doc=...)
-    if (href.startsWith('#doc=')) {
+    if (href.startsWith('#subject=') || href.startsWith('#doc=')) {
       a.addEventListener('click', (e) => {
         e.preventDefault();
-        const docId = href.slice('#doc='.length).split('#')[0];
-        callbacks.onOpenDoc?.(docId);
+        const params = new URLSearchParams(href.replace(/^#/, ''));
+        callbacks.onNavigateRoute?.({
+          subjectSlug: params.get('subject') || '',
+          docId: params.get('doc') || '',
+          headingId: params.get('h') || '',
+        });
       });
       continue;
     }
 
-    // Remaining file:// PDF links inside Master Index
     if (href.startsWith('file://')) {
       a.addEventListener('click', (e) => {
         e.preventDefault();
@@ -413,7 +437,6 @@ export async function hydrateRenderedArticle(container, theme, callbacks) {
       continue;
     }
 
-    // YouTube video & timestamp links
     const ytMatch = href.match(/^https?:\/\/(?:www\.)?youtu\.be\/([A-Za-z0-9_-]{11})(?:\?t=(\d+))?/i);
     if (ytMatch) {
       const videoId = ytMatch[1];
@@ -424,7 +447,7 @@ export async function hydrateRenderedArticle(container, theme, callbacks) {
       pill.dataset.videoId = videoId;
       pill.dataset.startSec = String(startSec);
       pill.dataset.originalHref = href;
-      pill.title = `เปิดคลิป ${YOUTUBE_LECTURE_TITLES[videoId] || videoId} ที่เวลา ${formatSeconds(startSec)}`;
+      pill.title = `เปิดคลิป ${ytTitleMap[videoId] || videoId} ที่เวลา ${formatSeconds(startSec)}`;
 
       const labelText = a.textContent.trim();
       pill.innerHTML = `<span class="yt-pill-icon">▶</span><span>${escapeHtml(labelText)}</span>`;
@@ -432,7 +455,7 @@ export async function hydrateRenderedArticle(container, theme, callbacks) {
         callbacks.onPlayYouTube?.({
           videoId,
           startSec,
-          title: YOUTUBE_LECTURE_TITLES[videoId] || `@DTMU58 Video (${videoId})`,
+          title: ytTitleMap[videoId] || `Lecture Clip (${videoId})`,
           originalHref: href,
         });
       });
@@ -440,14 +463,13 @@ export async function hydrateRenderedArticle(container, theme, callbacks) {
       continue;
     }
 
-    // Regular external links
     if (/^https?:\/\//i.test(href)) {
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
     }
   }
 
-  // 4. Hydrate Carousels with swipe + prev/next + thumbnails + lightbox
+  // 4. Hydrate Carousels
   const widgets = Array.from(container.querySelectorAll('.carousel-widget'));
   for (const widget of widgets) {
     let slides = [];
@@ -493,7 +515,6 @@ export async function hydrateRenderedArticle(container, theme, callbacks) {
     zoomBtn?.addEventListener('click', openCurrentZoom);
     mainImg?.addEventListener('click', openCurrentZoom);
 
-    // Touch swipe on iPad
     let touchStartX = 0;
     stageEl?.addEventListener(
       'touchstart',

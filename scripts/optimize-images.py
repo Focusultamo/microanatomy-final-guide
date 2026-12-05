@@ -1,8 +1,11 @@
 from pathlib import Path
 from PIL import Image
 
-images_dir = Path('/home/antigravity/microanatomy_final/web_reader/public/images')
-pngs = sorted(images_dir.rglob('*.png'))
+subjects_dir = Path('/home/antigravity/microanatomy_final/web_reader/public/subjects')
+pngs = sorted(
+    p for p in subjects_dir.rglob('*.png')
+    if 'images' in p.parts
+)
 
 before_total = 0
 after_total = 0
@@ -21,10 +24,8 @@ for p in pngs:
             resized_count += 1
 
         if work.mode == 'RGBA':
-            # Convert opaque RGBA images to RGB for smaller palette encoding
             alpha = work.getchannel('A')
-            extrema = alpha.getextrema()
-            if extrema == (255, 255):
+            if alpha.getextrema() == (255, 255):
                 work = work.convert('RGB')
 
         if work.mode == 'RGBA':

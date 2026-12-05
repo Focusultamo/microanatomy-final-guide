@@ -1,4 +1,4 @@
-const CACHE_NAME = 'microanat-reader-v3';
+const CACHE_NAME = 'highyield-hub-v4';
 const PRECACHE_URLS = [
   './',
   './index.html',
@@ -6,8 +6,7 @@ const PRECACHE_URLS = [
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',
-  './content/catalog.json',
-  './content/master-guide.md',
+  './subjects/registry.json',
 ];
 
 self.addEventListener('install', (event) => {
@@ -78,7 +77,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Content docs & app assets: network-first when online, cache fallback when offline
+  // Subject markdown docs, registry & app assets: network-first with offline cache fallback
   event.respondWith(
     fetch(request)
       .then((resp) => {
