@@ -1,4 +1,4 @@
-const CACHE_NAME = 'highyield-hub-v4';
+const CACHE_NAME = 'highyield-hub-v5';
 const PRECACHE_URLS = [
   './',
   './index.html',

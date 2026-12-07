@@ -1,0 +1,92 @@
+{
+  "slug": "dtan202-essential-gross",
+  "code": "DTAN202",
+  "monogram": "EG",
+  "title": "Essential Gross Anatomy (Midterm)",
+  "subtitle": "Head & Neck Deep Structures, Fascial Planes, Upper Limb & DTMU52–57 Lab/Mock",
+  "description": "สรุปเข้ม DTAN202 Midterm ครบ 6 บท (Pharynx, Larynx, Vascular H&N, Lymphatics, Fascial Planes & Odontogenic Spaces, Upper Limb & Brachial Plexus) พร้อมตาราง S-C-A-L-P ที่อาจารย์อนุมัติ, จุดปักแล็บ 40 สถานี และแนวข้อสอบเก่า DTMU52–57",
+  "year": "Year 2",
+  "term": "Midterm",
+  "accentHue": 28,
+  "defaultDoc": "master-guide",
+  "tags": [
+    "DTAN202",
+    "Gross Anatomy",
+    "Midterm",
+    "Pharynx",
+    "Larynx",
+    "Vascular",
+    "Lymphatics",
+    "Fascial Planes",
+    "Odontogenic Spaces",
+    "Upper Limb",
+    "Brachial Plexus",
+    "Lab Spotter"
+  ],
+  "groupOrder": [
+    "Core Overview",
+    "Midterm Lectures (6 Topics)",
+    "Lab Spotter & Past Exams"
+  ],
+  "folderGroups": {
+    "midterm_chapters": "Midterm Lectures (6 Topics)",
+    "exam_and_lab": "Lab Spotter & Past Exams"
+  },
+  "docOverrides": {
+    "master-guide.md": {
+      "id": "master-guide",
+      "shortTitle": "Master Guide (หน้าหลักวิชา)",
+      "group": "Core Overview",
+      "badge": "MAIN",
+      "order": 1
+    },
+    "midterm_chapters/01_Pharynx.md": {
+      "id": "ch01_Pharynx",
+      "shortTitle": "Pharynx & Four Gaps",
+      "badge": "01",
+      "order": 1
+    },
+    "midterm_chapters/02_Larynx.md": {
+      "id": "ch02_Larynx",
+      "shortTitle": "Larynx & Voice Mechanics",
+      "badge": "02",
+      "order": 2
+    },
+    "midterm_chapters/03_Vascular_Supply_Head_and_Neck.md": {
+      "id": "ch03_Vascular_Supply_Head_and_Neck",
+      "shortTitle": "Vascular Supply (H&N)",
+      "badge": "03",
+      "order": 3
+    },
+    "midterm_chapters/04_Lymphatic_Drainage_Head_and_Neck.md": {
+      "id": "ch04_Lymphatic_Drainage_Head_and_Neck",
+      "shortTitle": "Lymphatic Drainage (H&N)",
+      "badge": "04",
+      "order": 4
+    },
+    "midterm_chapters/05_Fascial_Planes_and_Spaces.md": {
+      "id": "ch05_Fascial_Planes_and_Spaces",
+      "shortTitle": "Fascial Planes & Odontogenic Spaces",
+      "badge": "05",
+      "order": 5
+    },
+    "midterm_chapters/06_Upper_Limb.md": {
+      "id": "ch06_Upper_Limb",
+      "shortTitle": "Upper Limb & Brachial Plexus",
+      "badge": "06",
+      "order": 6
+    },
+    "exam_and_lab/07_Midterm_Lab_Spotter_and_Mock_Exam.md": {
+      "id": "exam07_Midterm_Lab_Spotter_and_Mock_Exam",
+      "shortTitle": "Lab Spotter (40 สถานี) & Mock 30 ข้อ",
+      "badge": "LAB",
+      "order": 7
+    }
+  },
+  "quickLinks": [
+    { "label": "Master Guide", "docId": "master-guide" },
+    { "label": "Fascial & SCALP Planes", "docId": "ch05_Fascial_Planes_and_Spaces" },
+    { "label": "Upper Limb & Plexus", "docId": "ch06_Upper_Limb" },
+    { "label": "Lab 40 สถานี + Mock 30 Q", "docId": "exam07_Midterm_Lab_Spotter_and_Mock_Exam" }
+  ]
+}
