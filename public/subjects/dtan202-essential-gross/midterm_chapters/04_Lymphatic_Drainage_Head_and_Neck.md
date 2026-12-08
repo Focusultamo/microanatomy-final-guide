@@ -340,3 +340,12 @@ flowchart TD
   - `E`: **Epiglottis** ลง **Infrahyoid nodes** (บน Thyrohyoid membrane) ส่วน **Thyroid gland** ลง Pretracheal, Prelaryngeal, และ Deep cervical nodes — ไม่มีทางขึ้นไป Submental nodes!
 
 </details>
+
+---
+
+## 7. Interactive Flashcard Quiz — เก็งข้อสอบ Ch 04 Lymphatics H&N (ขสก. รุ่นพี่ & จุดเน้นอาจารย์)
+
+```flashcards
+chapter: ch04
+title: แฟลชการ์ดเก็งข้อสอบ Ch 04 Lymphatics H&N (11 ใบ)
+```

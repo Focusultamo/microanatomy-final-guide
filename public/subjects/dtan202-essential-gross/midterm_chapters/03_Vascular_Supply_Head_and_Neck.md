@@ -336,3 +336,12 @@ flowchart TD
   - `E`: **Inferior thyroid vein** เทเข้า **Brachiocephalic vein** (ไม่ได้เข้า IJV เลย!) และ Maxillary a. เป็น Terminal branch ไม่ได้แตกตรงข้าม Occipital a.
 
 </details>
+
+---
+
+## 6. Interactive Flashcard Quiz — เก็งข้อสอบ Ch 03 Vascular H&N (ขสก. รุ่นพี่ & จุดเน้นอาจารย์)
+
+```flashcards
+chapter: ch03
+title: แฟลชการ์ดเก็งข้อสอบ Ch 03 Vascular Supply H&N (11 ใบ)
+```

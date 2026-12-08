@@ -69,6 +69,10 @@ function copyDirContents(srcDir, dstSubjectDir) {
           fs.mkdirSync(path.dirname(dst), { recursive: true });
           fs.copyFileSync(srcPath, dst);
           mdCount++;
+        } else if (rel === 'flashcards.json') {
+          const dst = path.join(dstSubjectDir, 'flashcards.json');
+          fs.mkdirSync(path.dirname(dst), { recursive: true });
+          fs.copyFileSync(srcPath, dst);
         } else if (IMAGE_EXTS.has(ext)) {
           const imgRel = rel.replace(/^(?:assets\/images\/|images\/)/i, '');
           const dst = path.join(dstSubjectDir, 'images', imgRel);
@@ -95,7 +99,8 @@ if (!cmd || cmd === '--help' || cmd === '-h') {
 if (cmd === 'list') {
   const reg = buildRegistry();
   for (const s of reg.subjects) {
-    console.log(`- ${s.slug} | ${s.code} | ${s.title} (${s.year} · ${s.term}) — ${s.stats.docs} docs, ${s.stats.images} images${s.hasGraph ? ' + Graph' : ''}`);
+    const fcNote = s.hasFlashcards ? ` · ${s.stats.flashcards} flashcards` : '';
+    console.log(`- ${s.slug} | ${s.code} | ${s.title} (${s.year} · ${s.term}) — ${s.stats.docs} docs, ${s.stats.images} images${fcNote}${s.hasGraph ? ' + Graph' : ''}`);
   }
   process.exit(0);
 }

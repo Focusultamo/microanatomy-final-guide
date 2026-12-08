@@ -1,0 +1,1449 @@
+{
+  "subjectSlug": "dtan202-essential-gross",
+  "title": "DTAN202 Midterm — Interactive Flashcard & Exam Prediction Deck",
+  "subtitle": "เก็งข้อสอบจากข้อสอบเก่ารุ่นพี่ DTMU52–57, จุดเน้นอาจารย์ และ Lab Spotter 40 สถานี",
+  "chapters": [
+    {
+      "id": "ch01",
+      "label": "Ch 01 Pharynx"
+    },
+    {
+      "id": "ch02",
+      "label": "Ch 02 Larynx"
+    },
+    {
+      "id": "ch03",
+      "label": "Ch 03 Vascular"
+    },
+    {
+      "id": "ch04",
+      "label": "Ch 04 Lymphatics"
+    },
+    {
+      "id": "ch05",
+      "label": "Ch 05 Fascia & SCALP"
+    },
+    {
+      "id": "ch06",
+      "label": "Ch 06 Upper Limb"
+    }
+  ],
+  "cards": [
+    {
+      "id": "fc-01",
+      "chapter": "ch01",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q1, 55 Q2, 57 Q7 · อ.จิรัฏติกาล",
+      "question": "การติดเชื้อไวรัสหรือการทำหัตถการจาก Nasopharynx ลงสู่ Oropharynx (เช่น เชื้อ COVID-19 หรือการสวอบผ่านคอหอย) ต้องผ่านช่องเปิดใด?",
+      "hint": "ช่องแคบที่ถูกปิดเมื่อ Soft palate ยกตัวขึ้นกลืนอาหาร (คนละอันกับช่องจาก Oral cavity!)",
+      "choices": [
+        "Oropharyngeal isthmus (Isthmus of fauces)",
+        "Pharyngeal isthmus (Nasopharyngeal hiatus)",
+        "Pharyngeal recess (Fossa of Rosenmüller)",
+        "Piriform recess (Piriform sinus)"
+      ],
+      "correctIndex": 1,
+      "answer": "Pharyngeal isthmus (Nasopharyngeal hiatus)",
+      "explanation": "Pharyngeal isthmus คือช่องเปิดระหว่างขอบหลังของ Soft palate กับผนังหลังของคอหอย ทำหน้าที่เชื่อม Nasopharynx กับ Oropharynx (เปิดไว้ขณะหายใจและปิดสนิทเมื่อกลืน/เป่าลม)",
+      "trap": "ระวังตัวหลอก \"Oropharyngeal isthmus\" ซึ่งอยู่ด้านหน้า เชื่อม Oral cavity กับ Oropharynx (ขอบเขตคือ Palatoglossal arches)",
+      "image": "images/ch01_pharynx_subdivisions_boundaries.webp"
+    },
+    {
+      "id": "fc-02",
+      "chapter": "ch01",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q7, 56 Q3, 57 Lec Q2 & Lab Q31b",
+      "question": "กล้ามเนื้อคอหอยมัดใดที่เป็นข้อยกเว้น ไม่ได้เลี้ยงด้วย Pharyngeal plexus (CN X) แต่รับ Motor innervation จาก CN IX โดยตรง และลอดผ่าน Gap ใด?",
+      "hint": "จุดเกาะต้นอยู่ที่ Styloid process และมีหน้าที่ยก Pharynx & Larynx ขึ้นขณะกลืน",
+      "choices": [
+        "Salpingopharyngeus m. · Gap 1 (เหนือต่อ Superior constrictor)",
+        "Palatopharyngeus m. · Gap 2 (ระหว่าง Superior และ Middle constrictor)",
+        "Cricopharyngeus m. · Gap 4 (ใต้ขอบล่าง Inferior constrictor)",
+        "Stylopharyngeus m. · Gap 2 (ระหว่าง Superior และ Middle constrictor)"
+      ],
+      "correctIndex": 3,
+      "answer": "Stylopharyngeus m. — เลี้ยงด้วย Glossopharyngeal nerve (CN IX) และผ่าน Gap 2",
+      "explanation": "กล้ามเนื้อ Pharynx ทั้งหมด 6 มัด (3 Constrictors + Palatopharyngeus + Salpingopharyngeus) เลี้ยงด้วย Pharyngeal plexus (CN X) ยกเว้น Stylopharyngeus เพียงมัดเดียวที่เลี้ยงโดย CN IX โดยตรงและลอดผ่าน Gap 2 คู่กับ CN IX และ Stylohyoid ligament",
+      "trap": "ห้ามสับสนระหว่าง Stylopharyngeus (CN IX) กับ Palatopharyngeus/Salpingopharyngeus (CN X) และอย่าจำสลับ Gap 1 กับ Gap 2",
+      "image": "images/ch01_pharyngeal_four_gaps.webp"
+    },
+    {
+      "id": "fc-03",
+      "chapter": "ch01",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU55 Q3, 56 Q2, 57 Q3–Q4 · อ.จิรัฏติกาล",
+      "question": "Tubal tonsil (Gerlach tonsil) และ Pharyngeal tonsil (Adenoid) พบอยู่ในส่วนใดของคอหอย และได้รับความรู้สึก (Sensory) จากเส้นประสาทใดเป็นหลัก?",
+      "hint": "อยู่ที่ผนังด้านข้างและหลังคาคอหอยส่วนบนสุด ใช้ CN เดียวกับ Posterior nasal cavity",
+      "choices": [
+        "Oropharynx · Glossopharyngeal nerve (CN IX)",
+        "Laryngopharynx · Internal laryngeal nerve (CN X)",
+        "Oropharynx · Mandibular nerve (CN V3)",
+        "Nasopharynx · Maxillary nerve (CN V2, pharyngeal branch)"
+      ],
+      "correctIndex": 3,
+      "answer": "Nasopharynx · รับความรู้สึกหลักผ่าน Maxillary nerve (CN V2)",
+      "explanation": "Pharyngeal tonsil (Adenoid) อยู่ที่หลังคา/ผนังหลัง Nasopharynx และ Tubal tonsil อยู่รอบรูเปิด Auditory tube / Torus tubarius เยื่อบุของ Nasopharynx มาจากขอบเขตหลังโพรงจมูกจึงเลี้ยงด้วย Pharyngeal branch ของ CN V2",
+      "trap": "จุดหลอกยอดฮิต: อาจารย์หลอกว่าคอหอยทุกส่วนรับความรู้สึกด้วย CN IX ความจริงเฉพาะ Oropharynx ที่ใช้ CN IX ส่วน Nasopharynx ใช้ CN V2!",
+      "image": "images/ch01_nasopharynx_auditory_landmarks.webp"
+    },
+    {
+      "id": "fc-04",
+      "chapter": "ch01",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. แล็บ DTMU54 Q1, 55 Lab Q1a, 57 Lab Q11a",
+      "question": "[Lab Spotter] อาจารย์ชี้รูเปิด Auditory (Eustachian) tube ในโมเดล Nasopharynx แล้วถามว่า หากติดเชื้อจากหูชั้นนอก (External ear) หรือหูชั้นใน (Inner ear) จะลามผ่านท่อนี้มาที่จุดปักได้หรือไม่?",
+      "hint": "ท่อปรับความดันหูเชื่อมต่อระหว่างช่องหูส่วนที่มีกระดูก 3 ชิ้น (Malleus–Incus–Stapes) กับ Nasopharynx",
+      "choices": [
+        "ได้ เพราะ Auditory tube เชื่อม Inner ear โดยตรงกับ Nasopharynx",
+        "ได้ เพราะ Auditory tube เปิดออกทาง External acoustic meatus",
+        "ไม่ได้ เพราะ Auditory tube เชื่อมเฉพาะ Middle ear (Tympanic cavity) กับ Nasopharynx",
+        "ได้ เฉพาะในผู้ใหญ่แต่ไม่ได้ในเด็กเล็ก"
+      ],
+      "correctIndex": 2,
+      "answer": "ไม่ได้ — Auditory tube เชื่อมเฉพาะ Middle ear (Tympanic cavity) กับ Nasopharynx",
+      "explanation": "Auditory (pharyngotympanic) tube ทำหน้าที่ปรับความดันอากาศของหูชั้นกลาง (Middle ear) จึงเป็นช่องทางให้เชื้อจาก Nasopharynx ลามเข้าหูชั้นกลาง (Otitis media) ไม่ใช่ External ear หรือ Inner ear (Cochlea)",
+      "trap": "ในช้อยส์ Lecture (DTMU55 Q1C) จะเขียนหลอกตรงๆ ว่า \"connect inner and middle ear\" — ผิดทันที!"
+    },
+    {
+      "id": "fc-05",
+      "chapter": "ch01",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU52 Lab, 56 Lec Q5, 57 Lec Q6",
+      "question": "กล้ามเนื้อใดมี Origin จาก Oblique line of thyroid cartilage และ Side of cricoid cartilage พร้อมทั้งประกอบเป็นผนังด้านหลังของ Laryngopharynx?",
+      "hint": "เป็นกล้ามเนื้อ Constrictor มัดล่างสุด แบ่งย่อยได้ 2 ส่วนคือ Thyropharyngeus และ Cricopharyngeus",
+      "choices": [
+        "Superior pharyngeal constrictor muscle",
+        "Middle pharyngeal constrictor muscle",
+        "Palatopharyngeus muscle",
+        "Inferior pharyngeal constrictor muscle"
+      ],
+      "correctIndex": 3,
+      "answer": "Inferior pharyngeal constrictor muscle (Thyropharyngeus + Cricopharyngeus)",
+      "explanation": "Inferior constrictor แบ่งเป็น 2 ส่วน: (1) Thyropharyngeus เกาะ Oblique line of thyroid cartilage และ (2) Cricopharyngeus เกาะด้านข้าง Cricoid cartilage ทำหน้าที่เป็น Upper esophageal sphincter ที่ระดับ C6",
+      "trap": "ระวังสลับกับ Middle constrictor (Fan-shaped, เกาะ Greater & Lesser horns of hyoid bone + Stylohyoid ligament)",
+      "image": "images/ch01_pharyngeal_muscles_constriction.webp"
+    },
+    {
+      "id": "fc-06",
+      "chapter": "ch01",
+      "category": "past-exam",
+      "priority": "จุดหลอกอาจารย์",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q5, 55 Q1B, 56 Lec Q1",
+      "question": "เรียงลำดับชั้นผนังคอหอย (Pharyngeal wall) จากชั้นในสุดออกด้านนอกสุด และเปรียบเทียบความหนาของแผ่นพังผืดทั้งสองชั้นให้ถูกต้อง:",
+      "hint": "ชั้นพังผืดด้านในหนาขึงอยู่ใต้ฐานกะโหลก ส่วนชั้นด้านนอกบางคลุมติด Retropharyngeal space",
+      "choices": [
+        "Mucosa → Buccopharyngeal fascia (หนา) → Muscular layer → Pharyngobasilar fascia (บาง)",
+        "Mucosa → Muscular layer → Pharyngobasilar fascia (บาง) → Buccopharyngeal fascia (หนา)",
+        "Mucosa → Pharyngobasilar fascia (หนา) → Muscular layer → Buccopharyngeal fascia (บาง)",
+        "Submucosa → Prevertebral fascia → Muscular layer → Investing fascia"
+      ],
+      "correctIndex": 2,
+      "answer": "Mucosa → Pharyngobasilar fascia (หนา/ด้านใน) → Muscular layer → Buccopharyngeal fascia (บาง/ด้านนอก)",
+      "explanation": "ผนังคอหอยเรียงจากในออกนอกคือ Mucosa → Pharyngobasilar fascia (Fibrous layer หนา เติมช่อง Gap 1 เหนือ Superior constrictor) → Muscular layer (Inner longitudinal + Outer circular) → Buccopharyngeal fascia (บาง เป็นผนังหน้าของ Retropharyngeal space)",
+      "trap": "DTMU55 Q1B หลอกสลับคำว่า \"pharyngobasilar fascia is thin and coat outside\" ซึ่งสลับคุณสมบัติทั้ง 2 ชั้น!"
+    },
+    {
+      "id": "fc-07",
+      "chapter": "ch01",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Lec Q2, 55 Lec Q4",
+      "question": "ผู้ป่วยถูกแทงบริเวณคอ ลึกผ่านช่องว่าง (Gap 3) ระหว่าง Middle และ Inferior pharyngeal constrictors โครงสร้างคู่ใดทะลุผ่าน Thyrohyoid membrane ในช่องนี้?",
+      "hint": "รับความรู้สึกเหนือต่อ Vocal fold และแตกแขนงมาจาก Superior thyroid artery",
+      "choices": [
+        "Levator veli palatini m. และ Ascending palatine artery",
+        "Recurrent laryngeal nerve และ Inferior laryngeal artery",
+        "Internal laryngeal nerve และ Superior laryngeal artery",
+        "External laryngeal nerve และ Superior thyroid artery"
+      ],
+      "correctIndex": 2,
+      "answer": "Internal laryngeal nerve และ Superior laryngeal artery (แทงทะลุ Thyrohyoid membrane)",
+      "explanation": "Gap 3 อยู่ระหว่าง Middle กับ Inferior constrictor โครงสร้างที่เจาะผ่าน Thyrohyoid membrane คือ Internal laryngeal nerve (แขนงของ SLN) คู่กับ Superior laryngeal artery (แขนงของ Superior thyroid artery)",
+      "trap": "อย่าสลับกับ Gap 4 (ใต้ขอบล่าง Inferior constrictor) ซึ่งเป็น Recurrent laryngeal nerve + Inferior laryngeal artery!",
+      "image": "images/ch01_pharyngeal_four_gaps.webp"
+    },
+    {
+      "id": "fc-08",
+      "chapter": "ch01",
+      "category": "prof-focus",
+      "priority": "จุดอาจารย์เน้น",
+      "source": "ขสก. รุ่นพี่ DTMU55 Lec Q4, Lab Alt Q25 · อ.จิรัฏติกาล",
+      "question": "โครงสร้างทั้ง 3 ชนิดที่ลอดผ่าน Gap 1 (เหนือขอบบนของ Superior pharyngeal constrictor) และเหตุใด Tensor veli palatini จึงไม่ผ่าน Gap 1 คือข้อใด?",
+      "hint": "1 ใน 3 โครงสร้างเป็นแขนงจาก Facial artery ที่ขึ้นไปเลี้ยงเพดานอ่อน",
+      "choices": [
+        "Levator veli palatini m., Auditory tube, Ascending palatine a. (Tensor veli palatini อยู่นอกผนังคอหอย)",
+        "Tensor veli palatini m., Auditory tube, Ascending pharyngeal a. (Levator อยู่นอกคอหอย)",
+        "Stylopharyngeus m., CN IX, Stylohyoid ligament",
+        "Internal laryngeal n., Superior laryngeal a., External palatine v."
+      ],
+      "correctIndex": 0,
+      "answer": "Levator veli palatini m. + Auditory tube + Ascending palatine a. (ส่วนตัว Tensor veli palatini อยู่นอก Pharyngobasilar fascia)",
+      "explanation": "Gap 1 เหนือ Superior constrictor ให้ทางผ่านแก่ Levator veli palatini, Auditory tube และ Ascending palatine artery (แขนงจาก Facial a.) ส่วน Tensor veli palatini แนบอยู่ด้านนอก Pharyngobasilar fascia แล้วอ้อม Pterygoid hamulus จึงไม่ได้อยู่ใต้เยื่อบุแบบ Torus levatorius",
+      "trap": "DTMU55 Q1D หลอกว่า Tensor veli palatini อยู่ใต้ Salpingopalatine fold — ความจริงกล้ามเนื้อที่นูนใต้ Torus levatorius คือ Levator veli palatini!"
+    },
+    {
+      "id": "fc-09",
+      "chapter": "ch01",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. รุ่นพี่ DTMU54 Lab Q3, 56 Lec Q6, 57 Lab Q31a",
+      "question": "[Lab & Lecture Trap] ข้อใดถูกต้องเกี่ยวกับตำแหน่งความสัมพันธ์ระหว่าง Salpingopharyngeal fold และ Torus levatorius ใน Nasopharynx?",
+      "hint": "พับแนวตั้งที่ห้อยลงมาจาก Torus tubarius อยู่ด้านหลังต่อรอยนูนใต้รูเปิด",
+      "choices": [
+        "Salpingopharyngeal fold อยู่ด้านหลัง (Posterior) ต่อ Torus levatorius และคลุมกล้ามเนื้อ Salpingopharyngeus (CN X)",
+        "Salpingopharyngeal fold อยู่ด้านหน้า (Anterior) ต่อ Torus levatorius และคลุม Levator veli palatini",
+        "Torus levatorius เกิดจากการนูนของกล้ามเนื้อ Tensor veli palatini ซึ่งเลี้ยงด้วย CN V3",
+        "Salpingopalatine fold คลุมกล้ามเนื้อ Stylopharyngeus ที่เลี้ยงด้วย CN IX"
+      ],
+      "correctIndex": 0,
+      "answer": "Salpingopharyngeal fold อยู่ด้านหลัง (Posterior) ต่อ Torus levatorius และมี Salpingopharyngeus m. อยู่ด้านใต้",
+      "explanation": "เมื่อมองด้านข้าง Nasopharynx จากหลังไปหน้า: หลังต่อ Torus tubarius คือ Pharyngeal recess; ลงมาจาก Torus tubarius คือ Salpingopharyngeal fold (คลุม Salpingopharyngeus m.) ส่วนด้านหน้า-ล่างต่อรูเปิดท่อหูคือ Torus levatorius (คลุม Levator veli palatini m.) ทั้งสองมัดเลี้ยงด้วย Pharyngeal plexus (CN X)",
+      "trap": "DTMU56 Q6C หลอกสลับทิศว่า Salpingopharyngeal fold อยู่ anterior ต่อ Levator veli palatini!"
+    },
+    {
+      "id": "fc-10",
+      "chapter": "ch01",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. แล็บ DTMU55 Lab Q1b & Q5a, 56 Lec Q13",
+      "question": "[Lab Spotter] ปักเข็มที่ Palatine tonsil (ใน Tonsillar fossa ระหว่าง Palatoglossal & Palatopharyngeal arches) จงระบุ: ต่อมทอนซิลใดเกิด Tonsil stone ได้, Venous drainage หลัก และ Artery หลัก?",
+      "hint": "หลอดเลือดดำใหญ่ทอดชิดด้านข้างต่อมและอาจเลือดออกมากเวลาตัด Tonsillectomy",
+      "choices": [
+        "Palatine tonsil · External palatine (paratonsillar) vein → Facial v. · Tonsillar br. of facial a.",
+        "Lingual tonsil · Internal jugular v. direct · Lingual artery",
+        "Pharyngeal tonsil · Pterygoid venous plexus · Ascending pharyngeal a.",
+        "Tubal tonsil · Superior thyroid vein · Superior laryngeal a."
+      ],
+      "correctIndex": 0,
+      "answer": "Palatine tonsil (เกิด Tonsillolith ได้) · External palatine vein → Facial v. · Tonsillar branch of facial artery",
+      "explanation": "Palatine tonsil มี Tonsillar crypts ลึกจึงเกิดนิ่วทอนซิล (Tonsil stone / Tonsillolith) ได้บ่อย ได้รับเลือดแดงหลักจาก Tonsillar br. ของ Facial a. เลือดดำหลักผ่าน External palatine (paratonsillar) v. เข้า Facial v. และน้ำเหลืองไป Jugulodigastric node",
+      "trap": "DTMU56 Q6A หลอกว่า Palatine tonsil ได้เลือดหลักจาก Lingual artery (ผิด! ต้อง Facial artery)",
+      "image": "images/ch01_waldeyer_ring_tonsils.webp"
+    },
+    {
+      "id": "fc-11",
+      "chapter": "ch01",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. แล็บ DTMU55 Lab Q2b, 57 Lec Q2 & Lab Q11b",
+      "question": "[Lab Spotter] หากก้างปลาติดใน Piriform recess (2 ข้างของ Laryngeal inlet) จะเสี่ยงบาดเจ็บเส้นประสาทใดมากที่สุด และการปักเข็มต่ำกว่าขอบล่าง Cricoid cartilage (ระดับ C6) จะเป็นโครงสร้างใด?",
+      "hint": "เยื่อบุของ Piriform recess คลุมเส้นประสาทที่มาจาก Gap 3 ส่วน C6 คือรอยต่อของทางเดินอาหาร",
+      "choices": [
+        "Glossopharyngeal nerve (CN IX) · Laryngopharynx",
+        "Internal laryngeal nerve (และ RLN ในชั้นลึกกว่า) · Esophagus (ระดับ C6)",
+        "Hypoglossal nerve (CN XII) · Oropharynx",
+        "External laryngeal nerve · Trachea (ระดับ C4)"
+      ],
+      "correctIndex": 1,
+      "answer": "Internal laryngeal nerve (ใต้เยื่อเมือกตื้นของ Piriform recess) และต่ำกว่าขอบล่าง Cricoid (C6) คือ Esophagus",
+      "explanation": "Piriform recess ใน Laryngopharynx มี Internal laryngeal nerve (และลึกกว่าคือ Recurrent laryngeal nerve) วิ่งอยู่ใต้เยื่อเมือกจึงระวังบาดเจ็บเวลาคีบก้างปลา ส่วน Laryngopharynx สิ้นสุดที่ขอบล่างของ Cricoid cartilage ระดับ C6 แล้วต่อเป็น Esophagus ทันที",
+      "trap": "ระวังสลับระดับกระดูกคอ: C4 = Carotid bifurcation & Upper border of thyroid cartilage, C6 = Cricoid lower border → Esophagus & Trachea!",
+      "image": "images/ch01_piriform_recess_laryngopharynx.webp"
+    },
+    {
+      "id": "fc-12",
+      "chapter": "ch02",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU55 Lec Q5, 56 Lab Q22a, 57 Lec Q13 · อ.วรัญญา",
+      "question": "กล้ามเนื้อกล่องเสียงมัดใดที่ได้ชื่อว่า \"Safety muscle of larynx\" ซึ่งถ้าเป็นอัมพาตทั้ง 2 ข้างจะทำให้ Rima glottidis ปิดแคบไม่สามารถกางเปิดเวลาหายใจเข้าเต็มที่ (Forced inspiration) และเลี้ยงด้วยเส้นประสาทใด?",
+      "hint": "เป็นกล้ามเนื้อเพียงมัดเดียวของกล่องเสียงที่ทำหน้าที่ Abduct vocal folds",
+      "choices": [
+        "Lateral cricoarytenoid muscle · Recurrent laryngeal nerve",
+        "Cricothyroid muscle · External laryngeal nerve",
+        "Transverse arytenoid muscle · Internal laryngeal nerve",
+        "Posterior cricoarytenoid muscle · Recurrent laryngeal nerve"
+      ],
+      "correctIndex": 3,
+      "answer": "Posterior cricoarytenoid muscle — เลี้ยงด้วย Recurrent laryngeal nerve (RLN)",
+      "explanation": "Posterior cricoarytenoid เป็นกล้ามเนื้อเพียงมัดเดียวที่ดึง Muscular process ไปด้านหลัง-ใน ทำให้ Vocal process หมุนกางออก (Abduction of vocal folds / เปิด Rima glottidis) จึงขาดไม่ได้ขณะหายใจเข้าลึกและเรียกว่า Safety muscle โดยเลี้ยงด้วย RLN",
+      "trap": "ห้ามสับสนกับ Lateral cricoarytenoid ซึ่งดึง Muscular process มาข้างหน้าทำให้ Adduct (ปิด) Rima glottidis!",
+      "image": "images/ch02_larynx_intrinsic_muscles_cricoid.webp"
+    },
+    {
+      "id": "fc-13",
+      "chapter": "ch02",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU56 Lec Q8 & Lab Q22b, 57 Lec Q11 & Lab Q17b/40",
+      "question": "กล้ามเนื้อคู่ใดทำงานปรับระดับเสียงสูง–ต่ำ (Pitch) ในทิศทาง \"ตรงข้ามกัน\" และกล้ามเนื้อมัดเดียวที่เป็นข้อยกเว้นเลี้ยงด้วย External laryngeal nerve คือมัดใด?",
+      "hint": "มัดหนึ่งก้ม Thyroid cartilage ดึงสายเสียงให้ตึง (High pitch) อีกมัดผ่อนคลายสายเสียง (Low pitch)",
+      "choices": [
+        "Transverse arytenoid vs. Lateral cricoarytenoid (External laryngeal n.)",
+        "Posterior cricoarytenoid (เสียงสูง) vs. Cricothyroid (เสียงต่ำ)",
+        "Thyroepiglottic vs. Aryepiglottic (Internal laryngeal n.)",
+        "Cricothyroid (เสียงสูง, External laryngeal n.) vs. Vocalis / Thyroarytenoid (เสียงต่ำ, RLN)"
+      ],
+      "correctIndex": 3,
+      "answer": "Cricothyroid (Tense → เสียงสูง, เลี้ยงด้วย External laryngeal n.) ตรงข้ามกับ Vocalis / Thyroarytenoid (Relax → เสียงต่ำ, RLN)",
+      "explanation": "Cricothyroid เป็น Intrinsic laryngeal muscle เพียงมัดเดียวที่เลี้ยงด้วย External laryngeal n. ทำหน้าที่ดึง Thyroid cartilage ลง/หน้า เพิ่ม Tension ทำให้เสียงสูง (High pitch) ตรงข้ามกับ Vocalis และ Thyroarytenoid (เลี้ยงด้วย RLN) ที่หดตัวลดระยะห่างทำให้สายเสียงหย่อนและเสียงต่ำลง",
+      "trap": "DTMU56 Q8 เปลี่ยนคำถามเป็น \"คู่ใดทำงานทิศทางเดียวกัน\" ซึ่งคำตอบคือ Transverse arytenoid – Lateral cricoarytenoid (ทั้งคู่ Adduct!) อ่านโจทย์ดีๆ ว่าถาม \"เดียวกัน\" หรือ \"ตรงข้าม\"!"
+    },
+    {
+      "id": "fc-14",
+      "chapter": "ch02",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU56 Q10–11, 57 Lab Q27a · Case ก้างไก่/กระดูกไก่",
+      "question": "ผู้ป่วยกินข้าวแล้วมีเศษกระดูกไก่ติดอยู่ระหว่าง \"Vestibular folds (False vocal cords)\" ทั้ง 2 ข้าง โครงสร้างที่เป็นแกนเอ็นที่ได้รับบาดเจ็บและเส้นประสาทนำความรู้สึกเจ็บคือข้อใด?",
+      "hint": "Vestibular ligament เป็นขอบล่างของเยื่อแผ่นด้านบน ซึ่งอยู่เหนือระดับ Vocal fold",
+      "choices": [
+        "Upper border of conus elasticus · Recurrent laryngeal nerve",
+        "Upper free border of quadrangular membrane · External laryngeal nerve",
+        "Median cricothyroid ligament · Pharyngeal plexus",
+        "Lower free border of quadrangular membrane · Internal laryngeal nerve"
+      ],
+      "correctIndex": 3,
+      "answer": "Lower free border of quadrangular membrane (Vestibular ligament) · รับความรู้สึกด้วย Internal laryngeal nerve",
+      "explanation": "Quadrangular membrane เป็นผนังด้านข้างของ Vestibule: ขอบบนหนาตัวเป็น Aryepiglottic ligament ส่วนขอบล่างหนาตัวเป็น Vestibular ligament (แกนของ False vocal cord) และเนื่องจากอยู่เหนือ Vocal fold จึงรับความรู้สึกผ่าน Internal laryngeal nerve",
+      "trap": "ระวังสลับกับ Vocal ligament ซึ่งเป็น Upper free border ของ Conus elasticus (ไม่ใช่ Quadrangular membrane!)",
+      "image": "images/ch02_quadrangular_membrane_vestibular.webp"
+    },
+    {
+      "id": "fc-15",
+      "chapter": "ch02",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU55 Lec Q4, 57 Lec Q9 & Lab Q27b",
+      "question": "เยื่อแผ่นใดที่เป็นผนังด้านข้าง (Lateral wall) ของ Infraglottic cavity โดยขอบบนอิสระคือ Vocal ligament และมีกล้ามเนื้อคู่ใดวางแนบอยู่บนผิวนอก (External surface)?",
+      "hint": "ส่วนด้านหน้าหนาตัวเป็นจุดเจาะคอฉุกเฉิน ส่วนกล้ามเนื้อด้านนอกทำหน้าที่หย่อน Vocal cord",
+      "choices": [
+        "Quadrangular membrane · Aryepiglottic & Oblique arytenoid muscles",
+        "Thyrohyoid membrane · Sternohyoid & Thyrohyoid muscles",
+        "Cricotracheal ligament · Posterior & Lateral cricoarytenoid muscles",
+        "Conus elasticus (Cricovocal membrane) · Thyroarytenoid & Vocalis muscles"
+      ],
+      "correctIndex": 3,
+      "answer": "Conus elasticus — ด้านนอกแนบด้วย Thyroarytenoid & Vocalis muscles",
+      "explanation": "Conus elasticus ยึดจากขอบบนของ Cricoid arch พุ่งขึ้นเข้าหา Vocal ligament (Upper free border) และ Median cricothyroid ligament จึงเป็น Lateral wall ของ Infraglottic cavity โดยมี Thyroarytenoid และ Vocalis วางทับอยู่ทางด้านนอกโดยตรง",
+      "trap": "ระวังช้อยส์หลอก DTMU55 Q4: \"Lateral cricoarytenoid + Aryepiglotticus\" — ตัวที่แนบด้านนอก Conus elasticus คือ Thyroarytenoid + Vocalis!",
+      "image": "images/ch02_conus_elasticus_cricothyrotomy.webp"
+    },
+    {
+      "id": "fc-16",
+      "chapter": "ch02",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. รุ่นพี่ DTMU56 Lec Q7, 57 Lab Q7a & p.13, Alt Lab Q6b",
+      "question": "[Emergency Airway & Lab Spotter] แพทย์ต้องทำหัตถการเจาะเปิดทางเดินหายใจฉุกเฉิน (Emergency cricothyrotomy) ต้องกรีดผ่านโครงสร้างใด และหากอาจารย์ชี้ \"ระหว่าง Hyoid bone กับ Thyroid cartilage\" ตรงนั้นใช้เจาะคอฉุกเฉินใช่หรือไม่?",
+      "hint": "จุดเจาะอยู่ระหว่าง Thyroid cartilage กับ Cricoid arch (ส่วนหน้าสุดของ Conus elasticus)",
+      "choices": [
+        "เจาะที่ Thyrohyoid membrane · เป็นตำแหน่ง Emergency airway มาตรฐาน",
+        "เจาะที่ Median cricothyroid ligament (หน้า Conus elasticus) · ระหว่าง Hyoid–Thyroid (Thyrohyoid membrane) ใช้เจาะไม่ได้",
+        "เจาะที่ Cricotracheal membrane (ใต้ Cricoid) · ต้องผ่าน Isthmus ของไทรอยด์เสมอ",
+        "เจาะทะลุ Quadrangular membrane โดยตรงผ่านผิวหนังลำคอ"
+      ],
+      "correctIndex": 1,
+      "answer": "เจาะที่ Median cricothyroid ligament (ระหว่าง Thyroid–Cricoid) — จุดชี้ Thyrohyoid membrane ตอบ \"ไม่ใช่\"",
+      "explanation": "Emergency cricothyrotomy (Emergency airway) ต้องกรีดที่ Median cricothyroid ligament เพราะตื้น หลีกเลี่ยงเส้นเลือดใหญ่และอยู่ต่ำกว่า Vocal fold (และใน DTMU56 Q7 ถามชื่อกล้ามเนื้อที่อยู่ข้างตำแหน่งนี้เมื่อตัดข้างออกไป = Cricothyroid / หรือไม่โดน Vocalis)",
+      "trap": "DTMU57 Lab Q7a อาจารย์ชี้ Thyrohyoid membrane เพื่อหลอกถามว่าเป็นจุดเจาะคอฉุกเฉินใช่หรือไม่ — ต้องตอบ \"ไม่ใช่!\"",
+      "image": "images/ch02_conus_elasticus_cricothyrotomy.webp"
+    },
+    {
+      "id": "fc-17",
+      "chapter": "ch02",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU57 Lec Q10 & Q12, 54 Lec Q1 · อ.วรัญญา",
+      "question": "ต่อมเมือก (Mucous glands) ที่หลั่งเมือกเคลือบให้ความชุ่มชื้นและป้องกันการเสียดสีของ Vocal folds มีต้นกำเนิดหนาแน่นอยู่ในช่องใดของกล่องเสียง และรับความรู้สึกด้วยเส้นประสาทใด?",
+      "hint": "ช่องอยู่ตรงกลางระหว่าง False vocal fold (ด้านบน) กับ True vocal fold (ด้านล่าง)",
+      "choices": [
+        "Infraglottic cavity · Recurrent laryngeal nerve",
+        "Laryngeal ventricle & Saccule (Middle cavity ระหว่าง Vestibular กับ Vocal fold) · Internal laryngeal nerve",
+        "Rima glottidis (ระหว่าง Vocal ligaments 2 ข้าง) · External laryngeal nerve",
+        "Piriform recess (ด้านข้าง Aryepiglottic fold) · CN IX"
+      ],
+      "correctIndex": 1,
+      "answer": "Laryngeal ventricle & Saccule (ช่องระหว่าง Vestibular fold กับ Vocal fold) · Sensory = Internal laryngeal nerve",
+      "explanation": "Middle part of larynx (Ventricle และกระเปาะ Saccule ที่ยื่นขึ้นด้านหน้า) มี Mucous glands จำนวนมากทำหน้าที่เป็น \"Lubricator (Oil can of the larynx)\" เคลือบสายเสียงและรับ Sensory จาก Internal laryngeal nerve",
+      "trap": "DTMU57 Q12 หลอกด้วยตัวเลือก \"ระหว่าง Vocal folds 2 ข้าง\" หรือ \"ระหว่าง Vocal ligament กับ Epiglottis\" — ที่ถูกคือระหว่าง Vestibular fold กับ Vocal fold!",
+      "image": "images/ch02_larynx_cavities_rima_glottidis.webp"
+    },
+    {
+      "id": "fc-18",
+      "chapter": "ch02",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Lab, 55 Lec Q2, 57 Lab Q27b · อ.ปานจิตต์",
+      "question": "เส้นแบ่งเขตของกล่องเสียงที่ระดับ Vocal folds แยก Artery และ Sensory nerve ด้านบน vs ด้านล่าง (Infraglottic cavity) อย่างไร?",
+      "hint": "ด้านล่างมาจาก Inferior thyroid artery (Thyrocervical trunk) และเส้นประสาทขากลับ",
+      "choices": [
+        "เหนือ Vocal fold: Inf. laryngeal a. & External laryngeal n. | ใต้ Vocal fold: Sup. laryngeal a. & Internal laryngeal n.",
+        "เหนือ Vocal fold: Sup. laryngeal a. & Internal laryngeal n. | ใต้ Vocal fold: Inf. laryngeal a. & Recurrent laryngeal n.",
+        "เหนือ Vocal fold: Lingual a. & CN IX | ใต้ Vocal fold: Sup. thyroid a. & Vagus trunk",
+        "ทั้งด้านบนและด้านล่างใช้ Internal laryngeal n. ทั้งหมด แต่ต่างกันที่หลอดเลือด"
+      ],
+      "correctIndex": 1,
+      "answer": "เหนือ Vocal fold = Sup. laryngeal a. + Internal laryngeal n. | ใต้ Vocal fold (Infraglottic) = Inf. laryngeal a. + Recurrent laryngeal n.",
+      "explanation": "Vocal fold คือ Watershed line สำคัญ: ด้านบนต่อ Vocal fold เลี้ยงด้วย Superior laryngeal a. (จาก Sup. thyroid a.) และรับความรู้สึกผ่าน Internal laryngeal n.; ส่วนด้านล่างต่อ Vocal fold (Infraglottic cavity) เลี้ยงด้วย Inferior laryngeal a. (จาก Inf. thyroid a.) และ Recurrent laryngeal n.",
+      "trap": "DTMU57 Lab Q27b ถามเฉพาะ \"ปัก Infraglottic cavity ได้ Artery ใด?\" — ต้องตอบ Inferior laryngeal artery (จาก Inferior thyroid a.) ห้ามเผลอตอบ Superior!",
+      "image": "images/ch02_larynx_blood_nerve_supply.webp"
+    },
+    {
+      "id": "fc-19",
+      "chapter": "ch02",
+      "category": "past-exam",
+      "priority": "จุดหลอกอาจารย์",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q4, 56 Q12, Alt Lab Q50a",
+      "question": "กระดูกอ่อนชิ้นใดของกล่องเสียงที่เคลื่อนไหวได้มากที่สุดเพื่อควบคุมความกว้างของ Rima glottidis โดยตรง และปุ่มใดของมันเป็นที่เกาะของ Posterior และ Lateral cricoarytenoid?",
+      "hint": "รูปร่างคล้ายพีระมิด 1 คู่ ตั้งอยู่บนขอบบนด้านหลังของ Cricoid lamina",
+      "choices": [
+        "Thyroid cartilage · Inferior horn",
+        "Cricoid cartilage · Arch of cricoid",
+        "Arytenoid cartilage · Muscular process (ส่วน Vocal process เกาะ Vocal ligament)",
+        "Corniculate cartilage · Apex of arytenoid"
+      ],
+      "correctIndex": 2,
+      "answer": "Arytenoid cartilage (The most movable) — กล้ามเนื้อ Abduct/Adduct เกาะที่ Muscular process",
+      "explanation": "Arytenoid cartilage มีข้อต่อ Synovial (Cricoarytenoid joint) ที่ทำทั้ง Sliding และ Rotation ทำให้ปรับความกว้าง Rima glottidis ได้มากที่สุด โดยมี Vocal process ชี้ไปหน้าเกาะ Vocal ligament และ Muscular process ชี้ไปข้างเกาะ Post./Lat. cricoarytenoid",
+      "trap": "ระวังสลับ Muscular process (กล้ามเนื้อ Post. & Lat. cricoarytenoid มาเกาะ) กับ Vocal process (Vocal ligament & Vocalis มาเกาะ)!",
+      "image": "images/ch02_larynx_skeleton_cartilages.webp"
+    },
+    {
+      "id": "fc-20",
+      "chapter": "ch02",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. รุ่นพี่ DTMU55 Lec Q1 & Lab Q3b, 56 Lab Q7a, 57 Lec Q10",
+      "question": "กระดูกอ่อนใด \"ไม่ใช่\" จุดเกาะของ Intrinsic laryngeal muscles (DTMU57 Q10) และเมื่ออาจารย์ปักที่ Epiglottis ถามว่าเกี่ยวข้องกับการออกเสียงโดยตรงหรือไม่ กับกล้ามเนื้อใดที่มาเกาะ Epiglottis?",
+      "hint": "กระดูกอ่อนคู่จิ๋วบนยอด Arytenoid ไม่มีกล้ามเนื้อเกาะ ส่วน Epiglottis เกี่ยวกับการกลืนไม่ใช่การออกเสียง",
+      "choices": [
+        "Arytenoid cartilage ไม่มีกล้ามเนื้อเกาะ | Epiglottis ช่วยออกเสียงสูงต่ำ",
+        "Corniculate cartilage ไม่มีกล้ามเนื้อเกาะ | Epiglottis ไม่ช่วยออกเสียง มี Aryepiglottic & Thyroepiglottic เกาะ",
+        "Thyroid cartilage ไม่มีกล้ามเนื้อเกาะ | Epiglottis มี Vocalis มาเกาะ",
+        "Cricoid cartilage ไม่มีกล้ามเนื้อเกาะ | Epiglottis มี Posterior cricoarytenoid มาเกาะ"
+      ],
+      "correctIndex": 1,
+      "answer": "Corniculate (และ Cuneiform) ไม่มี intrinsic muscle เกาะ | Epiglottis ไม่ได้ออกเสียงโดยตรง มี Aryepiglottic & Thyroepiglottic เกาะ",
+      "explanation": "Intrinsic muscles เกาะบน Thyroid, Cricoid, Arytenoid และ Epiglottis (เฉพาะ Aryepiglottic & Thyroepiglottic เพื่อปรับ Laryngeal inlet ขณะกลืน) ส่วน Corniculate และ Cuneiform ไม่มี intrinsic muscle เกาะ และ Epiglottis ปิดทางเดินหายใจขณะกลืนไม่ได้ทำหน้าที่ออกเสียงโดยตรง",
+      "trap": "DTMU55 Q1 ถาม \"กล้ามเนื้อไหนไม่เกี่ยวกับการเปลี่ยนแปลง Vocal cord?\" → ตอบ Aryepiglottic (คุมเฉพาะ Laryngeal inlet)!"
+    },
+    {
+      "id": "fc-21",
+      "chapter": "ch02",
+      "category": "past-exam",
+      "priority": "จุดหลอกอาจารย์",
+      "source": "ขสก. รุ่นพี่ DTMU56 Lec Q9 · อ.วรัญญา",
+      "question": "ผู้ป่วยที่มีความเสียหายของ Recurrent laryngeal nerve (RLN) อย่างสมบูรณ์ ข้อใดยังคงทำงานได้ตามปกติ?",
+      "hint": "จำกฎเส้นแบ่งที่ Vocal fold และกล้ามเนื้อข้อยกเว้นของกล่องเสียง",
+      "choices": [
+        "Abduction ของ Vocal fold ขณะหายใจเข้าลึก (Posterior cricoarytenoid)",
+        "การปิด Rima glottidis จาก Lateral cricoarytenoid และ Transverse arytenoid",
+        "การรับความรู้สึกของ Mucosa ใน Infraglottic cavity ใต้สายเสียง",
+        "การรับความรู้สึกเจ็บ/สัมผัสเมื่อ Laryngoscope ไปแตะที่ Epiglottis (Internal laryngeal n.)"
+      ],
+      "correctIndex": 3,
+      "answer": "ยังรับความรู้สึกที่ Epiglottis (และเยื่อบุเหนือ Vocal fold) ได้ปกติผ่าน Internal laryngeal nerve",
+      "explanation": "RLN เลี้ยง Motor กล้ามเนื้อ Intrinsic ทุกมัดยกเว้น Cricothyroid (ซึ่งใช้ External laryngeal n.) และรับ Sensory ตั้งแต่ Vocal fold ลงมา ดังนั้นเมื่อ RLN เสียจึง Abduct/Adduct ไม่ได้และชาใต้สายเสียง แต่ Epiglottis ยังรับความรู้สึกจาก Internal laryngeal nerve ได้ปกติ",
+      "trap": "อย่าสับสนว่า Larynx ทั้งหมดจะชาเมื่อ RLN ขาด — เหนือสายเสียงรวมถึง Epiglottis และ Vestibule ยังรู้สึกดี!"
+    },
+    {
+      "id": "fc-22",
+      "chapter": "ch02",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. รุ่นพี่ DTMU55 Lec Q3, 57 Lab Q12a–b · อ.วรัญญา",
+      "question": "[Lab & Lecture Trap] โครงสร้างใดอยู่บนสุดของ Larynx (สัมพันธ์ขอบบนระดับ C3) และในร่างอาจารย์ใหญ่ Left vs Right Recurrent laryngeal nerve อ้อมหลอดเลือดใดต่างกัน?",
+      "hint": "ข้างซ้ายอ้อมหลอดเลือดใหญ่ในช่องอก ส่วนข้างขวาอ้อมใต้หลอดเลือดโคนคอ",
+      "choices": [
+        "Superior horn of thyroid cartilage · Left RLN อ้อม Left common carotid a. · Right RLN อ้อม Brachiocephalic trunk",
+        "Tip of epiglottis · Left RLN อ้อม Arch of aorta (ใต้ Ligamentum arteriosum) · Right RLN อ้อม Right subclavian artery",
+        "Corniculate cartilage · ทั้ง Left และ Right RLN อ้อม Subclavian artery เหมือนกัน",
+        "Tip of epiglottis · Left RLN อ้อม Right subclavian a. · Right RLN อ้อม Aortic arch"
+      ],
+      "correctIndex": 1,
+      "answer": "บนสุด = Tip of epiglottis | Left RLN อ้อมใต้ Aortic arch · Right RLN อ้อมใต้ Right subclavian artery",
+      "explanation": "ขอบบนสุดของกล่องเสียงสัมพันธ์กับกระดูกคอ C3 คือ Tip of epiglottis (DTMU55 Q3) และเส้นทางของ RLN ไม่สมมาตร: ข้างขวาอ้อมใต้ Right subclavian a. ที่โคนคอ ส่วนข้างซ้ายลงลึกไปอ้อมใต้ Arch of aorta (ใกล้ Ligamentum arteriosum) แล้วจึงย้อนกลับเข้า Tracheoesophageal groove",
+      "trap": "DTMU57 Lab Q12 เน้นมากให้ระบุ \"ฝั่งซ้าย/ขวา\" ของ RLN ด้วยการมองว่ามันโผล่จากใต้ Subclavian a. (ขวา) หรือมาจากอกใต้ออร์ติกอาร์ช (ซ้าย)!"
+    },
+    {
+      "id": "fc-23",
+      "chapter": "ch03",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU57 Lec Q17 & Lab Q23a · อ.ปานจิตต์",
+      "question": "แขนงหลอดเลือดดำเส้นแรกสุด (The very first tributary) ที่เทเข้าสู่ Internal jugular vein (IJV) ทันทีหลังออกจาก Jugular foramen คือข้อใด?",
+      "hint": "เป็น Dural venous sinus จากฐานกะโหลก ไม่ใช่หลอดเลือดดำจากใบหน้าหรือลิ้น",
+      "choices": [
+        "Common facial vein",
+        "Lingual vein",
+        "Inferior petrosal sinus",
+        "Superior thyroid vein"
+      ],
+      "correctIndex": 2,
+      "answer": "Inferior petrosal sinus",
+      "explanation": "Internal jugular vein ต่อเนื่องมาจาก Sigmoid sinus ที่ Jugular foramen และรับแขนงแรกสุดคือ Inferior petrosal sinus (ซึ่งระบายมาจาก Cavernous sinus) ก่อนที่จะรับ Pharyngeal, Facial, Lingual และ Thyroid veins ตามลำดับลงมา",
+      "trap": "ห้ามเผลอตอบ Common facial vein หรือ Superior thyroid vein ซึ่งเป็นแขนงระดับลำคอ!",
+      "image": "images/ch03_internal_jugular_vein_tributaries.webp"
+    },
+    {
+      "id": "fc-24",
+      "chapter": "ch03",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU57 Lec Q16 & Q22 · อ.ปานจิตต์",
+      "question": "แขนงใดของ External carotid artery (ECA) ที่ \"ไม่ได้\" ให้แขนงไปเลี้ยง Major salivary glands (Parotid, Submandibular, Sublingual glands)?",
+      "hint": "เป็นแขนงด้าน Medial ที่เล็กที่สุดของ ECA ออกใกล้ Carotid bifurcation แล้วขึ้นไปเลี้ยงผนังคอหอย",
+      "choices": [
+        "Facial artery (เลี้ยง Submandibular)",
+        "Lingual artery (เลี้ยง Sublingual)",
+        "Ascending pharyngeal artery",
+        "Maxillary artery (เลี้ยง Parotid)"
+      ],
+      "correctIndex": 2,
+      "answer": "Ascending pharyngeal artery (แขนง Medial ที่เล็กที่สุดของ ECA)",
+      "explanation": "Ascending pharyngeal a. ขึ้นไปเลี้ยงผนัง Pharynx, Soft palate, Tonsil, Auditory tube และ Meninges เท่านั้น ไม่ได้เลี้ยง Major salivary glands ส่วน Facial/Lingual เลี้ยง Submandibular & Sublingual และ Maxillary/Superficial temporal เลี้ยง Parotid gland",
+      "trap": "ข้อสอบ DTMU57 ถามซ้ำทั้ง Lec Q16 และ Q22 (อาจพิมพ์สะกดหลอกในชีทว่า \"external parotid artery\" ซึ่งหมายถึง ECA) — คำตอบคือ Ascending pharyngeal a.!",
+      "image": "images/ch03_eca_branches_overview.webp"
+    },
+    {
+      "id": "fc-25",
+      "chapter": "ch03",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q7, 55 Q4, 57 Sheet P4 · อ.ปานจิตต์",
+      "question": "การเชื่อมโยง (Anastomosis) ระหว่าง External carotid artery (ECA) กับ Internal carotid artery (ICA) ที่หัวตาด้านใน และระหว่าง ECA กับ Subclavian artery ที่ท้ายทอย เกิดผ่านคู่หลอดเลือดใด?",
+      "hint": "จำ Angular + Dorsal nasal (ECA↔ICA) และ Descending branch + Deep cervical (ECA↔Subclavian)",
+      "choices": [
+        "ECA↔ICA: Sphenopalatine a. ↔ Infraorbital a. | ECA↔Subclavian: Facial a. ↔ Transverse cervical a.",
+        "ECA↔ICA: Middle meningeal a. ↔ Middle cerebral a. | ECA↔Subclavian: Lingual a. ↔ Vertebral a.",
+        "ECA↔ICA: Angular a. ↔ Infraorbital a. | ECA↔Subclavian: Posterior auricular a. ↔ Internal thoracic a.",
+        "ECA↔ICA: Angular a. ↔ Dorsal nasal br. (of ophthalmic a.) | ECA↔Subclavian: Descending br. of occipital a. ↔ Deep cervical a."
+      ],
+      "correctIndex": 3,
+      "answer": "ECA ↔ ICA = Angular a. ↔ Dorsal nasal br. | ECA ↔ Subclavian = Descending br. of occipital a. ↔ Deep cervical a.",
+      "explanation": "ปลายของ Facial a. (ECA) คือ Angular a. เชื่อมกับ Dorsal nasal br. ของ Ophthalmic a. (จาก ICA) ที่หัวตา และ Descending br. ของ Occipital a. (ECA) เชื่อมกับ Deep cervical a. (จาก Costocervical trunk ของ Subclavian a.) (และยังมี Sup. ↔ Inf. thyroid a.)",
+      "trap": "DTMU55 Q4 จงใจเอา \"Descending artery and deep cervical artery\" (ซึ่งเป็น ECA↔Subclavian) มาลวงคู่กับ \"Angular and dorsal nasal\" (ซึ่งเป็น ECA↔ICA) อ่านโจทย์ดีๆ ว่าถามระบบไหน!"
+    },
+    {
+      "id": "fc-26",
+      "chapter": "ch03",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU55 Lec Q2, 57 Sheet P4 & Lab Q15 · อ.ปานจิตต์",
+      "question": "เปรียบเทียบหน้าที่และเส้นประสาทที่มาเลี้ยง Carotid sinus vs. Carotid body บริเวณ Carotid bifurcation (ระดับ C4) ข้อใดถูกต้อง?",
+      "hint": "ท่องเทคนิค \"Carotid Sinus = PreSSoreceptor\" (จำตัว S-Pressure) และ Carotid Body = แก๊ส/ออกซิเจน",
+      "choices": [
+        "Carotid sinus = Chemoreceptor (CN X) · Carotid body = Pressoreceptor (CN IX)",
+        "Carotid sinus = Proprioceptor (CN XII) · Carotid body = Pressoreceptor (CN X)",
+        "Carotid sinus = Baroreceptor (CN V3) · Carotid body = Nociceptor (CN IX)",
+        "Carotid sinus = Pressoreceptor / Baroreceptor (วัดความดัน, CN IX) · Carotid body = Chemoreceptor (วัด O₂/CO₂, CN IX)"
+      ],
+      "correctIndex": 3,
+      "answer": "Carotid Sinus = Pressoreceptor/Baroreceptor (CN IX) | Carotid Body = Chemoreceptor (CN IX)",
+      "explanation": "Carotid sinus (ส่วนโป่งของโคน ICA/CCA) ทำหน้าที่รับแรงดันเลือด (Baroreceptor / Pressoreceptor) ส่วน Carotid body (ปุ่มสีน้ำตาลอมชมพูในมุมแยก ICA–ECA) รับรู้ระดับ O₂/CO₂/pH ในเลือด (Chemoreceptor) ทั้งสองโครงสร้างเลี้ยงหลักด้วย CN IX (และมี CN X ช่วยใน carotid body/arch)",
+      "trap": "ข้อสอบสลับ Pressoreceptor กับ Chemoreceptor แทบทุกปี — จำ \"Sinus → S → PreSSure\" จะไม่มีวันสลับ!",
+      "image": "images/ch03_cca_termination_carotid_triangle.webp"
+    },
+    {
+      "id": "fc-27",
+      "chapter": "ch03",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU55 Lec Q3, 57 Lec Q21 · อ.ปานจิตต์",
+      "question": "Pterygoid venous plexus (ใน Infratemporal fossa) ติดต่อกับ Cavernous sinus ภายในกะโหลกศีรษะผ่านช่อง (Foramina) ใด ทำให้การติดเชื้อจากฟันบน/ล่างอาจลามเข้าสมองได้?",
+      "hint": "มี Emissary vein ผ่านรูรูปไข่ (ที่ V3 ออก) และรูเล็กเฉพาะของหลอดเลือดดำใกล้เคียงกัน",
+      "choices": [
+        "Foramen spinosum และ Foramen rotundum",
+        "Foramen lacerum และ Carotid canal",
+        "Jugular foramen และ Hypoglossal canal",
+        "Foramen ovale และ Sphenoidal emissary foramen (of Vesalius)"
+      ],
+      "correctIndex": 3,
+      "answer": "Foramen ovale และ Sphenoidal emissary foramen (of Vesalius) (รวมถึง Emissary veins ผ่าน Foramen lacerum ในบางตำรา)",
+      "explanation": "Pterygoid venous plexus ไม่มีลิ้นกั้นเลือดไหลย้อน จึงเป็นอันตรายเมื่อติดเชื้อจากฟัน (โดยเฉพาะ Maxillary teeth) แล้วไหลย้อนเข้า Cavernous sinus ผ่าน Emissary veins ทาง Foramen ovale และ Sphenoidal emissary foramen รวมถึงผ่าน Inferior ophthalmic vein",
+      "trap": "DTMU55 Q3 เฉลยตรงตัวว่า \"Ovale & Sphenoidal emissary\" — ห้ามเลือก Spinosum & rotundum!",
+      "image": "images/ch03_pterygoid_venous_plexus_danger.webp"
+    },
+    {
+      "id": "fc-28",
+      "chapter": "ch03",
+      "category": "past-exam",
+      "priority": "จุดหลอกอาจารย์",
+      "source": "ขสก. รุ่นพี่ DTMU54 Lec Q4, 56 Lec Q35 & โน้ต อ.ปานจิตต์",
+      "question": "การติดเชื้อจากบริเวณริมฝีปากบนและจมูก (Danger triangle of face) แพร่เข้าสู่ Cavernous sinus จาก Facial vein ได้โดยทางใด (แยกแยะทางตรง vs ทางอ้อมที่อาจารย์เน้น)?",
+      "hint": "ทางตรงขึ้นหัวตาผ่าน Angular v. → Ophthalmic คู่บน; ส่วนทางอ้อมลงแก้มผ่าน Deep facial v. เข้า PVP",
+      "choices": [
+        "ทางตรง: Facial v. → Retromandibular v. → IJV → Cavernous sinus",
+        "ทางตรง: Facial v. → Angular v. → Superior ophthalmic v. → Cavernous sinus | ทางอ้อม: Facial v. → Deep facial v. → Pterygoid plexus → Inferior ophthalmic v.",
+        "ทางตรง: Facial v. → Transverse facial v. → Superficial temporal v. → Cavernous sinus",
+        "ทางตรง: Facial v. → Superior thyroid v. → Sigmoid sinus"
+      ],
+      "correctIndex": 1,
+      "answer": "ทางตรง: Facial v. → Angular v. → Superior ophthalmic v. | ทางอ้อม: Facial v. → Deep facial v. → Pterygoid venous plexus → Inferior ophthalmic v.",
+      "explanation": "ตามเลคเชอร์ อ.ปานจิตต์ (หน้า 49–50) Facial v. เชื่อมกับ Cavernous sinus ทางตรงผ่าน Angular v. → Superior ophthalmic vein; ขณะเดียวกันสามารถเชื่อมทางอ้อมผ่าน Deep facial v. → Pterygoid venous plexus → Inferior ophthalmic vein / Foramen ovale",
+      "trap": "ใน ขสก. DTMU54/56 มีทั้ง Superior ophthalmic v., Inferior ophthalmic v. และ Deep facial v. — หากโจทย์ให้เลือก Superior ophthalmic v. (ทางตรงหลักที่อาจารย์แก้ในสไลด์) ให้ยึดตามบริบทที่ อ.ปานจิตต์ เน้นช่วงท้าย!",
+      "image": "images/ch03_pterygoid_venous_plexus_danger.webp"
+    },
+    {
+      "id": "fc-29",
+      "chapter": "ch03",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU57 Lec Q19, 54 Lec Q2 & Q8 · อ.ปานจิตต์",
+      "question": "ทันตแพทย์ถอนฟันเขี้ยวบน (Upper canine) แล้วเลือดพุ่งไม่หยุด ต้องผูกหลอดเลือดใดเพื่อคุมเลือดจากเบ้าฟันเขี้ยวบน? และหลอดเลือดหลักที่เลี้ยง Soft palate กับ Tip of tongue คือข้อใดตามลำดับ?",
+      "hint": "ฟันหน้าบนเลี้ยงด้วย ASA (แตกจากหลอดเลือดใต้เบ้าตา) ไม่ใช่ PSA!",
+      "choices": [
+        "PSA a. · Greater palatine a. · Dorsal lingual a.",
+        "Inferior alveolar a. · Sphenopalatine a. · Sublingual a.",
+        "Buccal a. · Lesser palatine a. · Suprahyoid br.",
+        "Infraorbital artery (ให้ ASA) · Ascending palatine artery (Facial a.) · Arteria profunda linguae (Deep lingual a.)"
+      ],
+      "correctIndex": 3,
+      "answer": "เบ้าฟันเขี้ยวบน = Infraorbital a. (ให้ ASA) | Soft palate = Ascending palatine a. | Tip of tongue = Arteria profunda linguae",
+      "explanation": "Infraorbital artery (ส่วนที่ 3 ของ Maxillary a.) ให้ Anterior superior alveolar (ASA) artery เลี้ยงฟันหน้าและเขี้ยวบน; Ascending palatine a. (แขนง Facial a.) เป็น Major blood supply ของ Soft palate; และปลายลิ้น (Tip of tongue) เลี้ยงด้วย Arteria profunda linguae",
+      "trap": "ห้ามตอบ PSA (Posterior superior alveolar a.) สำหรับฟันเขี้ยวบน เพราะ PSA เลี้ยงเฉพาะฟันกรามบน (Upper molars/premolars)!",
+      "image": "images/ch03_maxillary_artery_3_parts.webp"
+    },
+    {
+      "id": "fc-30",
+      "chapter": "ch03",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q3 & Q6 · สไลด์ อ.ปานจิตต์",
+      "question": "พิจารณา Maxillary artery (แบ่งเป็น 3 ส่วนโดย Lateral pterygoid muscle) ข้อใดกล่าวถูกต้องทั้งหมด?",
+      "hint": "ส่วนที่ 1 อยู่ขอบล่างของกล้ามเนื้อ ให้เส้นเลือดเข้ากะโหลกและขากรรไกรล่าง",
+      "choices": [
+        "Middle meningeal artery เป็นแขนงของส่วนที่ 2 (Pterygoid part) และทำให้เกิด Subdural hemorrhage",
+        "ส่วนที่ 1 (Mandibular part) ให้ Middle meningeal a. (ถูกโอบด้วย Auriculotemporal n., เกิด Epidural hemorrhage) และ Inferior alveolar a.",
+        "ทุกแขนงของ Maxillary artery ส่วนที่ 3 (Pterygopalatine part) เลี้ยงเฉพาะกล้ามเนื้อบดเคี้ยว",
+        "Maxillary artery เลี้ยงผิวหนังบริเวณขากรรไกรล่าง (Skin over mandible) ทั้งหมดเป็นหลัก"
+      ],
+      "correctIndex": 1,
+      "answer": "ส่วนที่ 1 (Mandibular part) ให้ Deep auricular, Ant. tympanic, Middle meningeal a. (Epidural hematoma), Accessory meningeal และ Inferior alveolar a.",
+      "explanation": "Lateral pterygoid m. แบ่ง Maxillary a. เป็น 3 ส่วน: ส่วนที่ 1 เข้าช่องกระดูก (Pterion/Foramen spinosum = Middle meningeal a. ถูกโอบด้วย 2 รากของ Auriculotemporal n., ส่วน Mandibular foramen = Inferior alveolar a.), ส่วนที่ 2 เลี้ยง Muscles of mastication, ส่วนที่ 3 ให้ PSA, Infraorbital, Descending palatine และ Sphenopalatine",
+      "trap": "DTMU54 Q3 หลอกว่า Maxillary a. เลี้ยงผิวหนังบริเวณ mandible (Mental a. เลี้ยงแค่คาง ไม่ใช่ผิวหนัง mandible ทั้งหมด) และใน Q6 ระวังจำสลับ Epidural (Middle meningeal a.) กับ Subdural (Bridging veins)!",
+      "image": "images/ch03_maxillary_artery_3_parts.webp"
+    },
+    {
+      "id": "fc-31",
+      "chapter": "ch03",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Lec Q1, 55 Lec Q1, 57 Lab · อ.ปานจิตต์",
+      "question": "แขนงใดของ ECA ที่แยกออกจากด้านตรงข้ามกับ Occipital artery (ในระดับเดียวกัน) และเมื่อ ECA วิ่งขึ้นในระยะแรกจะอยู่ด้าน Anteromedial แล้วข้ามไปอยู่ Lateral ต่อหลอดเลือดใด?",
+      "hint": "หลอดเลือดที่วิ่งผ่านใต้/ลึกต่อ Post. belly of digastric ขึ้นไปขอบหน้า Masseter",
+      "choices": [
+        "Superior thyroid artery · Internal jugular vein",
+        "Lingual artery · Common carotid artery",
+        "Ascending pharyngeal artery · External jugular vein",
+        "Facial artery · Internal carotid artery (ICA)"
+      ],
+      "correctIndex": 3,
+      "answer": "Facial artery (ออกด้านหน้าตรงข้าม Occipital a.) · ECA เริ่มจาก Anteromedial แล้วข้ามเป็น Lateral ต่อ ICA",
+      "explanation": "Facial artery ออกจากด้านหน้าของ ECA ในระดับใกล้เคียงกันตรงข้ามกับ Occipital artery (ซึ่งออกด้านหลัง) และความสัมพันธ์ที่จุดแยก: ECA เริ่มอยู่ Anteromedial ต่อ ICA ก่อนจะไต่สูงขึ้นไปอยู่ Superficial/Lateral ต่อ ICA โดยมี Styloglossus, Stylopharyngeus และ CN IX แทรกคั่นระหว่างสองเส้น",
+      "trap": "DTMU55 Q1 ถามตรงๆ ว่า \"arising opposite with occipital artery\" → ตอบ Facial artery (ไม่ใช่ Lingual หรือ Sup. thyroid)!"
+    },
+    {
+      "id": "fc-32",
+      "chapter": "ch03",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. แล็บ DTMU54 Lab p.9, 57 Lab Q23b · อ.ปานจิตต์",
+      "question": "[Lab Spotter] อาจารย์ผูกเชือกที่ (ก) Retromandibular vein ถามว่าเลือดดำจากฟันบนระบายทางอ้อมเข้าที่นี่ได้หรือไม่ และผูก (ข) Right subclavian artery ถามว่ามี Origin มาจากหลอดเลือดใด?",
+      "hint": "ข้างขวามี Trunk สั้นๆ แยกจาก Aortic arch ส่วนข้างซ้ายแยกจาก Aortic arch โดยตรง",
+      "choices": [
+        "ก. ไม่ได้ (ฟันบนเข้า IJV โดยตรงเท่านั้น) | ข. Arch of aorta โดยตรง",
+        "ก. ได้ (ผ่าน Angular v.) | ข. Left common carotid artery",
+        "ก. ไม่ได้ | ข. Thyrocervical trunk",
+        "ก. ได้ (ผ่าน Pterygoid plexus → Maxillary v. → Retromandibular v.) | ข. Brachiocephalic trunk"
+      ],
+      "correctIndex": 3,
+      "answer": "ก. ได้! (ฟันบน → Pterygoid venous plexus → Maxillary vein → Retromandibular vein) | ข. Right subclavian a. มาจาก Brachiocephalic trunk",
+      "explanation": "Retromandibular v. เกิดจาก Superficial temporal v. รวมกับ Maxillary v. ซึ่งรับเลือดมาจาก Pterygoid venous plexus (ฟันบนจึงระบายทางอ้อมเข้า Retromandibular v. ได้จริง!) ส่วน Right subclavian artery และ Right CCA แตกจาก Brachiocephalic trunk (ต่างจากฝั่งซ้ายที่แยกจาก Arch of aorta โดยตรง)",
+      "trap": "ระวังสลับซ้าย–ขวาของ Subclavian artery ที่โคนคอ (ขวา = Brachiocephalic trunk, ซ้าย = Arch of aorta)!"
+    },
+    {
+      "id": "fc-33",
+      "chapter": "ch03",
+      "category": "prof-focus",
+      "priority": "จุดอาจารย์เน้น",
+      "source": "ขสก. แล็บ DTMU54 Q8 & Lab Alt Q11a, 16a · อ.ปานจิตต์",
+      "question": "กล้ามเนื้อใดใช้แบ่ง Lingual artery ออกเป็น 3 ส่วน และ Vertebral artery เมื่อลอดขึ้นผ่าน Transverse foramina ของ C6–C1 เข้าสู่กะโหลกศีรษะแล้วจะรวมกันเป็นหลอดเลือดแดงชื่อใด?",
+      "hint": "กล้ามเนื้อลิ้นรูปสี่เหลี่ยมจากกระดูก Hyoid และหลอดเลือดกลางฐานสมองบน Pons",
+      "choices": [
+        "Genioglossus muscle · Posterior cerebral artery",
+        "Mylohyoid muscle · Internal carotid artery",
+        "Hyoglossus muscle · Basilar artery",
+        "Styloglossus muscle · Circle of Willis directly"
+      ],
+      "correctIndex": 2,
+      "answer": "Hyoglossus muscle (แบ่ง Lingual a. เป็น 3 ส่วน) | Vertebral arteries 2 ข้างรวมกันเป็น Basilar artery",
+      "explanation": "Lingual artery วิ่งลึกต่อ Hyoglossus muscle: ส่วนที่ 1 (หลังกล้ามเนื้อ → Suprahyoid br.), ส่วนที่ 2 (ลึกต่อกล้ามเนื้อ → Dorsal lingual branches), ส่วนที่ 3 (หน้ากล้ามเนื้อ → Sublingual a. & ปลายคือ Deep lingual / Profunda linguae a.); ส่วน Vertebral a. (แขนงที่ 1 ของ Subclavian a.) ขึ้นคอผ่าน C6–C1 แล้วรวมกันเป็น Basilar artery",
+      "trap": "ระวังสลับ Hyoglossus (แบ่ง Lingual artery) กับ Lateral pterygoid (แบ่ง Maxillary artery) และจำให้แม่นว่า Dorsal lingual br. ออกจากส่วนที่ 2 (ลึกต่อ Hyoglossus)!",
+      "image": "images/ch03_lingual_artery_3_parts.webp"
+    },
+    {
+      "id": "fc-34",
+      "chapter": "ch04",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q2, 55 Q1, 56 Q18, 57 Q24 · รศ.ดร.ทพญ.กนกวรรณ",
+      "question": "รอยโรคติดเชื้อหรือมะเร็งในตำแหน่งใดต่อไปนี้ที่มีโอกาสทำให้เกิดการบวมโตของ \"Retropharyngeal lymph nodes\" มากที่สุด?",
+      "hint": "กลุ่มเนื้อเยื่อด้านบนและหลังของคอหอย/เพดานอ่อน (ไม่ใช่อวัยวะในช่องปากส่วนล่าง)",
+      "choices": [
+        "Deep caries ของ Mandibular 1st molar",
+        "แผลที่ Floor of mouth ด้านหน้า และ Lingual frenulum",
+        "บาดแผลที่ Angle of mandible และต่อมน้ำลาย Submandibular",
+        "การติดเชื้อที่ Soft palate หรือ Pharyngeal tonsil (Adenoid) / Posterior nasal cavity"
+      ],
+      "correctIndex": 3,
+      "answer": "Soft palate และ Pharyngeal tonsil (Adenoid) / Posterior hard palate / Nasopharynx",
+      "explanation": "Retropharyngeal lymph nodes อยู่หลัง Nasopharynx และหน้าต่อ Prevertebral fascia รับน้ำเหลืองโดยตรงจาก Soft palate, Pharyngeal tonsil (Adenoid), Posterior nasal cavity, Paranasal sinuses, Nasopharynx, Auditory tube และ Middle ear",
+      "trap": "DTMU55/56/57 ใช้ช้อยส์ลวงเดิมเป๊ะทุกปี: Lower molar, Floor of mouth, Submandibular gland, Angle of mandible — ทั้งหมดนี้ไม่ได้ไป Retropharyngeal เป็น Primary node!",
+      "image": "images/ch04_retropharyngeal_nodes.webp"
+    },
+    {
+      "id": "fc-35",
+      "chapter": "ch04",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q1, 55 Q5b, 56 Q17 & Q29 Lab, 57 Q25 · อ.กนกวรรณ",
+      "question": "โครงสร้างช่องปากกลุ่มใดทั้งหมดที่ระบายน้ำเหลืองขั้นแรกเข้าสู่ Submental lymph nodes (ใต้คางระหว่าง Anterior bellies of digastric)?",
+      "hint": "เฉพาะฟันหน้าล่าง + ปลายสุดของลิ้น + กลางริมฝีปากล่าง + พื้นปากด้านหน้า",
+      "choices": [
+        "ฟันหน้าบน (Maxillary incisors), Anterior hard palate, ขอบข้างลิ้น",
+        "ฟันกรามล่าง (Mandibular molars), Sublingual salivary gland, ริมฝีปากบน",
+        "ฟันเขี้ยวบน, Soft palate, Palatine tonsil, Base of tongue",
+        "ฟันหน้าล่าง (Mandibular incisors & canines), ปลายลิ้น (Tip of tongue), กลางริมฝีปากล่าง, Anterior floor of mouth, Lingual frenulum"
+      ],
+      "correctIndex": 3,
+      "answer": "ฟันหน้าล่าง (Mandibular incisors & canines) + ปลายลิ้น + กลางริมฝีปากล่าง + Anterior floor of mouth + Lingual frenulum",
+      "explanation": "Submental lymph nodes รับเฉพาะพื้นที่กึ่งกลางล่างสุดของใบหน้าและช่องปาก ได้แก่ คาง, กลางริมฝีปากล่าง, Mandibular incisors (+ บางส่วนของ canines), ปลายลิ้น (Tip of tongue), Lingual frenulum และ Anterior floor of mouth ก่อนส่งต่อไปยัง Submandibular & Jugulo-omohyoid nodes",
+      "trap": "จุดหลอกสุดคลาสสิก: ฟันหน้าบน (Maxillary incisors) ไม่ได้ไป Submental แต่ไป Submandibular nodes! และระวัง Lingual frenulum เป็น Submental!",
+      "image": "images/ch04_oral_teeth_tongue_drainage.webp"
+    },
+    {
+      "id": "fc-36",
+      "chapter": "ch04",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU55 Q2, 56 Q16, 57 Q25 & Lab Q14–15 · อ.กนกวรรณ",
+      "question": "โครงสร้างใดต่อไปนี้ระบายน้ำเหลืองขั้นแรกเข้าสู่ \"Submandibular lymph nodes\" (และออก Lab ปักเข็ม Sublingual salivary gland)?",
+      "hint": "รับฟันบนทุกซี่ + ฟันหลังล่าง + เพดานแข็งด้านหน้า + ต่อมน้ำลายใต้ลิ้นและใต้ขากรรไกร",
+      "choices": [
+        "เฉพาะ Mandibular central incisor และ ปลายลิ้น",
+        "Maxillary teeth ทุกซี่ (รวม Incisors & Molars), Mandibular premolars/molars, Anterior hard palate, Sublingual gland และ Submandibular gland",
+        "Soft palate และ Pharyngeal tonsil",
+        "Central region of anterior 2/3 of tongue และ Base of tongue"
+      ],
+      "correctIndex": 1,
+      "answer": "Maxillary teeth ทุกซี่ + Mandibular molars/premolars + Anterior hard palate + Lateral body of tongue + Sublingual/Submandibular glands",
+      "explanation": "กฎทองของฟัน: \"ฟันหน้าล่างไป Submental — ส่วนฟันที่เหลือทั้งหมด (ฟันบนทุกซี่ + ฟันหลังล่าง) ไป Submandibular!\" นอกจากนี้ Submandibular nodes ยังรับจาก Sublingual gland (ออก Lab 57 Q14–15) และ Anterior hard palate ด้วย จึงเป็นคำตอบว่ามะเร็ง Hard palate ลามมา Node เดียวกับ Sublingual gland ได้",
+      "trap": "DTMU57 Q25 หลอกให้เลือก \"First molar\" แต่ต้องแยกกับ Submental choice (Mandibular incisor, Lingual frenulum) และ Soft palate (Retropharyngeal) และ Palatine tonsil (Jugulodigastric)!",
+      "image": "images/ch04_submandibular_nodes.webp"
+    },
+    {
+      "id": "fc-37",
+      "chapter": "ch04",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q7, 55 Q3, 57 Lec · อ.กนกวรรณ",
+      "question": "ผู้ป่วยหญิงมีมะเร็งที่ลิ้น คลำได้ต่อมน้ำเหลืองโตตามตำแหน่งต่างกัน จงจับคู่ \"โซนของลิ้น 4 บริเวณ\" กับ \"Primary lymph node\" ที่รับน้ำเหลืองโดยตรงให้ถูกต้อง:",
+      "hint": "ปลาย = คาง | ขอบข้าง = ขากรรไกร | กลางลิ้น = ลึกล่าง (ข้าม 2 ข้าง) | โคนลิ้น = ลึกบน (ข้าม 2 ข้าง)",
+      "choices": [
+        "Tip → Submandibular | Lateral margins → Submental | Central anterior 2/3 → Superior deep cervical | Base → Inferior deep cervical",
+        "Tip → Submental | Lateral margins → Parotid | Central anterior 2/3 → Submental | Base → Retropharyngeal",
+        "Tip → Submental | Lateral margins → Submandibular | Central anterior 2/3 → Inferior deep cervical (Bilateral) | Base (Post 1/3) → Superior deep cervical (Bilateral)",
+        "ทุกส่วนของลิ้นระบายเข้า Jugulodigastric node ข้างเดียวเท่านั้น ไม่มีการข้ามฝั่ง"
+      ],
+      "correctIndex": 2,
+      "answer": "Tip → Submental | Lateral → Submandibular | Central 2/3 → Inferior deep cervical (Bilateral) | Posterior 1/3 → Superior deep cervical (Bilateral)",
+      "explanation": "ลิ้นเป็นอวัยวะที่ออกสอบบ่อยที่สุดของบทนี้: (1) Tip → Submental, (2) Lateral body of anterior 2/3 → Submandibular (ออก DTMU54 Q7 & 55 Q3!), (3) Central body of anterior 2/3 → Inferior deep cervical (Jugulo-omohyoid) แบบ 2 ข้าง, (4) Base / Post 1/3 → Superior deep cervical (Jugulodigastric) แบบ 2 ข้าง",
+      "trap": "คำถาม \"ผู้ป่วยหญิง 70 ปี แผลเลือดออกที่ข้างลิ้น คลำพบ Superficial primary node\" ตอบ Submandibular nodes (ไม่ใช่ Inferior deep cervical เพราะโจทย์เน้น \"Superficial primary node\"!)!",
+      "image": "images/ch04_oral_teeth_tongue_drainage.webp"
+    },
+    {
+      "id": "fc-38",
+      "chapter": "ch04",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. รุ่นพี่ DTMU56 Lec Q13 & Lab Q9/24, Alt Lab Q8/23 · อ.กนกวรรณ",
+      "question": "[Lab Spotter] อาจารย์ปักเข็มที่ \"Jugulodigastric (Tonsillar) node\" (ใต้ Posterior belly of digastric บน IJV) ต่อมนี้จัดอยู่ในกลุ่มใด รับน้ำเหลืองโดยตรงจากอะไร และเทต่อเข้าหลอดน้ำเหลืองชื่อใด?",
+      "hint": "พบอักเสบโตชัดเวลาเป็นทอนซิลอักเสบ (Tonsillitis) และส่งต่อลงตามแนว IJV",
+      "choices": [
+        "Submandibular group · รับจาก Mandibular incisors · เทลง Subclavian trunk",
+        "Inferior deep cervical nodes · รับจาก Occipital nodes · เทลง Bronchomediastinal trunk",
+        "Superior deep cervical nodes · รับตรงจาก Palatine tonsil & Base of tongue · ส่งต่อ Inf. deep cervical → Jugular trunk",
+        "Retropharyngeal group · รับจาก Lateral border of tongue · เทลง Thoracic duct โดยตรงไม่ผ่าน Trunk"
+      ],
+      "correctIndex": 2,
+      "answer": "Superior deep cervical node · รับตรงจาก Palatine tonsil และ Base of tongue · ส่งเข้า Inferior deep cervical → Jugular trunk",
+      "explanation": "Jugulodigastric node เป็นต่อมที่ใหญ่ที่สุดในกลุ่ม Superior deep cervical nodes ตั้งอยู่ที่มุมตัดระหว่าง Posterior belly of digastric กับ Internal jugular vein เป็น Primary node สำคัญของ Palatine tonsil และ Posterior 1/3 of tongue ก่อนส่งน้ำเหลืองลงสู่ Inferior deep cervical nodes และ Jugular trunk",
+      "trap": "DTMU56 Lab Q9 ถามมะเร็ง Base of tongue ไปที่นี่ได้ไหม → ได้! และ Q24b ถามต่อว่าสุดท้ายลง Trunk ชื่อใด → Jugular trunk!",
+      "image": "images/lab_lymph_nodes_cadaver.webp"
+    },
+    {
+      "id": "fc-39",
+      "chapter": "ch04",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q4, 55 Q4–5, 56 Q15 · อ.กนกวรรณ",
+      "question": "ข้อใดกล่าวถึง \"หน้าที่ของระบบน้ำเหลือง\" และ \"ลำดับการระบายน้ำเหลือง (Lymph drainage pattern)\" ได้ถูกต้องที่สุด?",
+      "hint": "ช่วยเก็บน้ำส่วนเกินกลับเลือดและขนส่งไขมัน ไม่ขนส่งโปรตีน/น้ำตาลจากลำไส้",
+      "choices": [
+        "ขนส่ง Carbohydrates & Amino acids · ลำดับ Trunk → Duct → Vessel",
+        "กรองเลือดส่วนเกินเข้าสู่ Urinary system · ลำดับ Vessel → Duct → Trunk",
+        "Drain excess interstitial fluid จาก Tissue กลับเข้า Venous blood และขนส่ง Dietary lipids/ADEK · ลำดับ Capillaries → Collecting vessels → Lymph nodes → Trunks → Ducts → Venous angle",
+        "ขนส่ง Water-soluble vitamins (B, C) เท่านั้น · ลำดับ Duct → Trunk → Vessel"
+      ],
+      "correctIndex": 2,
+      "answer": "Drain excess interstitial fluid → Venous blood + Transport lipids/ADEK | ลำดับ: Vessel → Node → Trunk → Duct",
+      "explanation": "ระบบน้ำเหลืองทำ 3 หน้าที่หลัก: (1) Drain excess interstitial fluid จากเนื้อเยื่อกลับสู่หลอดเลือดดำ (ป้องกันบวม), (2) ขนส่ง Dietary lipids และ Fat-soluble vitamins (A, D, E, K) จากลำไส้ผ่าน Lacteals/Thoracic duct, (3) Immune response โดยเรียงจาก Vessel → Node → Trunk → Duct",
+      "trap": "DTMU55/56 หลอกประจำว่า Transport Carbohydrates / Amino acids / Water-soluble vitamins (พวกนี้ดูดซึมเข้า Blood capillaries → Portal vein ไม่เข้า Lymphatics)!"
+    },
+    {
+      "id": "fc-40",
+      "chapter": "ch04",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q6, 55 Lec Q6 & Lab Q3 · อ.กนกวรรณ",
+      "question": "Thoracic duct (ท่อน้ำเหลืองใหญ่) รับน้ำเหลืองมาจากส่วนใดของร่างกาย และเปิดเทลงสู่ระบบหลอดเลือดดำที่ตำแหน่งใด?",
+      "hint": "รับ 3 ใน 4 ส่วนของร่างกาย แล้วยกเว้นด้านบนขวา และเทที่มุมหลอดเลือดดำฝั่งซ้าย (ห้ามหลง EJV!)",
+      "choices": [
+        "รับ 3/4 ของร่างกาย (ครึ่งล่าง 2 ข้าง + ครึ่งบนซ้าย) → เทเข้า Junction of Left internal jugular vein & Left subclavian vein (Left venous angle)",
+        "รับ 3/4 ของร่างกาย → เทเข้า Junction of Left internal jugular vein & External jugular vein",
+        "รับเฉพาะครึ่งซ้ายของศีรษะและแขนซ้าย → เทเข้า Junction of Right IJV & Right subclavian vein",
+        "รับ 1/4 บนขวา → เทเข้า Superior vena cava โดยตรง"
+      ],
+      "correctIndex": 0,
+      "answer": "รับ 3/4 ของร่างกาย (ยกเว้นครึ่งบนขวาเหนือกระบังลม) → เทเข้า Left venous angle (Junction ของ Left IJV กับ Left subclavian vein)",
+      "explanation": "Thoracic duct รับน้ำเหลืองจากร่างกายทั้งซีกซ้าย (ศีรษะ คอ แขน อก ท้อง) และครึ่งล่างทั้ง 2 ข้าง (ขา อุ้งเชิงกราน ช่องท้อง) แล้วเทเข้า Left venous angle ซึ่งเป็นรอยต่อระหว่าง Left internal jugular vein กับ Left subclavian vein",
+      "trap": "ตัวหลอกสุดคลาสสิกใน DTMU54 & 55 คือเขียนคำว่า \"External jugular vein\" ปนกับ Internal jugular vein — ต้องเลือก \"Internal jugular vein and Subclavian vein on LEFT side\"!",
+      "image": "images/ch04_lymph_trunks_thoracic_duct.webp"
+    },
+    {
+      "id": "fc-41",
+      "chapter": "ch04",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. แล็บ DTMU55 Lab Q2a–b, Alt Lab Q28/33 · อ.กนกวรรณ",
+      "question": "[Lab Spotter Trap] 1) ปัก Parotid lymph node แล้วถามว่ามะเร็งผิวหนังบริเวณ Angle of mandible ลามเข้าที่นี่ได้หรือไม่? 2) น้ำเหลืองจาก Occipital lymph nodes ระบายลงต่อที่กลุ่มใดโดยตรง?",
+      "hint": "บริเวณมุมขากรรไกรและติ่งหูลงด้านข้างคอตามแนว EJV ส่วนท้ายทอยลง Deep cervical ส่วนล่าง",
+      "choices": [
+        "1) ได้ (Parotid node รับจาก Angle of mandible) · 2) ส่งลง Parotid nodes ก่อน",
+        "1) ไม่ได้ (Angle of mandible ไป Submental nodes) · 2) Occipital nodes ลง Submandibular nodes",
+        "1) ไม่ได้ (Angle of mandible ไป External jugular / Superficial cervical nodes) · 2) Occipital nodes ลง Inferior deep cervical nodes",
+        "1) ได้ · 2) ส่งลง Retropharyngeal nodes"
+      ],
+      "correctIndex": 2,
+      "answer": "1) ไม่ได้ (Angle of mandible → External jugular / Superficial cervical nodes) | 2) Occipital nodes → Inferior deep cervical nodes",
+      "explanation": "Parotid nodes รับจากหน้าผาก ขมับ เปลือกตาข้าง เยื่อบุ/ต่อม Parotid และ Anterior wall of external acoustic meatus ส่วนผิวหนังเหนือ Angle of mandible และ Lobule ของหูระบายเข้า External jugular (Superficial cervical) nodes และ Occipital nodes จะส่งต่อลง Inferior deep cervical nodes ตามแนวหลอดเลือด/SAN",
+      "trap": "DTMU55 Lab Q2b ออกตรงๆ: \"ปัก Parotid node ถามว่ามะเร็งที่ angle of mandible ลามมาที่นี่ได้ไหม?\" → ตอบ \"ไม่ได้\"!",
+      "image": "images/ch04_superficial_nodes_overview.webp"
+    },
+    {
+      "id": "fc-42",
+      "chapter": "ch04",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. แล็บ DTMU52 Lab p.5, Lab Manual L4 · อ.กนกวรรณ",
+      "question": "[Lab Relations] ในร่างอาจารย์ใหญ่ที่ Root of neck ฝั่งซ้าย โค้งของ Thoracic duct มีความสัมพันธ์ทางกายวิภาคอย่างไรกับ Left common carotid artery, Vagus nerve และ Left subclavian artery?",
+      "hint": "โค้งเป็นรูปสะพานแทรกกลางระหว่าง Carotid sheath กับหลอดเลือดแดงแขนข้างซ้าย",
+      "choices": [
+        "ทอดผ่าน \"ด้านหลัง (Posterior)\" ต่อ Left CCA, IJV และ Vagus nerve และโค้งผ่าน \"ด้านหน้า (Anterior)\" ต่อ 1st part of Left subclavian artery",
+        "ทอดผ่าน \"ด้านหน้า (Anterior)\" ต่อ Left CCA และ Vagus n. แต่ \"ด้านหลัง\" ต่อ Left subclavian a.",
+        "อยู่ภายใน Carotid sheath ชิดกับ Vagus nerve ตลอดความยาว",
+        "อยู่ด้านขวาต่อ Trachea แล้วข้ามมาทางซ้ายเหนือ Thyroid gland"
+      ],
+      "correctIndex": 0,
+      "answer": "Posterior ต่อ Carotid sheath (Left CCA + IJV + Vagus n.) และ Anterior ต่อ First part ของ Left subclavian artery",
+      "explanation": "Thoracic duct พุ่งขึ้นเหนือระดับไหปลาร้าข้างซ้ายแล้วโค้งไปด้านข้าง (Arch) โดยวิ่ง \"หลัง\" ต่อ Carotid sheath (Left CCA, Left Vagus n., Left IJV) และ \"หน้า\" ต่อ Phrenic nerve, Scalenus anterior และ First part ของ Left subclavian artery ก่อนจรด Left venous angle",
+      "trap": "จำคู่หน้า–หลังในแล็บให้แม่น: หลัง Carotid sheath / หน้า Subclavian a. (ตรงกับภาพล่างกลางของสไลด์ lab_lymph_nodes_cadaver)!",
+      "image": "images/lab_lymph_nodes_cadaver.webp"
+    },
+    {
+      "id": "fc-43",
+      "chapter": "ch04",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. แล็บ DTMU55 Lab Q4, Alt Lab Q33 · สไลด์ อ.กนกวรรณ",
+      "question": "กล้ามเนื้อใดเป็นหมุดหลัก (Landmark) ในการระบุตำแหน่ง Jugulo-omohyoid node และต่อมน้ำเหลืองนี้อยู่ในกลุ่มใด?",
+      "hint": "เอ็นกลางของกล้ามเนื้อ Infrahyoid มัดเฉียงที่พาดข้าม Internal jugular vein",
+      "choices": [
+        "Intermediate tendon of omohyoid muscle · Inferior deep cervical nodes",
+        "Posterior belly of digastric m. · Superior deep cervical nodes",
+        "Anterior belly of digastric m. · Submental nodes",
+        "Sternohyoid muscle · Prelaryngeal (Delphian) nodes"
+      ],
+      "correctIndex": 0,
+      "answer": "Intermediate tendon of omohyoid muscle · จัดอยู่ในกลุ่ม Inferior deep cervical nodes",
+      "explanation": "Jugulo-omohyoid node วางอยู่เหนือต่อ Intermediate tendon ของ Omohyoid m. บน IJV เป็นตัวแทนสำคัญของกลุ่ม Inferior deep cervical nodes ซึ่งรับน้ำเหลืองโดยตรงจาก Central anterior 2/3 of tongue (Bilateral) และรับต่อจาก Submental/Submandibular/Superior deep cervical nodes",
+      "trap": "ห้ามสลับ 2 หมุดสำคัญ: Digastric (Post. belly) = Jugulodigastric (Superior); Omohyoid (Intermediate tendon) = Jugulo-omohyoid (Inferior)!",
+      "image": "images/ch04_deep_cervical_jugulodigastric.webp"
+    },
+    {
+      "id": "fc-44",
+      "chapter": "ch04",
+      "category": "predicted",
+      "priority": "เก็งข้อสอบใหม่",
+      "source": "สรุปคลินิก อ.กนกวรรณ & คู่มือแล็บ DTAN202",
+      "question": "[Clinical Prediction] Right lymphatic duct รับน้ำเหลืองจากบริเวณใดและเทเข้าที่ใด? และเหตุใดมะเร็งช่องปากหรือมะเร็งในช่องท้องจึงทำให้คลำพบ \"Virchow node\" ที่แอ่งไหปลาร้าด้านซ้าย?",
+      "hint": "Right duct รับเฉพาะ Upper right quadrant; ส่วน Virchow node เป็นต่อมใกล้ปลายท่อน้ำเหลืองใหญ่ฝั่งซ้าย",
+      "choices": [
+        "Right duct รับเฉพาะแขนขวาอย่างเดียว | Virchow node เกิดที่ขวาจาก Right lymphatic duct",
+        "Right duct รับครึ่งล่างขวาของร่างกายด้วย | Virchow node คือ Submental node",
+        "Right duct เทเข้า Left venous angle ร่วมกับ Thoracic duct",
+        "Right duct รับเฉพาะครึ่งบนขวา (1/4) → Right venous angle | Virchow node (Left supraclavicular / Inferior deep cervical node) โตจากมะเร็งแพร่ผ่าน Thoracic duct"
+      ],
+      "correctIndex": 3,
+      "answer": "Right lymphatic duct รับ Upper right 1/4 → Right venous angle | Virchow node (Left supraclavicular node) สัมพันธ์กับปลาย Thoracic duct",
+      "explanation": "Right lymphatic duct ยาวเพียง ~1–1.5 ซม. รวม Right jugular, Right subclavian และ Right bronchomediastinal trunks (1/4 บนขวา) เทเข้า Right venous angle; ส่วน Virchow node (Troisier sign) คือ Left supraclavicular / Inferior deep cervical node ที่บวมโตเมื่อมะเร็งช่องท้อง/ช่องอก/ช่องปากลุกลามตาม Thoracic duct",
+      "trap": "ระวังตัวเลขสัดส่วน: Right lymphatic duct = 1/4 บนขวา (ไม่ใช่ 1/2 ซีกขวาทั้งหมด!) เพราะขาขวายังระบายเข้า Thoracic duct!"
+    },
+    {
+      "id": "fc-45",
+      "chapter": "ch05",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q6, 55 Q5, 56 Q28, 57 Lec Q28 · Approved พี่เปา/Aj. PJ & KJ",
+      "question": "เมื่อเทียบชั้นโครงสร้างของศีรษะและคอเข้ากับระนาบ S-C-A-L-P ตามแนวข้อสอบเก่าพี่เปา & Approved Aj. PJ/KJ, เส้นประสาท \"Auriculotemporal nerve\" อยู่ในระนาบเทียบเท่ากับชั้นใด?",
+      "hint": "อยู่ในชั้นไขมัน/เนื้อเยื่อเกี่ยวพันใต้ผิวหนัง เหนือต่อ SMAS และ Temporoparietal fascia",
+      "choices": [
+        "S — Skin",
+        "A — Aponeurosis / SMAS",
+        "P — Pericranium / Deep fascia",
+        "C — Connective tissue (Subcutaneous fibroadipose)"
+      ],
+      "correctIndex": 3,
+      "answer": "ชั้น C — Connective tissue (Subcutaneous fibroadipose tissue)",
+      "explanation": "ในชีท Approved by Aj. PJ & KJ และข้อสอบจริง DTMU54–57 ยืนยันตรงกัน 100% ว่า Auriculotemporal nerve (แขนงของ CN V3 ที่ทอดคู่ Superficial temporal vessels) อยู่ในชั้น C (Connective tissue)",
+      "trap": "อย่าตอบ S (Skin) หรือ A (SMAS) — Auriculotemporal n. ออกทุกปีและคำตอบคือชั้น C ตลอด!",
+      "image": "images/lab_scalp_pacs_approved.webp"
+    },
+    {
+      "id": "fc-46",
+      "chapter": "ch05",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q2, 56 Q25 & Q27, 57 Lec Q27 · 05_fascia_ppao",
+      "question": "โครงสร้างกลุ่มใดทั้งหมดที่อยู่ในชั้น \"A (Aponeurosis / SMAS / Superficial muscular)\" ตามตาราง Approved SCALP rules?",
+      "hint": "จำกฎพี่เปา: กล้ามเนื้อแสดงสีหน้า/Platysma/Botox, Facial motor n. (เว้นเลี้ยง buccinator), Facial/Angular a., และ Superficial veins!",
+      "choices": [
+        "Platysma, Frontalis, Botox injection (กล้ามเนื้อแสดงสีหน้า), Facial motor n., External jugular vein (EJV), Anterior jugular vein (AJV)",
+        "Buccinator m., Masseter m., Temporalis m., External carotid artery",
+        "Auriculotemporal n., Cutaneous nerves, Communicating / Emissary veins",
+        "Submandibular gland, Sternocleidomastoid m., Investing fascia, Stylomandibular ligament"
+      ],
+      "correctIndex": 0,
+      "answer": "ชั้น A: Muscles of facial expression, Platysma, Frontalis, Botox injection, Facial motor n. (ไม่รวมเลี้ยง buccinator), Angular/Facial a., EJV & AJV",
+      "explanation": "ชั้น A เทียบเท่า Galea aponeurotica / Temporoparietal fascia / SMAS / Platysma โดยมีกฎสำคัญของพี่จ้อน/พี่เปาว่า \"Vein ให้ดูว่าเป็น Superficial vein หรือไม่ — ถ้าใช่ (EJV, AJV) ตอบ A!\" และใน 05_fascia_ppao ยืนยันชัดเจนว่าฉีด Botox (เพื่อลดริ้วรอย) = ชั้น A",
+      "trap": "ระวัง 2 จุด: (1) ถ้ารูปหรือโจทย์พูดเฉพาะ \"Botox ฉีดกล้ามเนื้อ Masseter ลดกราม\" จะกลายเป็น P แต่โดยมาตรฐาน ขสก.56/57 & 05_fascia_ppao ตอบ A! (2) Buccal br. ที่ไปเลี้ยง Buccinator ไม่ใช่ A แต่เป็น None!",
+      "image": "images/lab_scalp_pacs_approved.webp"
+    },
+    {
+      "id": "fc-47",
+      "chapter": "ch05",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q1/3/5/7, 56 Q25b & Q34 · Approved พี่เปา",
+      "question": "กลุ่มโครงสร้างใดต่อไปนี้ที่อยู่ \"ลึกกว่าชั้น P\" และต้องตอบว่า \"ไม่ตรงกับชั้นใดเลยใน SCALP (None of the above)\"?",
+      "hint": "ได้แก่ กล้ามเนื้อกระพุ้งแก้ม, เส้นประสาทที่เลี้ยงมัน, ก้อนไขมันแก้ม, Temporalis, Stylohyoid m./lig., และ ECA!",
+      "choices": [
+        "Sternocleidomastoid (SCM), Masseter m., Submandibular gland, Investing fascia",
+        "Buccinator m., Buccal branch to buccinator, Buccal fat pad, Temporalis m., Stylohyoid m./ligament, External carotid artery (ECA)",
+        "Supraorbital nerve, Infraorbital nerve, Platysma m., Facial artery",
+        "Communicating / Emissary veins และ Subgaleal danger plane"
+      ],
+      "correctIndex": 1,
+      "answer": "None of the above: Buccinator, Buccal br. to buccinator, Buccal fat pad, Temporalis m., Stylohyoid m. & lig., External carotid artery (ECA)",
+      "explanation": "เมื่อพ้นแผ่น Investing layer / Deep temporal fascia (ชั้น P) ลงไปลึกกว่านั้นจะเข้าสู่ Masticator / Buccal / Visceral / Deep cervical planes ซึ่งไม่เทียบเท่าชั้น SCALP แล้ว ที่ออกซ้ำประจำคือ Buccinator (54 Q1), Stylohyoid m. (54 Q3), Stylohyoid ligament (54 Q7, 56 Q25b), Temporalis (54), ECA (54 Q5, 56 Q34)!",
+      "trap": "ระวังคำคู่แฝด: \"Stylohyoid ligament = None of the above\" แต่ \"Stylomandibular ligament (ส่วนหนาตัวของ Investing fascia) = ชั้น P\"!"
+    },
+    {
+      "id": "fc-48",
+      "chapter": "ch05",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. แล็บ DTMU56 Lab Q8a, 57 Lab Q20b & Q40b, 05_fascia_ppao",
+      "question": "[Lab Spotter Trap] เปรียบเทียบการเทียบชั้น SCALP ของ \"Investing fascia, Submandibular gland, Masseter\" กับกรณีพิเศษของ \"Parotid gland\" ตามโน้ต Lab 57 / 05_fascia_ppao:",
+      "hint": "Submandibular gland, Masseter, SCM หุ้มด้วย SLDCF (Investing fascia = P) ส่วน Parotid ในโน้ตยุคใหม่แยกส่วนตื้นไว้ระหว่าง SMAS กับ Investing",
+      "choices": [
+        "Investing fascia, Masseter, Submandibular gland = P (แน่นอน!) | ส่วน Parotid gland (superficial part) ในสไลด์ 05_fascia_ppao & Lab 57 จัดในชั้น L (แต่ชีทเก่าพี่เปานับตัวต่อมใน P)",
+        "Submandibular gland หุ้มด้วย Pretracheal fascia อยู่ในชั้น A",
+        "Sublingual gland หุ้มด้วย Investing fascia อยู่ในชั้น P",
+        "Masseter และ SCM อยู่ในชั้น C ใต้ผิวหนังโดยตรง"
+      ],
+      "correctIndex": 0,
+      "answer": "Submandibular gland, Masseter, SCM, Investing fascia = P | Parotid gland: ชั้น L ตาม 05_fascia_ppao/Lab 57 (หรือ P ในชีทเก่าพี่เปา)",
+      "explanation": "Submandibular gland หุ้มด้วย Investing fascia (SLDCF) เสมอ จึงตอบ \"ใช่/P\" (ต่างจาก Sublingual gland ที่ไม่มี Investing fascia หุ้ม!); ส่วน Parotid gland ในเลคเชอร์ยุคใหม่ (05_fascia_ppao & Lab 57 Q20b) ถือว่าตัวต่อมส่วนตื้นวางอยู่ในช่องว่าง L ระหว่าง A (SMAS) กับ P (Deep parotid/Investing fascia)",
+      "trap": "DTMU57 Lab Q20b ปัก Parotid gland ถามตรงๆ ว่า \"คลุมโดยชั้น L ของ SCALP ใช่/ไม่?\" — รู้ทั้ง 2 สำนัก (L ในสไลด์สอนสด 05_fascia_ppao vs P ในชีทเก่า) เพื่อเทียบตามคำสั่งอาจารย์ในห้องแล็บ!",
+      "image": "images/lab_scalp_pacs_approved.webp"
+    },
+    {
+      "id": "fc-49",
+      "chapter": "ch05",
+      "category": "prof-focus",
+      "priority": "จุดอาจารย์เน้น",
+      "source": "Approved by Aj. PJ & KJ (approved_kj_pj_notes.txt) & DTMU55 Q6/56 Q29",
+      "question": "ตาม \"3 กฎทอง Approved by Aj. PJ & KJ\" หากโครงสร้าง (1) วางแทรก \"ระหว่าง 2 ชั้นที่ติดกัน\" (เช่น C กับ A), (2) เป็น \"Nerve/Artery\", หรือ (3) เป็น \"Vein\" ต้องใช้หลักตัดสินอย่างไร? และ Mastoid/Occipital lymph nodes จัดอยู่ชั้นใด?",
+      "hint": "แทรก 2 ชั้น→เลือกชั้นบน; N/A→ดูสิ่งที่ไปเลี้ยง; Vein→ดู superficial; ต่อมน้ำเหลืองในชีทเก่า=C / สอนสด=L",
+      "choices": [
+        "แทรก 2 ชั้นตอบชั้นลึกกว่า · N/A ตอบ C เสมอ · Mastoid node = S",
+        "แทรก 2 ชั้นตอบ \"ชั้นบน/ตื้นกว่า\" (เช่น C กับ A → ตอบ C) · N/A ดูว่าเลี้ยง Structure ใด · Vein ถ้า Superficial → A | Mastoid/Occipital nodes: ชีทเก่า/ขสก.55-56 ตอบ C (สไลด์สอนสดใหม่จัด L)",
+        "แทรก 2 ชั้นตอบ None · N/A ตอบ A เสมอ · Vein ตอบ L เสมอ",
+        "ทุกข้อในกะโหลกและใบหน้าเทียบเป็นชั้น P ทั้งหมด"
+      ],
+      "correctIndex": 1,
+      "answer": "3 กฎทอง: (1) N/A → ดู structure ที่ไปเลี้ยง, (2) Vein → superficial = A, (3) ระหว่าง 2 ชั้น → ตอบชั้นบน/ตื้นกว่า! (Mastoid/Occipital nodes: ขสก.เก่า C vs เลคเชอร์ใหม่ L)",
+      "explanation": "ชีท Approved by Aj. PJ & KJ เขียนกฎ 3 ข้อนี้ไว้ชัดเจนเพื่อให้ตอบโจทย์ที่ไม่ตรงตารางเป๊ะได้ถูกต้อง และอธิบายความต่างของ Mastoid/Occipital/Facial lymph nodes: ในชีทเก่าพี่เปา & DTMU55–56 ตอบ C (อยู่ใน subcutaneous fat) แต่ในโน้ต 05_fascia_ppao รุ่นหลังอาจารย์อธิบายว่าอยู่ใน L",
+      "trap": "เช็กคำถามตอนสอนสดปีนั้นเสมอว่าอาจารย์นับ Superficial lymph nodes & Parotid gland เป็น C/P แบบชีทเก่า หรือเป็น L แบบ 05_fascia_ppao!"
+    },
+    {
+      "id": "fc-50",
+      "chapter": "ch05",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q1, 55 Q1, 56 Q24, 57 Lec Q30 · อ.ทวีพงศ์",
+      "question": "กล้ามเนื้อใดทำหน้าที่เป็นผนังกั้นป้องกันการแพร่เชื้อระหว่าง \"Pterygomandibular space\" กับ \"Lateral pharyngeal (Parapharyngeal) space\" และคำลวงยอดฮิตที่ทำให้ DTMU57 Q30 ต้องตอบ \"None of the above\" คือคำใด?",
+      "hint": "กล้ามเนื้อบดเคี้ยวที่เกาะด้านใน Angle of mandible (ส่วนกล้ามเนื้อชื่อ \"กลาง\" ไม่มีจริงในร่างกาย!)",
+      "choices": [
+        "Lateral pterygoid muscle (คำลวง: Buccinator)",
+        "Medial pterygoid muscle (คำลวง DTMU57 Q30 ใช้คำว่า \"Middle pterygoid\" ซึ่งเป็นกล้ามเนื้อที่ไม่มีจริง → ต้องตอบ None of the above!)",
+        "Buccinator muscle (คำลวง: Mylohyoid)",
+        "Mylohyoid muscle (คำลวง: Superior constrictor)"
+      ],
+      "correctIndex": 1,
+      "answer": "Medial pterygoid muscle! (และคำลวงประจำห้องสอบคือ \"Middle pterygoid\" ซึ่งไม่มีอยู่จริง ทำให้ข้อ DTMU57 Q30 ต้องตอบ None of the above)",
+      "explanation": "Medial pterygoid m. กั้นระหว่าง Pterygomandibular space (ด้านนอก, ตำแหน่งฉีดยาชา Inferior alveolar nerve block) กับ Lateral pharyngeal / Parapharyngeal space (ด้านใน) โดยใน DTMU57 Q30 โจทย์สะกดหลอกว่า \"middle pterygoid\" (ไม่มีในกายวิภาค) จึงต้องเลือก None of the above!",
+      "trap": "อ่านตัวสะกดให้ครบทุกตัว! เจอคำว่า \"Middle pterygoid\" ปุ๊บ = กับดักไม่มีจริง ต้องเลี่ยงไปตอบ Medial pterygoid หรือ None of the above ทันที!",
+      "image": "images/ch05_pterygomandibular_infratemporal_space.webp"
+    },
+    {
+      "id": "fc-51",
+      "chapter": "ch05",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Lab Q3–4, 55 Lec Q3 & Lab Q2, 56 Q26 & Lab Q18b",
+      "question": "กล้ามเนื้อใดทำหน้าที่เป็นตัวกั้นระหว่าง (1) \"Canine space ↔ Buccal space\" และ (2) \"Vestibular space ↔ Buccal space\" ตามลำดับ?",
+      "hint": "มัดที่ 1 ดึงมุมปากเฉียงขึ้นบน มัดที่ 2 เป็นกล้ามเนื้อแก้มที่กดเป่าลม",
+      "choices": [
+        "(1) Buccinator m. · (2) Masseter m.",
+        "(1) Quadratus labii superioris m. · (2) Medial pterygoid m.",
+        "(1) Orbicularis oculi m. · (2) Zygomaticus major m.",
+        "(1) Zygomaticus major m. · (2) Buccinator m."
+      ],
+      "correctIndex": 3,
+      "answer": "(1) Canine ↔ Buccal = Zygomaticus major muscle | (2) Vestibular ↔ Buccal = Buccinator muscle",
+      "explanation": "Canine space (เหนือ Levator anguli oris) ถูกแยกจาก Buccal space ด้านหลังโดยกล้ามเนื้อ Zygomaticus major (ออกสอบ 54, 55, 56 ตรงตัว!) ส่วน Vestibular space (ระหว่างฟันกับแก้ม) ถูกแยกจาก Buccal space โดยกล้ามเนื้อ Buccinator (ออก Lab 55 Q2, 56 Q18b)",
+      "trap": "DTMU55/56 ชอบเอา Quadratus labii superioris และ Orbicularis oculi มาลวงข้อ Zygomaticus major — และใน Lab 56 Q18b หลอกว่า Buccinator กั้น Pterygomandibular กับ Lateral pharyngeal (ตอบ ไม่ใช่!)"
+    },
+    {
+      "id": "fc-52",
+      "chapter": "ch05",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. แล็บ DTMU54 Lab p.9, 55 Lab Q1, 57 Lab Q40a, Alt Lab Q14b",
+      "question": "[Lab Spotter] กล้ามเนื้อใดทำหน้าที่เป็นพื้นปากกั้นระหว่าง (1) \"Sublingual space ↔ Submandibular space\" และกล้ามเนื้อใดกั้น (2) \"Submental space ↔ Submandibular space\"?",
+      "hint": "ตัวแรกเป็นแผ่นสี่เหลี่ยมขวางพื้นปาก ส่วนตัวที่ 2 วิ่งคู่กันใต้คางหน้าต่อ Hyoid",
+      "choices": [
+        "(1) Mylohyoid m. · (2) Anterior belly of digastric m.",
+        "(1) Geniohyoid m. · (2) Hyoglossus m.",
+        "(1) Platysma m. · (2) Posterior belly of digastric m.",
+        "(1) Buccinator m. · (2) Stylohyoid m."
+      ],
+      "correctIndex": 0,
+      "answer": "(1) Sublingual ↔ Submandibular = Mylohyoid m. | (2) Submental ↔ Submandibular = Anterior belly of digastric m.",
+      "explanation": "Mylohyoid muscle คือจุดชี้ขาดว่าเชื้อปลายรากฟันล่างจะเข้าช่องไหน: ปลายรากฟันบนต่อ Mylohyoid line (Premolars) เข้า Sublingual space; ปลายรากต่ำกว่า Mylohyoid line (Molars) เข้า Submandibular space; และ Submental space กับ Submandibular space แยกกันโดย Anterior belly of digastric",
+      "trap": "จำตัวกั้น 4 คู่ในปาก–คอให้ขึ้นใจ: Mylohyoid (Sublingual↔Submandibular), Ant. digastric (Submental↔Submandibular), Buccinator (Vestibular↔Buccal), Zygomaticus major (Canine↔Buccal)!",
+      "image": "images/ch05_ludwigs_angina_submandibular_sublingual.webp"
+    },
+    {
+      "id": "fc-53",
+      "chapter": "ch05",
+      "category": "prof-focus",
+      "priority": "จุดอาจารย์เน้น",
+      "source": "ชีท 05_fascia + DTMU55 Lab Q3a · อ.ทวีพงศ์",
+      "question": "เปรียบเทียบส่วนหน้าและส่วนหลังของ Middle layer of deep cervical fascia (MLDCF): ต่อมไทรอยด์หุ้มด้วยพังผืดใด ด้านบนติดแค่กระดูกใด เทียบกับ Buccopharyngeal fascia ที่ยึดขึ้นไปถึงตำแหน่งใด?",
+      "hint": "Pretracheal fascia คลุมอวัยวะด้านหน้าคอขึ้นไม่ถึงกะโหลก ส่วน Buccopharyngeal คลุม Pharynx ขึ้นถึง Base of skull",
+      "choices": [
+        "Thyroid หุ้มด้วย Investing fascia | Buccopharyngeal fascia ติดแค่ C4",
+        "Thyroid หุ้มด้วย Prevertebral fascia | Pretracheal fascia ขึ้นไปติด Skull base",
+        "Thyroid ไม่มี Fascia หุ้มเหมือน Sublingual gland",
+        "Thyroid หุ้มด้วย Pretracheal fascia (บนติดแค่ Hyoid / Thyroid cartilage) | Buccopharyngeal fascia คลุม Pharynx ขึ้นไปติด Skull base (Pharyngeal tubercle)"
+      ],
+      "correctIndex": 3,
+      "answer": "Thyroid หุ้มด้วย Pretracheal fascia (ขึ้นบนติดแค่ Hyoid bone / Oblique line of thyroid cartilage) | Buccopharyngeal fascia ขึ้นติดถึง Skull base",
+      "explanation": "MLDCF (Visceral fascia) แบ่งเป็นด้านหน้า = Pretracheal fascia หุ้ม Thyroid gland, Trachea และ Infrahyoid (จึงทำให้ก้อนต่อมไทรอยด์ขยับตามการกลืน!) ด้านบนสุดติดเพียง Hyoid bone และลงอกไปถึง Fibrous pericardium; ส่วนด้านหลัง = Buccopharyngeal fascia หุ้ม Pharynx/Esophagus ขึ้นไปเกาะ Skull base",
+      "trap": "DTMU55 Lab Q3a ปัก Thyroid gland ถามตรงๆ ว่า \"ถูกหุ้มด้วย Pretracheal fascia ใช่หรือไม่?\" → ตอบ \"ใช่!\" (ห้ามสับสนกับ Investing fascia ที่หุ้ม SCM, Trapezius, Submandibular gland)",
+      "image": "images/ch05_cervical_visceral_pretracheal_buccopharyngeal.webp"
+    },
+    {
+      "id": "fc-54",
+      "chapter": "ch05",
+      "category": "lab-spotter",
+      "priority": "จุดหลอกอาจารย์",
+      "source": "ขสก. แล็บ DTMU55 Lab Q4, Alt Lab Q4a/24a/39b · อ.ทวีพงศ์",
+      "question": "หน้าที่ปกติของ Retropharyngeal space คืออะไร, Alar fascia สิ้นสุดเชื่อมกับ Buccopharyngeal fascia ที่ระดับกระดูกคอข้อใด และหากหนองเจาะทะลุ Alar fascia ด้านหลังเข้าสู่ \"Danger space\" จะลุกลามไปถึงที่ใด?",
+      "hint": "ช่องที่ปล่อยให้ Pharynx ขยับขึ้นลงได้อย่างอิสระ และแผ่น Alar หยุดที่ C7 ก่อนเปิดสู่ Mediastinum ด้านหลัง",
+      "choices": [
+        "ช่วยระบายน้ำเหลืองอย่างเดียว · สิ้นสุด C4 · Danger space ลงเฉพาะ Anterior mediastinum",
+        "สร้างเสียงก้อง · สิ้นสุด T4 · Danger space อยู่หน้าต่อ Pretracheal fascia",
+        "Allowing free movement of pharynx during deglutition (กลืน) · Alar fascia เชื่อมกับ Buccopharyngeal ที่ C7 · Danger space ทะลุลง Posterior mediastinum ถึง Diaphragm",
+        "เป็นทางผ่านของ Carotid sheath · สิ้นสุด C1 · ลามขึ้นสมองเท่านั้น"
+      ],
+      "correctIndex": 2,
+      "answer": "Allowing free movement of pharynx during swallowing · Alar fascia เชื่อมที่ C7 · ทะลุ Alar เข้า Danger space ลงถึง Posterior mediastinum / Diaphragm",
+      "explanation": "Alar fascia แบ่งช่องหลังคอหอยเป็น 2 ห้อง: ด้านหน้า = Retropharyngeal space (ระหว่าง Buccopharyngeal กับ Alar fascia, สิ้นสุด C7–T2, ช่วยการเคลื่อนไหวของ Pharynx ตอนกลืน) และด้านหลัง = Danger space (ระหว่าง Alar กับ Prevertebral fascia) ซึ่งเปิดโล่งตลอดลงสู่ Posterior mediastinum จนถึงกระบังลม!",
+      "trap": "จำความต่าง C7 (จุดสิ้นสุด Retropharyngeal / Alar fusion) กับ Danger space (ลงลึกกว่าถึง Diaphragm -> Mediastinitis ถึงตายได้!)",
+      "image": "images/ch05_neck_fascia_cross_section.webp"
+    },
+    {
+      "id": "fc-55",
+      "chapter": "ch05",
+      "category": "predicted",
+      "priority": "เก็งข้อสอบใหม่",
+      "source": "สไลด์ DOS 408482 & คู่มือ อ.พิสุทธิ์ / อ.ทวีพงศ์",
+      "question": "[Odontogenic Infection] ผู้ป่วยติดเชื้อจากปลายรากฟัน Mandibular 3rd molar (อยู่ต่ำกว่า Mylohyoid line) จนเกิดอาการบวมแข็งตึงใต้คางและใต้ลิ้นทั้ง 2 ข้างพร้อมดันลิ้นยกสูงปิดทางเดินหายใจ (\"Ludwig's angina\") ภาวะนี้ต้อง Involve ช่องพังผืดใดพร้อมกัน?",
+      "hint": "ต้องลามครบทั้ง 3 Sub-spaces ของพื้นปากและใต้คางทั้ง 2 ข้าง (Bilateral)",
+      "choices": [
+        "Bilateral Submandibular + Bilateral Sublingual + Submental spaces (ครบทั้ง 5 ช่องพร้อมกัน)",
+        "Canine space + Buccal space ข้างเดียว",
+        "Pterygomandibular space + Temporal space ข้างเดียว",
+        "Danger space + Retropharyngeal space เพียงอย่างเดียว"
+      ],
+      "correctIndex": 0,
+      "answer": "Ludwig's angina = การอักเสบลุกลามพร้อมกันของ Submandibular (2 ข้าง) + Sublingual (2 ข้าง) + Submental spaces",
+      "explanation": "Ludwig's angina คือการติดเชื้อแบบ Cellulitis รุนแรง (มักเริ่มจากฟันกรามล่าง 2nd–3rd molars ที่รากอยู่ต่ำกว่า Mylohyoid line เข้า Submandibular แล้วอ้อมขอบหลัง Mylohyoid เข้า Sublingual และข้าม Submental) ลุกลามครบทั้ง Submandibular + Sublingual + Submental สองข้าง เสี่ยงลิ้นถูกดันไปหลังอุดกั้นทางเดินหายใจ",
+      "trap": "ถ้าเป็นแค่ช่องเดียวหรือข้างเดียว ยังไม่เรียกว่า Ludwig's angina! และขอบเขตหลังระหว่าง Submandibular กับ Sublingual ที่เชื่อมถึงกันคือขอบอิสระด้านหลังของ Mylohyoid m.",
+      "image": "images/ch05_ludwigs_angina_submandibular_sublingual.webp"
+    },
+    {
+      "id": "fc-56",
+      "chapter": "ch05",
+      "category": "predicted",
+      "priority": "เก็งข้อสอบใหม่",
+      "source": "สไลด์ Odontogenic Infections DOS 408482 (05_sheet482)",
+      "question": "[Odontogenic Infection Trap] การติดเชื้อจากฟันบนซี่ใดมักสร้าง \"Palatal subperiosteal abscess\" (ตุ่มหนองเพดานปาก) มากที่สุด และฟันเขี้ยวบน (รากยาวเหนือจุดเกาะ Levator anguli oris) จะเข้าช่องใดทำให้ร่องแก้มหาย (Obliteration of nasolabial fold)?",
+      "hint": "ฟันหน้าซี่ข้างรากมักเอียงเข้าเพดาน + รากเพดานของกรามบน; ส่วนเขี้ยวบนลามขึ้นโหนกแก้มข้างจมูก",
+      "choices": [
+        "Palatal abscess: Mandibular central incisor | Canine space → Submental bulge",
+        "Palatal abscess: Maxillary central incisor เท่านั้น | เข้า Submandibular space",
+        "Palatal abscess: Mandibular canine | เข้า Pterygomandibular space",
+        "Palatal abscess: Maxillary lateral incisor & Palatal root of molars | Canine space → Obliteration of nasolabial fold (เสี่ยง Angular v. → Cavernous sinus)"
+      ],
+      "correctIndex": 3,
+      "answer": "Palatal abscess = Maxillary lateral incisor & Palatal root of molars | เขี้ยวบนรากสูง → Canine space (ร่อง Nasolabial fold หาย!)",
+      "explanation": "รากฟัน Maxillary lateral incisor มีแนวเอียงไปทาง Palatal มากที่สุด (และ Palatal root ของฟันกรามบนอยู่ชิดกระดูกเพดาน) จึงเกิด Palatal abscess บ่อย ส่วน Maxillary canine มีรากยาวพ้นจุดเกาะของ Levator anguli oris จึงทะลุเข้า Canine space ทำให้แก้มบวมลบเลือนร่อง Nasolabial fold และเสี่ยงเข้า Angular v. → Cavernous sinus",
+      "trap": "แยกให้ขาดระหว่าง Canine space (เหนือ Levator anguli oris, หน้าต่อ Zygomaticus major, ลบร่องแก้ม) กับ Buccal space (หลังต่อ Zygomaticus major, นอกต่อ Buccinator)!"
+    },
+    {
+      "id": "fc-57",
+      "chapter": "ch05",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. แล็บ DTMU56 Lab Q8b, 57 Lab Q26a–b · อ.ทวีพงศ์",
+      "question": "[Lab Spotter] โครงสร้างทั้ง 3 ชนิดที่บรรจุอยู่ใน \"Carotid sheath\" คือข้อใด, โครงสร้างที่วางอยู่ \"ด้านหลัง (Posterior)\" ต่อ Carotid sheath ที่ระดับ C2–C3 ซึ่งมักปักให้สับสนกับ Vagus nerve คืออะไร และแขนงของ Vagus nerve ฟอร์ม Brachial plexus ใช่หรือไม่?",
+      "hint": "Sympathetic trunk/ganglion อยู่บน Prevertebral fascia หลัง Carotid sheath ไม่ได้อยู่ในปลอก!",
+      "choices": [
+        "CCA/ICA + Internal jugular vein (IJV) + Vagus nerve (CN X) · Superior cervical sympathetic ganglion · ไม่ใช่ (Brachial plexus มาจาก C5–T1 ventral rami)",
+        "CCA/ICA + EJV + CN IX · Phrenic nerve · ใช่",
+        "ECA + Retromandibular v. + CN XII · Ansa cervicalis · ไม่ใช่",
+        "ICA + IJV + Sympathetic chain · Hypoglossal nerve · ใช่"
+      ],
+      "correctIndex": 0,
+      "answer": "Carotid sheath = CCA/ICA + IJV + Vagus n. (CN X) | หลัง Carotid sheath = Sympathetic trunk / Superior cervical ganglion | Vagus ไม่ได้ฟอร์ม Brachial plexus!",
+      "explanation": "Carotid sheath สร้างจากชั้นพังผืดของคอหุ้มหลอดเลือด CCA/ICA, IJV และ CN X ส่วน Ansa cervicalis ฝังบนผนังด้านหน้าของปลอก และ Cervical sympathetic trunk (รวม Superior cervical ganglion) วางตัวอยู่ด้านหลังต่อ Carotid sheath บน Prevertebral fascia (จึงตอบ Lab 57 Q26a ได้ถูกต้อง)",
+      "trap": "DTMU57 Lab Q26a ปัก Superior cervical ganglion เพื่อหลอกเป็น Vagus nerve และ Q26b มัด Vagus n. ถามว่าสร้าง Brachial plexus ไหม → ตอบ \"ไม่ใช่!\"",
+      "image": "images/ch05_carotid_sheath_danger_space.webp"
+    },
+    {
+      "id": "fc-58",
+      "chapter": "ch06",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q9, 55 Lab Q6a, 56 Lec Q21, 57 Lab Q32b · อ.ขจรเกียรติ",
+      "question": "กล้ามเนื้อใดที่เป็น \"Paradox ของ Upper limb\" — อยู่ใน Posterior (Extensor) compartment และเลี้ยงด้วย Radial nerve เช่นเดียวกับ Triceps brachii แต่ทำหน้าที่ \"FLEXION of forearm (elbow)\"?",
+      "hint": "กล้ามเนื้อเกาะข้างลำแขนด้าน Lateral เหนือข้อศอก ตรวจชัดเวลาทำท่าจับมือ (Hammer curl)",
+      "choices": [
+        "Brachialis muscle",
+        "Coracobrachialis muscle",
+        "Anconeus muscle",
+        "Brachioradialis muscle"
+      ],
+      "correctIndex": 3,
+      "answer": "Brachioradialis muscle (เลี้ยงด้วย Radial nerve แต่ทำหน้าที่ Flex elbow/forearm!)",
+      "explanation": "ตามกฎทั่วไป: กล้ามเนื้อ Posterior compartment เลี้ยงด้วย Radial n. และเหยียดข้อศอก/ข้อมือ — ยกเว้น Brachioradialis ซึ่งแม้จะเลี้ยงด้วย Radial nerve (เหมือน Triceps) แต่อยู่หน้าแกนหมุนข้อศอก จึงทำหน้าที่ Flex forearm (ดีที่สุดในท่า Mid-pronation) ออกสอบทั้ง Lecture & Lab แทบทุกปี!",
+      "trap": "DTMU56 Q21 ถามตรงๆ: \"Radial nerve พัง อะไรทำงานไม่ได้?\" ตัวเลือก B–E เป็น Median/Musculocutaneous/Pectoral มี \"Brachioradialis\" ตัวเดียวที่เป็น Radial n.! และ Lab 57 Q32b ถามว่า \"เป็น Flexor or Extensor muscle?\" → ตอบ Flexor muscle!"
+    },
+    {
+      "id": "fc-59",
+      "chapter": "ch06",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q8, 57 Lec Q39 & Q48 · อ.ขจรเกียรติ",
+      "question": "เปรียบเทียบ Action ของ Biceps brachii vs. Brachialis: หาก \"Biceps brachii\" เสียหายจะเสีย Action ใดที่ข้อมือ/ปลายแขน? และกล้ามเนื้อใดที่งอข้อศอกอย่างเดียว \"ไม่เกี่ยวข้องกับการเคลื่อนไหว Radioulnar joint\"?",
+      "hint": "Biceps เกาะบน Radial tuberosity จึงหมุนหงายมือได้แรงสุด ส่วน Brachialis เกาะบน Ulnar tuberosity",
+      "choices": [
+        "Biceps เสีย Forearm pronation · Coracobrachialis ไม่เกี่ยวกับ Radioulnar joint",
+        "Biceps เสีย Forearm supination · Brachialis ไม่เกี่ยวกับ Radioulnar joint (งอข้อศอกอย่างเดียว)",
+        "Biceps เสีย Wrist flexion · Pronator teres ไม่เกี่ยวกับ Radioulnar joint",
+        "Biceps เสีย Elbow extension · Supinator ไม่เกี่ยวกับ Radioulnar joint"
+      ],
+      "correctIndex": 1,
+      "answer": "Biceps brachii ทำ Forearm supination (ทรงพลังที่สุดเมื่องอศอก) + Elbow flex | Brachialis เกาะ Ulna จึงไม่หมุน Radioulnar joint!",
+      "explanation": "Biceps brachii ข้าม 3 ข้อต่อ: เกาะ Radial tuberosity ทำให้เมื่อหดตัวจะหมุนกระดูก Radius หงายออก = Forearm supination (คู่กับ Supinator m.) พร้อมกับ Flex elbow ส่วน Brachialis เกาะที่ Coronoid process & Tuberosity of ulna (ขยับหมุนไม่ได้) จึงทำแค่ Elbow flexion เท่านั้น",
+      "trap": "DTMU54 Q8 ถามว่ากล้ามเนื้อใดไม่เกี่ยวข้องกับ Radioulnar joint → ตอบ Brachialis! ส่วน DTMU57 Q39/48 ถาม Biceps brachii → ตอบ Supination of forearm!"
+    },
+    {
+      "id": "fc-60",
+      "chapter": "ch06",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU55 Q1, 57 Q42/43/45/46 · อ.ขจรเกียรติ",
+      "question": "ผู้ป่วยกระดูกต้นแขนหักที่ \"Surgical neck of humerus\" (หรือ Proximal humerus fracture / ฉีดยาด้านข้างหัวไหล่ IM injection) จะบาดเจ็บต่อเส้นประสาทใดและแสดงอาการทางคลินิกอย่างไร?",
+      "hint": "พันรอบคอคอดกระดูกต้นแขนคู่ Posterior circumflex humeral a. ไปเลี้ยงกล้ามเนื้อนูนที่หัวไหล่",
+      "choices": [
+        "Radial nerve · Wrist drop (เหยียดข้อมือไม่ได้)",
+        "Long thoracic nerve · Winged scapula (Serratus anterior อ่อนแรง)",
+        "Axillary nerve · หัวไหล่ลีบ (Deltoid atrophy), Abduct แขน 15–90° ไม่ได้ (ยกแขนไม่ขึ้น) และชาบริเวณ Regimental badge",
+        "Suprascapular nerve · Initiates abduction 0–15° ไม่ได้"
+      ],
+      "correctIndex": 2,
+      "answer": "Axillary nerve (C5–C6, Posterior cord) → Deltoid ลีบ, Abduct แขน 15–90° ไม่ได้ และชาผิวหนัง Regimental badge",
+      "explanation": "Axillary nerve อ้อมผ่าน Quadrangular space รอบ Surgical neck of humerus เพื่อไปเลี้ยง Deltoid (Abduct แขนช่วง 15–90°), Teres minor และรับความรู้สึกบริเวณไหล่ด้านข้าง (Regimental badge area) หากกระดูกคอต้นแขนหัก, ข้อไหล่หลุดไปด้านหน้า (Anterior dislocation) หรือฉีดยาไหล่ผิดตำแหน่งจะเสียทันที",
+      "trap": "ระวังสับสน: Supraspinatus เริ่ม Abduct แขนช่วงแรก 0–15° (Suprascapular n.) ส่วน >15° และยกแขนขึ้นด้านข้างเป็นหน้าที่ Deltoid (Axillary n.)! และอย่าหลงเลือก Winged scapula ของ Long thoracic n.!"
+    },
+    {
+      "id": "fc-61",
+      "chapter": "ch06",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q2/Q14, 55 Lab Q5, 56 Lab Q21a–b, Review Q8 · อ.อนุพงศ์ / อ.ขจรเกียรติ",
+      "question": "[Lab Spotter Trap] ระบุกล้ามเนื้อ Rotator cuff ทั้ง 4 มัด (SITS) ที่ทำหน้าที่ Stabilize shoulder (glenohumeral) joint: กล้ามเนื้อใดเป็นจุดหลอกว่าเลี้ยงด้วย Suprascapular nerve ทั้งที่ความจริงเลี้ยงด้วย Axillary nerve?",
+      "hint": "ท่อง S-I-T-S: 2 ตัวแรกเลี้ยงด้วย Suprascapular, ตัว T เลี้ยงด้วย Axillary, ตัว S สุดท้าย Subscapular",
+      "choices": [
+        "Supraspinatus (เลี้ยงด้วย Axillary n.)",
+        "Infraspinatus (เลี้ยงด้วย Subscapular n.)",
+        "Teres major (เป็น 1 ใน 4 Rotator cuff muscles และเลี้ยงด้วย Axillary n.)",
+        "Teres minor (เลี้ยงด้วย Axillary nerve — ไม่ใช่ Suprascapular n.! และไม่รวม Teres major)"
+      ],
+      "correctIndex": 3,
+      "answer": "SITS: Supraspinatus & Infraspinatus (Suprascapular n.), Teres minor (Axillary n.), Subscapularis (Upper & Lower subscapular n.) — Teres major ไม่ใช่ Rotator cuff!",
+      "explanation": "DTMU56 Lab Q21 เอาภาพกล้ามเนื้อชี้ที่ Teres minor แล้วถาม 2 ข้อ: ก. ใช่ Rotator cuff หรือไม่? (ตอบ ใช่!) ข. Innervation คือ Suprascapular nerve ใช่หรือไม่? (ตอบ ไม่ใช่! ต้องเป็น Axillary nerve) และระวังในกระดูก Humerus มีทั้งกลุ่มบน Greater tubercle (S-I-T) และ Lesser tubercle (Subscapularis)",
+      "trap": "Teres MAJOR เกาะ Medial lip of intertubercular sulcus และเลี้ยงด้วย Lower subscapular n. — \"ไม่จัดอยู่ใน Rotator cuff\"!",
+      "image": "images/ch06_rotator_cuff_muscles_sits.webp"
+    },
+    {
+      "id": "fc-62",
+      "chapter": "ch06",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. รุ่นพี่ DTMU55 Lab Q3a–b, 57 Lab Q38a, Alt Lab Q17a · Review Q1c",
+      "question": "[Lab Spotter] อาจารย์ผูกเชือกกล้ามเนื้อ \"Serratus anterior\" แล้วถามว่า: (ก) กล้ามเนื้อนี้ทำหน้าที่ Stabilize shoulder (glenohumeral) joint ใช่หรือไม่? และ (ข) หากบาดเจ็บ Long thoracic nerve (จากผ่าตัดเลาะต่อมน้ำเหลืองรักแร้) จะเกิดอาการใด?",
+      "hint": "Serratus anterior เกาะจาก Ribs 1–8 ไปยังขอบ Medial border of scapula (หน้าต่อ Scapula)",
+      "choices": [
+        "ก. ใช่ (Stabilize shoulder joint) · ข. Wrist drop",
+        "ก. ใช่ · ข. Ape hand",
+        "ก. ไม่ใช่ · ข. Claw hand",
+        "ก. ไม่ใช่ (Serratus anterior ทำหน้าที่ Protract & Stabilize Scapula บนผนังอก ไม่ใช่ข้อไหล่!) · ข. Winged scapula"
+      ],
+      "correctIndex": 3,
+      "answer": "ก. ไม่ใช่! (ใช้ Stabilize Scapula ต่อผนังอก, ไม่ใช่ Glenohumeral joint) | ข. บาดเจ็บ Long thoracic n. (C5–C7 roots) → Winged scapula",
+      "explanation": "Serratus anterior (เลี้ยงด้วย Long thoracic n. ที่ออกจาก C5, C6, C7 Roots โดยตรง) มีหน้าที่ดึงสะบักไปข้างหน้าและแนบชิดกับซี่โครง (Stabilize & Upward rotation of scapula เพื่อยกแขน >90°) เมื่ออัมพาตจะเกิด Winged scapula (สะบักกางเมื่อดันกำแพง)",
+      "trap": "DTMU57 Lab Q38a หลอกถามตรงๆ: \"ชี้ Serratus anterior ถามว่า Stabilizing shoulder joint มั้ย?\" → ตอบ \"ไม่ใช่!\" (ตัวที่ stabilize shoulder joint คือ Rotator cuff SITS!)"
+    },
+    {
+      "id": "fc-63",
+      "chapter": "ch06",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU55 Q1E, 57 Lec Q20 & Q43, Alt Lab Q48 · อ.ขจรเกียรติ",
+      "question": "ผู้ป่วยเมาหลับพาดแขนไว้บนพนักเก้าอี้นาน (Saturday night palsy) หรือกระดูกต้นแขนหักกลางลำ (Midshaft / Radial groove fracture) จะทำให้ไม่สามารถเหยียดข้อมือและเหยียดนิ้วหัวแม่มือได้ เส้นประสาทใดบาดเจ็บและเรียกอาการผิดรูปว่าอะไร?",
+      "hint": "เส้นประสาทวิ่งพันร่องหลัง Humerus คู่กับ Profunda brachii artery",
+      "choices": [
+        "Ulnar nerve · Claw hand",
+        "Median nerve · Hand of benediction (Pope hand)",
+        "Radial nerve · Wrist drop",
+        "Axillary nerve · Winged scapula"
+      ],
+      "correctIndex": 2,
+      "answer": "Radial nerve (บาดเจ็บที่ Spiral groove / Midshaft humerus / Axilla) → Wrist drop (เหยียดข้อมือ & เหยียดนิ้ว/นิ้วโป้งไม่ได้)",
+      "explanation": "Radial nerve (C5–T1, Posterior cord) เลี้ยงกล้ามเนื้อเหยียดทั้งหมดของแขนและปลายแขนด้านหลัง รวมทั้งกล้ามเนื้อเหยียดนิ้วหัวแม่มือ (EPL, EPB) การกดทับที่ Midshaft (Spiral groove) ทำให้เกิด Wrist drop และชาหลังมือโคนนิ้วโป้ง-ชี้-กลาง (แต่ Triceps อาจยังมีแรงถ้าแขนงไป Triceps แยกออกมาสูงกว่าจุดบาดเจ็บ)",
+      "trap": "อย่าจำสลับจุดหัก 3 ตำแหน่งของ Humerus: Surgical neck = Axillary n. | Midshaft (Radial groove) = Radial n. | Medial epicondyle = Ulnar n.!",
+      "image": "images/ch06_radial_nerve_wrist_drop.webp"
+    },
+    {
+      "id": "fc-64",
+      "chapter": "ch06",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU55 Lab Q1a–b & Q5a, 57 Lec Q28 · Review Q2a & Q5a",
+      "question": "กลุ่มอาการ Carpal tunnel syndrome เกิดจากโครงสร้างใดกดทับเส้นประสาทใดที่ข้อมือ กล้ามเนื้อมือกลุ่มใดฝ่อ (Ape hand) และเมื่อกำมือจะเกิดท่าผิดรูปใด?",
+      "hint": "แถบเอ็นพาดหน้าข้อมือกดเส้นประสาทกึ่งกลาง ที่เลี้ยง 3 Thenar + 2 Lateral lumbricals (LOAF)",
+      "choices": [
+        "Extensor retinaculum กด Radial nerve · เกิด Wrist drop",
+        "Flexor retinaculum กด Median nerve · กล้ามเนื้อ Thenar ฝ่อ (Ape hand) / ขอกำมือได้ Hand of benediction (Pope hand), เสีย LOAF",
+        "Palmar aponeurosis กด Ulnar nerve · เกิด Claw hand (นิ้วนาง-ก้อย)",
+        "Flexor retinaculum กด Ulnar nerve · เสียการกางหุบนิ้ว (DAB/PAD)"
+      ],
+      "correctIndex": 1,
+      "answer": "Flexor retinaculum (Transverse carpal ligament) กดทับ Median nerve → Thenar atrophy (Ape hand), Hand of benediction (Pope hand) & เสียกลุ่ม LOAF",
+      "explanation": "Carpal tunnel มีหลังคาคือ Flexor retinaculum ซึ่งเส้นเอ็น 9 เส้น (4 FDS + 4 FDP + FPL) และ Median nerve ลอดผ่านข้างใต้ (Ulnar n. วิ่งบน Retinaculum ใน Guyon's canal ไม่ลอด Carpal tunnel!) Median n. เลี้ยงมือแค่กลุ่ม LOAF (Lateral 2 lumbricals, Opponens pollicis, Abductor pollicis brevis, Flexor pollicis brevis superficial head)",
+      "trap": "Median nerve เข้า Carpal tunnel (ใต้ Flexor retinaculum) แต่ Palmar cutaneous branch วิ่งข้ามด้านบน และ Ulnar nerve ไม่อยู่ใน Carpal tunnel!"
+    },
+    {
+      "id": "fc-65",
+      "chapter": "ch06",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q12, 57 Q44, Alt Lab Q12a · Review Q5a",
+      "question": "การกดทับใน \"Cubital tunnel (หลัง Medial epicondyle)\" กระทบเส้นประสาทใด เกิดมือผิดรูปใด และข้อใดคือข้อยกเว้นของกล้ามเนื้อโคนนิ้วหัวแม่มือที่เลี้ยงด้วยเส้นประสาทนี้แทน Median nerve?",
+      "hint": "กระแทกข้อศอกด้านในแล้วไฟช็อตนิ้วนาง–ก้อย และ Adductor pollicis ไม่ได้อยู่กลุ่ม LOAF!",
+      "choices": [
+        "Ulnar nerve · Claw hand (นิ้วนาง–ก้อย) · ข้อยกเว้นที่โคนนิ้วโป้ง: Adductor pollicis (และ Deep head of FPB) เลี้ยงด้วย Ulnar n.!",
+        "Median nerve · Pope hand · ข้อยกเว้น: Abductor pollicis brevis",
+        "Radial nerve · Wrist drop · ข้อยกเว้น: Opponens pollicis",
+        "Ulnar nerve · Ape hand · ข้อยกเว้น: Lateral 2 lumbricals"
+      ],
+      "correctIndex": 0,
+      "answer": "Ulnar nerve (Cubital tunnel / Medial epicondyle) → Claw hand | ข้อยกเว้นโคนนิ้วโป้ง: Adductor pollicis (+ Deep head FPB) เลี้ยงด้วย Ulnar nerve!",
+      "explanation": "Ulnar nerve วิ่งหลัง Medial epicondyle (Cubital tunnel) ลงสู่ฝ่ามือ (Guyon's canal) เลี้ยงกล้ามเนื้อ FCU, Ulnar half of FDP และ Intrinsic hand muscles ทุกมัดยกเว้น LOAF! จุดออกสอบตลอดคือแม้ Adductor pollicis จะอยู่ที่นิ้วโป้งแต่เลี้ยงด้วย Deep branch of Ulnar nerve (ใช้ทดสอบ Froment's sign)!",
+      "trap": "DTMU56 Lab Q6 เอา Thenar เทียบกับ Dorsal interossei ถามว่าเลี้ยงด้วย Ulnar n. ทั้งคู่ใช่ไหม → ไม่ใช่ (Thenar หลักเป็น Median n.) แต่ถ้าปัก Adductor pollicis ต้องตอบ Ulnar n.!",
+      "image": "images/ch06_ulnar_nerve_claw_hand.webp"
+    },
+    {
+      "id": "fc-66",
+      "chapter": "ch06",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU56 Lec Q22 & เลคเชอร์ Kumar 3-Nerve Screening · อ.อนุพงศ์",
+      "question": "[Clinical Neuro Test — DTMU56 Q22] ผู้ป่วยตรวจร่างกายพบ: (1) เหยียดแขนและข้อมือได้ (2) หงายมือได้ (3) \"ทำนิ้วโป้งกับนิ้วชี้จีบเป็นตัว O (OK sign) ไม่ได้\" และ (4) \"กาง (Abduct) นิ้วชี้–กลาง–นาง–ก้อยไม่ได้\" เส้นประสาทคู่ใดเสีย?",
+      "hint": "O sign (LOAF/FPL/FDP index) vs Abduct นิ้ว (Dorsal interossei DAB) ส่วนเหยียดได้แปลว่า Radial ดี!",
+      "choices": [
+        "Radial nerve & Median nerve",
+        "Ulnar nerve & Radial nerve",
+        "Axillary nerve & Radial nerve",
+        "Ulnar nerve & Median nerve"
+      ],
+      "correctIndex": 3,
+      "answer": "Ulnar nerve และ Median nerve (ส่วน Radial nerve ปกติ!)",
+      "explanation": "การเหยียดข้อมือ/นิ้วได้ปกติยืนยันว่า Radial nerve ปกติ; การทำ OK sign (ตัว O กลม) อาศัยการงอปลายนิ้วโป้ง-นิ้วชี้และ Opposition ของ Median nerve (FPL, Lateral FDP, OP/APB); และการกางนิ้ว (Finger abduction) เป็นหน้าที่ Dorsal interossei (DAB) ของ Ulnar nerve",
+      "trap": "เช็กหลัก Kumar 3-Nerve Quick Test: Thumb up (Hitchhiker) = Radial | OK sign / Pinch = Median | กาง-หุบนิ้ว (Spread fingers) = Ulnar!",
+      "image": "images/ch06_hand_intrinsic_ulnar_vs_median.webp"
+    },
+    {
+      "id": "fc-67",
+      "chapter": "ch06",
+      "category": "lab-spotter",
+      "priority": "Lab ปักเข็ม ก./ข.",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q5/Q13, 55 Lab Q2b/Q6b, 56 Q19/Q23, 57 Lec Q18/29 & Lab Q1b",
+      "question": "[Lab Spotter] (1) หลอดเลือดแดงบนพื้น (Scaphoid & Trapezium) ของ Anatomical snuffbox ที่ใช้คลำชีพจรได้ และขอบด้าน Medial vs Lateral? (2) หลอดเลือดดำชั้นตื้นใน Cubital fossa ที่เป็น Landmark มาตรฐานสำหรับเจาะเลือด / IV injection?",
+      "hint": "Snuffbox คลุมด้วยเอ็นนิ้วโป้ง 3 เส้น (1 Medial vs 2 Lateral) และมี Radial a. พาดผ่านพื้น ส่วนเจาะเลือดอยู่หน้าข้อศอกเชื่อม Cephalic–Basilic",
+      "choices": [
+        "(1) Radial artery (คลำ pulse ได้) · Medial: EPL, Lateral: EPB + APL | (2) Median cubital vein (Superficial layer)",
+        "(1) Ulnar artery · Medial: EPB+APL | (2) Basilic vein",
+        "(1) Brachial artery · Medial: APL | (2) Brachial vein (Deep layer)",
+        "(1) Radial nerve · (2) Cephalic vein"
+      ],
+      "correctIndex": 0,
+      "answer": "(1) Radial artery (บน Scaphoid/Trapezium, ขอบ Medial = EPL, ขอบ Lateral = EPB & APL) | (2) Median cubital vein",
+      "explanation": "Anatomical snuffbox มีขอบ Medial (ด้านนิ้วชี้) คือ Extensor pollicis longus (EPL) และขอบ Lateral คือ Extensor pollicis brevis (EPB) + Abductor pollicis longus (APL — อักเสบเกิด De Quervain's), พื้นคือ Scaphoid & Trapezium มี Radial artery พาดให้คลำชีพจรได้ และหน้าข้อศอกเชื่อม Cephalic–Basilic ด้วย Median cubital vein สำหรับเจาะเลือด (IV injection)",
+      "trap": "DTMU57 Q18 ออก IV injection (Median cubital v.) และ Q29 + Lab Q1b ออก Snuffbox (Radial a.) ส่วนใน Cubital fossa ลึกเรียงจาก Lat→Med (TAN): Biceps Tendon – Brachial Artery – Median Nerve!",
+      "image": "images/ch06_anatomical_snuffbox_boundaries.webp"
+    },
+    {
+      "id": "fc-68",
+      "chapter": "ch06",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q1/Q4/Q6, 55 Q6, 56 Lab Q6, 57 Lec Q44 & Lab Q38b",
+      "question": "กล้ามเนื้อใดใช้ (1) กางนิ้ว (Finger abduction ที่ MCP), (2) หุบนิ้ว (Finger adduction), และ (3) งอ MCP พร้อมเหยียด IP (ท่าเตรียมจับเครื่องมือทันตกรรม/เขียนหนังสือ), และ 2 กล้ามเนื้อแรกเลี้ยงด้วยเส้นประสาทใด?",
+      "hint": "จำ DAB (Dorsal ABduct) vs PAD (Palmar ADduct) และ Lumbricals แบ่งครึ่ง Median–Ulnar",
+      "choices": [
+        "(1) Dorsal interossei (DAB) · (2) Palmar interossei (PAD) — ทั้งคู่เลี้ยงด้วย Ulnar n. | (3) Lumbricals (1–2 = Median n., 3–4 = Ulnar n.)",
+        "(1) Palmar interossei · (2) Dorsal interossei · (3) Extensor digitorum · ทั้งหมดเป็น Median n.",
+        "(1) Lumbricals · (2) Thenar muscles · (3) Flexor digitorum profundus · ทั้งหมดเป็น Radial n.",
+        "(1) Dorsal interossei (Median n.) · (2) Palmar interossei (Ulnar n.) · (3) Hypothenar"
+      ],
+      "correctIndex": 0,
+      "answer": "กางนิ้ว = Dorsal interossei (DAB, Ulnar n.) | หุบนิ้ว = Palmar interossei (PAD, Ulnar n.) | Flex MCP + Extend IP = Lumbricals (2 Lat = Median, 2 Med = Ulnar)",
+      "explanation": "Dorsal interossei (4 มัด = DAB) กางนิ้วออกจากแกนกลาง (นิ้วกลาง), Palmar interossei (3 มัด = PAD) หุบนิ้วเข้าหากลาง — ทั้งสองกลุ่มเลี้ยงด้วย Deep branch of Ulnar nerve ทั้งหมด ส่วน Lumbricals งอข้อ MCP และเหยียดข้อ PIP/DIP พร้อมกัน โดยตัวที่ 1–2 (Lateral) เลี้ยงด้วย Median n. และ 3–4 (Medial) เลี้ยงด้วย Ulnar n.",
+      "trap": "DTMU57 Lab Q38b โชว์รูปมือ \"หุบนิ้ว\" ถามกล้ามเนื้อ → ตอบ Palmar interossei! (ห้ามสับสนกับ Lab 55 Q4a ที่ผูกนิ้วชี้ถาม \"Abduction\" → Dorsal interossei!)",
+      "image": "images/ch06_hand_intrinsic_ulnar_vs_median.webp"
+    },
+    {
+      "id": "fc-69",
+      "chapter": "ch06",
+      "category": "past-exam",
+      "priority": "จุดหลอกอาจารย์",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q9, 55 Q2/Q4, 57 Lec Q40 · อ.ขจรเกียรติ",
+      "question": "ตอบโจทย์ข้อยกเว้น 3 ข้อในรยางค์บน (DTMU54–57): (1) กล้ามเนื้อใดเกาะ Origin ที่ Medial epicondyle of humerus? (2) กล้ามเนื้อต้นแขนใดไม่ข้าม Elbow joint? (3) กล้ามเนื้อใด \"ไม่เกาะ\" กระดูก Scapula?",
+      "hint": "1) Common flexor origin ฝั่งใน, 2) เกาะแค่ Coracoid ถึงกลาง Humerus, 3) อกใหญ่เกาะ Clavicle/Sternum ถึง Humerus",
+      "choices": [
+        "(1) Brachioradialis · (2) Brachialis · (3) Supraspinatus",
+        "(1) Supinator · (2) Biceps brachii · (3) Teres minor",
+        "(1) Palmaris longus (ใน Common flexor origin) · (2) Coracobrachialis · (3) Pectoralis major",
+        "(1) Extensor digitorum · (2) Triceps brachii · (3) Serratus anterior"
+      ],
+      "correctIndex": 2,
+      "answer": "(1) Palmaris longus เกาะ Medial epicondyle | (2) Coracobrachialis ไม่ข้าม Elbow joint | (3) Pectoralis major ไม่เกาะ Scapula!",
+      "explanation": "(1) Medial epicondyle เป็น Common flexor origin (Pronator teres, FCR, Palmaris longus, FCU, FDS; DTMU57 Q40 ตอบ Palmaris longus), (2) Coracobrachialis (จาก Coracoid process ไปกลาง Humerus) จึงไม่เคลื่อนไหว Elbow joint (DTMU55 Q2), (3) Pectoralis major เกาะ Clavicle, Sternum & Rib cartilages ไม่เกาะ Scapula (ต่างจาก Pec minor, Serratus ant., SITS, Biceps ที่เกาะ Scapula! DTMU55 Q4)",
+      "trap": "ระวังสับสน Pectoralis minor (เกาะ Coracoid process ของ Scapula!) กับ Pectoralis major (ไม่เกาะ Scapula!)!"
+    },
+    {
+      "id": "fc-70",
+      "chapter": "ch06",
+      "category": "prof-focus",
+      "priority": "จุดอาจารย์เน้น",
+      "source": "ขสก. รุ่นพี่ DTMU54 Q10 & Q14, 55 Lab Q3, Review Q1a–b · อ.ขจรเกียรติ",
+      "question": "หาก \"Lateral cord\" ของ Brachial plexus ได้รับบาดเจ็บ กล้ามเนื้อใดได้รับผลกระทบ? และกล้ามเนื้อ \"Pectoralis minor\" รับ Innervation จากเส้นประสาทใดและเกาะที่ปุ่มกระดูกใดของ Scapula?",
+      "hint": "Lateral cord แตก Lateral pectoral n. + Musculocutaneous n. ส่วน Pectoralis minor ถูกแทงทะลุด้วย Medial pectoral n.",
+      "choices": [
+        "Lateral cord → Deltoid & Triceps | Pectoralis minor → Long thoracic nerve",
+        "Lateral cord → Latissimus dorsi | Pectoralis minor → Lateral pectoral nerve เท่านั้น",
+        "Lateral cord → Flexor carpi ulnaris | Pectoralis minor → Dorsal scapular nerve",
+        "Lateral cord → Pectoralis major (+ Biceps/Brachialis/Coracobrachialis) | Pectoralis minor → Medial pectoral nerve (เกาะ Coracoid process)"
+      ],
+      "correctIndex": 3,
+      "answer": "Lateral cord กระทบ Pectoralis major (ทาง Lateral pectoral n.) & Anterior arm (Musculocutaneous) | Pectoralis minor = Medial pectoral n. เกาะ Coracoid process",
+      "explanation": "Lateral cord ให้ Lateral pectoral n. (เลี้ยง Clavicular head ของ Pectoralis major — ออกสอบ DTMU54 Q10!), Musculocutaneous n. และ Lateral root of Median n.; ส่วน Pectoralis minor เกาะ Ribs 3–5 ไปยัง Coracoid process และเลี้ยงด้วย Medial pectoral n. เท่านั้น (เส้นนี้แทงทะลุ Pec minor ไปเลี้ยง Pec major ด้วย)",
+      "trap": "จับคู่ผิดใน DTMU54 Q14D: \"Medial pectoral n. – Pectoralis major\" ในตำราบางชุดหรือข้อสอบถามว่าข้อไหนเป็นตัวลวง ต้องเช็กว่า Medial cord→Pec minor & major ส่วน Lateral cord→Pec major (ไม่เลี้ยง Pec minor)!",
+      "image": "images/ch06_brachial_plexus_diagram.webp"
+    },
+    {
+      "id": "fc-71",
+      "chapter": "ch06",
+      "category": "past-exam",
+      "priority": "ออกซ้ำทุกปี",
+      "source": "ขสก. รุ่นพี่ DTMU55 Lec Q7 & Lab Q1, 57 Lab Q1a · Review Q6",
+      "question": "โครงสร้างใดต่อไปนี้ที่เจริญ/ดัดแปลงต่อมาจาก \"Deep fascia\" ของรยางค์บน (DTMU55 Q7) และข้อใดคือจุดเกาะปลายต่อเนื่องของ Palmaris longus tendon?",
+      "hint": "ชั้นพังผืดลึกหุ้มกล้ามเนื้อ แบ่งช่องกั้น ยึดข้อมือหน้า-หลัง และแผ่กลางฝ่ามือ",
+      "choices": [
+        "เฉพาะ Median cubital vein และ Cephalic vein",
+        "เฉพาะ Flexor tendons เท่านั้น",
+        "ถูกทั้งหมด: Intermuscular septa, Interosseous membrane, Extensor/Flexor retinaculum และ Palmar aponeurosis",
+        "เฉพาะ Clavipectoral fascia เท่านั้นไม่รวมฝ่ามือ"
+      ],
+      "correctIndex": 2,
+      "answer": "Deep fascia derivatives (ถูกทุกข้อ): Intermuscular septa, Interosseous membrane, Flexor & Extensor retinacula และ Palmar aponeurosis",
+      "explanation": "Deep fascia ของรยางค์บนแผ่กั้นเป็น Intermuscular septa (แบ่งหน้า-หลัง), แผ่น Interosseous membrane เชื่อม Radius–Ulna, หนาตัวที่ข้อมือเป็น Flexor & Extensor retinacula (กันเอ็นดีดหรือ Bowstringing), และแผ่สามเหลี่ยมกลางฝ่ามือต่อเนื่องจากเอ็นของ Palmaris longus เป็น Palmar aponeurosis",
+      "trap": "DTMU55 Q7 รวมทั้งหมดเป็นข้อ \"E. ถูกทุกข้อ\" — แต่หากโจทย์แยกถามว่า \"ชั้น Superficial fascia มีอะไร?\" ต้องตอบ Median cubital v., Cephalic v., Basilic v.!"
+    },
+    {
+      "id": "fc-72",
+      "chapter": "ch06",
+      "category": "predicted",
+      "priority": "เก็งข้อสอบใหม่",
+      "source": "สไลด์ & คู่มือ Lab ข้อต่อ Upper Limb · อ.ขจรเกียรติ / อ.อนุพงศ์",
+      "question": "[Joint Classification] จัดประเภทข้อต่อรยางค์บนให้ถูกต้อง: (1) Sternoclavicular & 1st Carpometacarpal (นิ้วโป้งทำ Opposition), (2) Radiocarpal (ข้อมือ), (3) Proximal/Distal radioulnar, (4) Interphalangeal (IP joints)?",
+      "hint": "นิ้วโป้ง=อานม้า (Saddle), ข้อมือ=ไข่/ปุ่มกลมรี (Ellipsoidal/Condyloid), หมุนคว่ำหงาย=Pivot, พับนิ้ว=Hinge",
+      "choices": [
+        "(1) Hinge · (2) Saddle · (3) Ball & Socket · (4) Pivot",
+        "(1) Plane · (2) Hinge · (3) Condyloid · (4) Saddle",
+        "(1) Ball & Socket · (2) Pivot · (3) Saddle · (4) Condyloid",
+        "(1) Saddle (Sellar, Biaxial — ทำ Opposition ได้!) · (2) Ellipsoidal / Condyloid · (3) Pivot (Trochoid) · (4) Hinge (Ginglymus)"
+      ],
+      "correctIndex": 3,
+      "answer": "SC & 1st CMC = Saddle | Radiocarpal = Ellipsoidal (Condyloid) | Radioulnar = Pivot | Interphalangeal = Hinge (ส่วน MCP = Condyloid)",
+      "explanation": "ข้อสอบ Upper limb ชอบถามประเภทข้อต่อควบคู่กับการขยับ: 1st CMC (Trapezium–1st MC) เป็น Saddle joint ทำให้หมุนขวางฝ่ามือ (Opposition) ได้; Radiocarpal & MCP เป็น Ellipsoidal/Condyloid (กาง-หุบ-งอ-เหยียด ไม่หมุนรอบแกนตัวเอง); Radioulnar เป็น Pivot (Pronation/Supination); และ Elbow & IP เป็น Hinge (งอ-เหยียด)",
+      "trap": "ระวังแยก 1st CMC (Saddle — กว้างกว่า) กับ 2nd–5th CMC (Plane/Gliding) และแยก MCP (Condyloid — กางนิ้วได้) กับ IP (Hinge — งอเหยียดได้อย่างเดียว)!",
+      "image": "images/ch06_hand_joints_cmc_mcp_ip.webp"
+    }
+  ]
+}

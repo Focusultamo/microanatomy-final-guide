@@ -28,7 +28,7 @@ async function loadMermaid() {
 }
 
 export function rewriteMarkdownPaths(raw, context = {}) {
-  const slug = context.subjectSlug || 'microanatomy';
+  const slug = context.subjectSlug || '';
   const subjectDocs = Array.isArray(context.subjectDocs) ? context.subjectDocs : [];
   let text = raw;
 
@@ -182,6 +182,7 @@ export async function renderMarkdownDocument(rawMarkdown, context = {}) {
 
   const carouselBodies = [];
   const mermaidBlocks = [];
+  const flashcardBlocks = [];
   const codeBlocks = [];
   const inlineCodeSpans = [];
   const katexStore = [];
@@ -196,6 +197,17 @@ export async function renderMarkdownDocument(rawMarkdown, context = {}) {
     const id = mermaidBlocks.length;
     mermaidBlocks.push(body.trim());
     return `\n\nMERMAIDSLOT${id}TOKEN\n\n`;
+  });
+
+  text = text.replace(/```flashcards\s*\n([\s\S]*?)```/g, (_, body) => {
+    const id = flashcardBlocks.length;
+    const cfg = {};
+    for (const line of body.split(/\r?\n/)) {
+      const m = line.match(/^\s*([a-zA-Z0-9_-]+)\s*:\s*(.+?)\s*$/);
+      if (m) cfg[m[1]] = m[2];
+    }
+    flashcardBlocks.push(cfg);
+    return `\n\nFLASHCARDSLOT${id}TOKEN\n\n`;
   });
 
   text = text.replace(/(?:````|```)[\s\S]*?(?:````|```)/g, (block) => {
@@ -233,6 +245,10 @@ export async function renderMarkdownDocument(rawMarkdown, context = {}) {
         </div>
         <div class="mermaid-svg-wrap"><div class="mermaid-loading">กำลังวาดแผนภาพ...</div></div>
       </div>`;
+  });
+  html = html.replace(/(?:<p>)?FLASHCARDSLOT(\d+)TOKEN(?:<\/p>)?/g, (_, i) => {
+    const cfg = flashcardBlocks[Number(i)] || {};
+    return `<section class="flashcard-deck-slot" data-fc-config="${escapeHtml(JSON.stringify(cfg))}" aria-label="Interactive Flashcard Quiz"><div class="fc-loading">กำลังโหลดแฟลชการ์ดเก็งข้อสอบ...</div></section>`;
   });
   html = html.replace(/(?:<p>)?KATEXBLOCK(\d+)TOKEN(?:<\/p>)?/g, (_, i) => katexStore[Number(i)] || '');
   html = html.replace(/KATEXINLINE(\d+)TOKEN/g, (_, i) => katexStore[Number(i)] || '');
@@ -544,6 +560,17 @@ export async function hydrateRenderedArticle(container, theme, callbacks = {}) {
       if (svgEl) {
         callbacks.onZoomSvg?.({ svgHtml: svgEl.outerHTML, caption: 'Mermaid Diagram' });
       }
+    });
+  }
+
+  // 8. Lazy-load Interactive Flashcard Quiz decks
+  if (container.querySelector('.flashcard-deck-slot') && callbacks.flashcardsPath) {
+    const { mountFlashcardDecks } = await import('./flashcardWidget.js');
+    await mountFlashcardDecks(container, {
+      subjectSlug: callbacks.subjectSlug,
+      flashcardsPath: callbacks.flashcardsPath,
+      onZoomImage: callbacks.onZoomImage,
+      onNotify: callbacks.onNotify,
     });
   }
 
