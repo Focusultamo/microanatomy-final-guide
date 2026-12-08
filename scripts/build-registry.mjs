@@ -146,6 +146,7 @@ export function buildRegistry() {
   const subjects = [];
   let totalDocs = 0;
   let totalImages = 0;
+  let totalFlashcards = 0;
 
   for (const slug of entries) {
     const subjDir = path.join(subjectsRoot, slug);
@@ -217,6 +218,17 @@ export function buildRegistry() {
     const hasGraph = fs.existsSync(path.join(subjDir, 'graphify', 'graph.html'));
     const hasGraphJson = fs.existsSync(path.join(subjDir, 'graphify', 'graph.json'));
 
+    const flashcardsFile = path.join(subjDir, 'flashcards.json');
+    let flashcardsCount = 0;
+    if (fs.existsSync(flashcardsFile)) {
+      try {
+        const fcParsed = JSON.parse(fs.readFileSync(flashcardsFile, 'utf-8'));
+        flashcardsCount = Array.isArray(fcParsed?.cards) ? fcParsed.cards.length : 0;
+      } catch {
+        flashcardsCount = 0;
+      }
+    }
+
     const code = meta.code || slug.toUpperCase();
     const monogram =
       meta.monogram ||
@@ -249,12 +261,16 @@ export function buildRegistry() {
       graphHtmlPath: hasGraph ? `./subjects/${slug}/graphify/graph.html` : null,
       graphJsonPath: hasGraphJson ? `./subjects/${slug}/graphify/graph.json` : null,
       searchNodesPath: slimNodeCount !== null ? `./subjects/${slug}/graphify/search-nodes.json` : null,
+      hasFlashcards: flashcardsCount > 0,
+      flashcardsPath: flashcardsCount > 0 ? `./subjects/${slug}/flashcards.json` : null,
+      flashcardDocId: meta.flashcardDocId || null,
       quickLinks: Array.isArray(meta.quickLinks) ? meta.quickLinks : [],
       youtubeTitles: meta.youtubeTitles || {},
       stats: {
         docs: docs.length,
         images: imageFiles.length,
         words: docs.reduce((acc, d) => acc + d.words, 0),
+        flashcards: flashcardsCount,
       },
       docs,
     };
@@ -262,18 +278,20 @@ export function buildRegistry() {
     subjects.push(subjectObj);
     totalDocs += docs.length;
     totalImages += imageFiles.length;
+    totalFlashcards += flashcardsCount;
   }
 
   const registry = {
     generatedAt: new Date().toISOString(),
     platform: {
       title: 'High-Yield Summary',
-      subtitle: 'คลังสรุปเตรียมสอบเชิงลึกทุกวิชา — อ่านง่ายบน iPad พร้อม KaTeX, Mermaid, Slides & Knowledge Graph',
+      subtitle: 'คลังสรุปเตรียมสอบเชิงลึกทุกวิชา — อ่านง่ายบน iPad พร้อม Interactive Flashcard Quiz, KaTeX, Mermaid & Slides',
     },
     totals: {
       subjects: subjects.length,
       docs: totalDocs,
       images: totalImages,
+      flashcards: totalFlashcards,
     },
     subjects,
   };
@@ -281,7 +299,7 @@ export function buildRegistry() {
   const outPath = path.join(subjectsRoot, 'registry.json');
   fs.writeFileSync(outPath, JSON.stringify(registry), 'utf-8');
   console.log(
-    `[build-registry] Indexed ${subjects.length} subject(s), ${totalDocs} doc(s), ${totalImages} image(s) -> public/subjects/registry.json`
+    `[build-registry] Indexed ${subjects.length} subject(s), ${totalDocs} doc(s), ${totalImages} image(s), ${totalFlashcards} flashcard(s) -> public/subjects/registry.json`
   );
   return registry;
 }

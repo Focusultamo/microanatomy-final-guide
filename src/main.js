@@ -86,6 +86,7 @@ const el = {
   btnBackToHub: document.getElementById('btn-back-to-hub'),
   readerSubjectCode: document.getElementById('reader-subject-code'),
   readerSubjectName: document.getElementById('reader-subject-name'),
+  btnOpenSubjectQuiz: document.getElementById('btn-open-subject-quiz'),
   btnOpenSubjectGraph: document.getElementById('btn-open-subject-graph'),
   docLoading: document.getElementById('doc-loading'),
   markdownContent: document.getElementById('markdown-content'),
@@ -239,7 +240,7 @@ function findSubjectAndDocForLegacyDoc(docId) {
     const found = (subj.docs || []).find((d) => d.id === docId);
     if (found) return { subjectSlug: subj.slug, docId: found.id };
   }
-  const fallbackSubj = state.subjectBySlug.get('microanatomy') || state.subjects[0];
+  const fallbackSubj = state.subjects[0];
   return {
     subjectSlug: fallbackSubj?.slug || '',
     docId: docId || fallbackSubj?.defaultDoc || fallbackSubj?.docs?.[0]?.id || '',
@@ -502,7 +503,10 @@ function renderHomeStatsBar() {
     subjects: state.subjects.length,
     docs: state.subjects.reduce((acc, s) => acc + (s.docs?.length || 0), 0),
     images: state.subjects.reduce((acc, s) => acc + (s.stats?.images || 0), 0),
+    flashcards: state.subjects.reduce((acc, s) => acc + (s.stats?.flashcards || 0), 0),
   };
+
+  const flashcardsCount = totals.flashcards ?? 0;
 
   el.homeStatsBar.innerHTML = `
     <div class="stat-pill">
@@ -517,6 +521,14 @@ function renderHomeStatsBar() {
       <span class="stat-value">${totals.images}</span>
       <span class="stat-label">ภาพสไลด์และไดอะแกรม</span>
     </div>
+    ${
+      flashcardsCount > 0
+        ? `<div class="stat-pill">
+      <span class="stat-value">${flashcardsCount}</span>
+      <span class="stat-label">แฟลชการ์ดเก็งข้อสอบ</span>
+    </div>`
+        : ''
+    }
   `;
 }
 
@@ -583,6 +595,7 @@ function renderHomeGrid() {
     const docsCount = subj.stats?.docs ?? (subj.docs?.length || 0);
     const imagesCount = subj.stats?.images ?? 0;
     const wordsCount = (subj.stats?.words ?? 0).toLocaleString();
+    const flashcardsCount = subj.stats?.flashcards ?? 0;
     const quickLinks = (subj.quickLinks || []).slice(0, 4);
 
     card.innerHTML = `
@@ -602,10 +615,12 @@ function renderHomeGrid() {
         <span>${imagesCount} ภาพ</span>
         <span>·</span>
         <span>${wordsCount} คำ</span>
+        ${flashcardsCount > 0 ? `<span>·</span><span>${flashcardsCount} แฟลชการ์ด</span>` : ''}
       </div>
       <div class="subject-quick-links"></div>
       <div class="subject-card-cta">
         <button type="button" class="btn-primary btn-open-subject">เข้าอ่านสรุปวิชา →</button>
+        ${subj.hasFlashcards && subj.flashcardDocId ? '<button type="button" class="btn-secondary btn-subject-quiz-sm">Flashcard Quiz</button>' : ''}
         ${subj.hasGraph ? '<button type="button" class="btn-secondary btn-subject-graph-sm">Knowledge Graph</button>' : ''}
       </div>
     `;
@@ -631,6 +646,9 @@ function renderHomeGrid() {
     }
 
     card.querySelector('.btn-open-subject')?.addEventListener('click', () => openSubject(subj.slug));
+    card.querySelector('.btn-subject-quiz-sm')?.addEventListener('click', () =>
+      openDocument(subj.slug, subj.flashcardDocId, '', { preferredTab: 'library' })
+    );
     card.querySelector('.btn-subject-graph-sm')?.addEventListener('click', () =>
       openSubjectGraph(subj.slug)
     );
@@ -786,6 +804,15 @@ async function openDocument(
 
   if (el.readerSubjectCode) el.readerSubjectCode.textContent = subject.code || subject.slug;
   if (el.readerSubjectName) el.readerSubjectName.textContent = subject.title;
+  if (el.btnOpenSubjectQuiz) {
+    const showQuizBtn = Boolean(
+      subject.hasFlashcards && subject.flashcardDocId && doc.id !== subject.flashcardDocId
+    );
+    el.btnOpenSubjectQuiz.hidden = !showQuizBtn;
+    el.btnOpenSubjectQuiz.onclick = showQuizBtn
+      ? () => openDocument(subject.slug, subject.flashcardDocId, '', { preferredTab: 'library' })
+      : null;
+  }
   if (el.btnOpenSubjectGraph) {
     el.btnOpenSubjectGraph.hidden = !subject.hasGraph;
     el.btnOpenSubjectGraph.onclick = () => openSubjectGraph(subject.slug);
@@ -865,6 +892,8 @@ async function openDocument(
     el.docLoading.hidden = true;
 
     await renderer.hydrateRenderedArticle(el.markdownContent, state.theme, {
+      subjectSlug: subject.slug,
+      flashcardsPath: subject.flashcardsPath ? resolvePublicPath(subject.flashcardsPath) : '',
       youtubeTitles: subject.youtubeTitles || {},
       subjectTitle: subject.title,
       onTocReady: (tocItems) => {
@@ -1051,7 +1080,7 @@ async function runGlobalSearch(query) {
   el.globalSearchResults.innerHTML = '';
 
   if (!q) {
-    el.globalSearchResults.innerHTML = `<div class="empty-hint">พิมพ์คำค้นเพื่อค้นหาข้ามทั้ง ${state.subjects.length} รายวิชา (เช่น Endochondral ossification, Vagina, Brachial, Zone 3)</div>`;
+    el.globalSearchResults.innerHTML = `<div class="empty-hint">พิมพ์คำค้นเพื่อค้นหาข้ามทั้ง ${state.subjects.length} รายวิชา (เช่น Stylopharyngeus, Cricothyroid, SCALP, Brachial plexus, Thoracic duct)</div>`;
     return;
   }
 
@@ -1132,7 +1161,7 @@ async function runGlobalSearch(query) {
   const sliced = hits.slice(0, 24);
   if (!sliced.length) {
     el.globalSearchResults.innerHTML =
-      '<div class="empty-hint">ไม่พบหัวข้อที่ตรงกับคำค้น ลองใช้คำภาษาอังกฤษสั้นๆ เช่น Zone 3, Brachial, Vagina</div>';
+      '<div class="empty-hint">ไม่พบหัวข้อที่ตรงกับคำค้น ลองใช้คำภาษาอังกฤษสั้นๆ เช่น Stylopharyngeus, Cricothyroid, SCALP, Brachial</div>';
     return;
   }
 

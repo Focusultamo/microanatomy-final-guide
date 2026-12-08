@@ -333,3 +333,12 @@ flowchart LR
   - `E`: Superior constrictor เป็น External circular m. ไม่ใช่ Internal longitudinal m.
 
 </details>
+
+---
+
+## 7. Interactive Flashcard Quiz — เก็งข้อสอบ Ch 01 Pharynx (ขสก. รุ่นพี่ & จุดเน้นอาจารย์)
+
+```flashcards
+chapter: ch01
+title: แฟลชการ์ดเก็งข้อสอบ Ch 01 Pharynx (11 ใบ)
+```

@@ -4,11 +4,12 @@
   "monogram": "EG",
   "title": "Essential Gross Anatomy (Midterm)",
   "subtitle": "Head & Neck Deep Structures, Fascial Planes, Upper Limb & DTMU52–57 Lab/Mock",
-  "description": "สรุปเข้ม DTAN202 Midterm ครบ 6 บท (Pharynx, Larynx, Vascular H&N, Lymphatics, Fascial Planes & Odontogenic Spaces, Upper Limb & Brachial Plexus) พร้อมตาราง S-C-A-L-P ที่อาจารย์อนุมัติ, จุดปักแล็บ 40 สถานี และแนวข้อสอบเก่า DTMU52–57",
+  "description": "สรุปเข้ม DTAN202 Midterm ครบ 6 บท (Pharynx, Larynx, Vascular H&N, Lymphatics, Fascial Planes & Odontogenic Spaces, Upper Limb & Brachial Plexus) พร้อมตาราง S-C-A-L-P ที่อาจารย์อนุมัติ, จุดปักแล็บ 40 สถานี, แนวข้อสอบเก่า DTMU52–57 และ Interactive Flashcard Quiz 72 ใบ",
   "year": "Year 2",
   "term": "Midterm",
   "accentHue": 28,
   "defaultDoc": "master-guide",
+  "flashcardDocId": "quiz08_Interactive_Flashcard_Quiz",
   "tags": [
     "DTAN202",
     "Gross Anatomy",
@@ -21,12 +22,14 @@
     "Odontogenic Spaces",
     "Upper Limb",
     "Brachial Plexus",
-    "Lab Spotter"
+    "Lab Spotter",
+    "Flashcard Quiz"
   ],
   "groupOrder": [
     "Core Overview",
     "Midterm Lectures (6 Topics)",
-    "Lab Spotter & Past Exams"
+    "Lab Spotter & Past Exams",
+    "Interactive Flashcard Quiz"
   ],
   "folderGroups": {
     "midterm_chapters": "Midterm Lectures (6 Topics)",
@@ -81,12 +84,19 @@
       "shortTitle": "Lab Spotter (40 สถานี) & Mock 30 ข้อ",
       "badge": "LAB",
       "order": 7
+    },
+    "exam_and_lab/08_Interactive_Flashcard_Quiz.md": {
+      "id": "quiz08_Interactive_Flashcard_Quiz",
+      "shortTitle": "Flashcard Quiz เก็งข้อสอบ (72 ใบ)",
+      "group": "Interactive Flashcard Quiz",
+      "badge": "QUIZ",
+      "order": 8
     }
   },
   "quickLinks": [
     { "label": "Master Guide", "docId": "master-guide" },
     { "label": "Fascial & SCALP Planes", "docId": "ch05_Fascial_Planes_and_Spaces" },
     { "label": "Upper Limb & Plexus", "docId": "ch06_Upper_Limb" },
-    { "label": "Lab 40 สถานี + Mock 30 Q", "docId": "exam07_Midterm_Lab_Spotter_and_Mock_Exam" }
+    { "label": "Flashcard Quiz (72 ใบ)", "docId": "quiz08_Interactive_Flashcard_Quiz" }
   ]
 }

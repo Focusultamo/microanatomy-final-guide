@@ -775,3 +775,14 @@ flowchart TD
 **ข้อ 30: เฉลย Lab Spotter (Upper Limb)** *(อ้างอิง `55` Lab Q4a–b, `56` Lab Q21a–b, `57` Lab Q38b, `Alt` Lab Q7b)*
 - **ก.** (1) **ใช่!** **Teres minor** เป็นหนึ่งใน 4 กล้ามเนื้อ **Rotator cuff (SITS)**; (2) **ไม่ใช่!** **Teres minor** เลี้ยงด้วย **Axillary nerve** *(มีเฉพาะ Supraspinatus และ Infraspinatus เท่านั้นที่เลี้ยงด้วย Suprascapular nerve!)*
 - **ข.** กล้ามเนื้อที่กางนิ้วชี้ (Index finger abduction) คือ **1st Dorsal interosseous muscle (DAB)** เลี้ยงด้วย **Ulnar nerve**; ผิวหนังด้านฝ่ามือของนิ้วชี้รับความรู้สึกโดย **Median nerve** (และด้านหลังปลายนิ้วบางส่วน + โคนนิ้วด้านหลังโดย Radial/Median) โดยตรงกับ **Dermatome C7**!
+
+---
+
+## Part 4: Interactive Flashcard Quiz — ตะลุยเก็งข้อสอบรุ่นพี่ & Lab Spotter (Interactive Deck)
+
+```flashcards
+chapter: all
+category: lab-spotter
+title: ตะลุยแฟลชการ์ด Lab Spotter 40 สถานี & ขสก. รุ่นพี่ DTMU52–57
+subtitle: ค่าเริ่มต้นกรองเฉพาะโจทย์ Lab ปักเข็ม ก./ข. — แตะชิป "ทั้งหมด (72)" เพื่อทวนครบทั้งชุด!
+```

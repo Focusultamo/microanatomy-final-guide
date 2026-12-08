@@ -420,3 +420,12 @@ flowchart LR
   - `E`: Radial nerve อยู่ขอบ Lateral ของ Cubital fossa (ใต้ Brachioradialis) ไม่ใช่ขอบ Medial
 
 </details>
+
+---
+
+## 7. Interactive Flashcard Quiz — เก็งข้อสอบ Ch 06 Upper Limb & Brachial Plexus (ขสก. รุ่นพี่ & จุดเน้นอาจารย์)
+
+```flashcards
+chapter: ch06
+title: แฟลชการ์ดเก็งข้อสอบ Ch 06 Upper Limb & Brachial Plexus (15 ใบ)
+```

@@ -401,3 +401,12 @@ flowchart TD
   - `E`: Ludwig's angina ห้ามรักษาแบบผู้ป่วยนอกเด็ดขาด ต้อง **Admit** และดูแล Airway ทันที!
 
 </details>
+
+---
+
+## 7. Interactive Flashcard Quiz — เก็งข้อสอบ Ch 05 Fascial Planes & SCALP (ขสก. รุ่นพี่ & จุดเน้นอาจารย์)
+
+```flashcards
+chapter: ch05
+title: แฟลชการ์ดเก็งข้อสอบ Ch 05 Fascial Planes & SCALP (13 ใบ)
+```

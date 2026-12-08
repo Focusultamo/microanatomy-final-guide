@@ -14,6 +14,10 @@ if (!fs.existsSync(path.join(repoRoot, 'README_MASTER_INDEX.md'))) {
 }
 
 const subjectRoot = path.join(webRoot, 'public', 'subjects', 'microanatomy');
+if (!fs.existsSync(path.join(subjectRoot, 'subject.json'))) {
+  console.log('[sync-content] microanatomy not active in public/subjects; skipping.');
+  process.exit(0);
+}
 const outImages = path.join(subjectRoot, 'images');
 
 function ensureDir(dir) {

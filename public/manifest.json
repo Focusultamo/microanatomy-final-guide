@@ -1,7 +1,7 @@
 {
   "name": "High-Yield Summary — Study Atlas",
   "short_name": "HighYield",
-  "description": "Multi-subject High-Yield Exam Summary Platform for iPad (KaTeX, Mermaid, Slide Carousels, YouTube Timestamp Player & Knowledge Graph)",
+  "description": "Multi-subject High-Yield Exam Summary Platform for iPad (Interactive Flashcard Quiz, KaTeX, Mermaid, Slide Carousels & YouTube Timestamp Player)",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

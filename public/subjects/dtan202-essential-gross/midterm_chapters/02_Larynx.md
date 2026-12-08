@@ -329,3 +329,12 @@ flowchart TD
   - `E`: เหนือ Thyroid notch ไม่ใช่ทางเข้าใต้ต่อ Vocal fold และ External jugular vein ไม่ได้รับ Inferior laryngeal vein
 
 </details>
+
+---
+
+## 8. Interactive Flashcard Quiz — เก็งข้อสอบ Ch 02 Larynx (ขสก. รุ่นพี่ & จุดเน้นอาจารย์)
+
+```flashcards
+chapter: ch02
+title: แฟลชการ์ดเก็งข้อสอบ Ch 02 Larynx (11 ใบ)
+```

@@ -122,4 +122,14 @@ flowchart TD
 
 1. อ่านสรุปหลักตามบท `01 → 06` พร้อมไล่ดูจุดสังเกตในรูปประกอบทีละใบ
 2. เน้นบทคะแนนสูงพิเศษ: **Ch 06 Upper Limb (~26% ของข้อสอบบรรยาย)** และ **Ch 05 Fascial Planes + SCALP (~18% + Lab)**
-3. ปิดท้ายด้วย [07 Midterm Lab Spotter & Mock 30 Q](exam_and_lab/07_Midterm_Lab_Spotter_and_Mock_Exam.md) เพื่อซ้อมจับจุดปัก 40 สถานี และตรวจความแม่นยำด้วยข้อสอบจำลอง 30 ข้อ
+3. ปิดท้ายด้วย [07 Midterm Lab Spotter & Mock 30 Q](exam_and_lab/07_Midterm_Lab_Spotter_and_Mock_Exam.md) และ [08 Interactive Flashcard Quiz (72 ใบ)](exam_and_lab/08_Interactive_Flashcard_Quiz.md) เพื่อซ้อมจับจุดปัก 40 สถานีและทดสอบความแม่นยำด้วย Interactive Flashcard
+
+---
+
+## 6. Interactive Flashcard Quiz — เก็งข้อสอบรุ่นพี่ DTMU52–57 & จุดเน้นอาจารย์
+
+```flashcards
+chapter: all
+title: ตะลุยแฟลชการ์ดเก็งข้อสอบ DTAN202 Midterm ครบ 6 บท (72 ใบ)
+```
+
