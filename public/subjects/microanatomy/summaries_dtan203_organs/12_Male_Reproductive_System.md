@@ -178,7 +178,7 @@ flowchart TD
 
 ### Visual 1: Seminiferous Tubule, Sertoli Cells & Spermatogonia (`ch12_seminiferous_tubule_sertoli_btb.png`)
 
-![Seminiferous Tubule and Sertoli Cell Handout](../assets/images/dtan203/ch12_seminiferous_tubule_sertoli_btb.png)
+![Seminiferous Tubule and Sertoli Cell Handout](images/dtan203/ch12_seminiferous_tubule_sertoli_btb.webp)
 
 **Landmark-by-Landmark Walkthrough (4 Sub-Panels):**
 1. **Top-Left Sub-Panel (`Sertoli cell`):**
@@ -196,7 +196,7 @@ flowchart TD
 
 ### Visual 2: Germ Cell Stages & 4 Phases of Spermiogenesis (`ch12_spermatogenesis_spermiogenesis.png`)
 
-![Spermatogenesis and Spermiogenesis Handout](../assets/images/dtan203/ch12_spermatogenesis_spermiogenesis.png)
+![Spermatogenesis and Spermiogenesis Handout](images/dtan203/ch12_spermatogenesis_spermiogenesis.webp)
 
 **Landmark-by-Landmark Walkthrough (4 Sub-Panels):**
 1. **Top-Left Sub-Panel (`Primary spermatocytes`):**
@@ -215,7 +215,7 @@ flowchart TD
 
 ### Visual 3: Leydig Cells, Blood-Testis Barrier & Excretory Duct Transition (`ch12_leydig_cells_interstitium.png`)
 
-![Leydig Cells and Blood-Testis Barrier Handout](../assets/images/dtan203/ch12_leydig_cells_interstitium.png)
+![Leydig Cells and Blood-Testis Barrier Handout](images/dtan203/ch12_leydig_cells_interstitium.webp)
 
 **Landmark-by-Landmark Walkthrough (4 Sub-Panels):**
 1. **Top-Left Sub-Panel (`Summary of Spermatogenesis`):** แผนภาพลำดับเหตุการณ์ตั้งแต่ `Primordial Germ Cell` → `Genital Ridge` → `Spermatogonia` (Mitosis) → `Primary Spermatocytes` (Growth) → `Meiosis I` → `Secondary Spermatocytes` → `Meiosis II` → `Spermatids` → `Spermiogenesis` → `Spermatozoa`
@@ -231,7 +231,7 @@ flowchart TD
 
 ### Visual 4: Intratesticular & Excurrent Ducts Differential (`ch12_rete_testis_efferent_epididymis.png`)
 
-![Rete Testis Efferent Ductules Epididymis and Vas Deferens Handout](../assets/images/dtan203/ch12_rete_testis_efferent_epididymis.png)
+![Rete Testis Efferent Ductules Epididymis and Vas Deferens Handout](images/dtan203/ch12_rete_testis_efferent_epididymis.webp)
 
 **Landmark-by-Landmark Walkthrough (4 Sub-Panels — ข้อสอบ Lab ออกทุกท่อ!):**
 1. **Top-Left Sub-Panel (`Tubuli recti & Rete testis`):**
@@ -247,7 +247,7 @@ flowchart TD
 
 ### Visual 5: Ejaculatory Duct, Seminal Vesicle & Prostate Gland (`ch12_vas_deferens_seminal_vesicle.png`)
 
-![Ejaculatory Duct Seminal Vesicle and Prostate Handout](../assets/images/dtan203/ch12_vas_deferens_seminal_vesicle.png)
+![Ejaculatory Duct Seminal Vesicle and Prostate Handout](images/dtan203/ch12_vas_deferens_seminal_vesicle.webp)
 
 **Landmark-by-Landmark Walkthrough (4 Sub-Panels):**
 1. **Top-Left Sub-Panel (`Ejaculatory duct`):** ภาพ H&E แสดงท่อที่มีรอยพับของเยื่อบุยื่นเข้าสู่ lumen บุด้วย simple columnar หรือ pseudostratified columnar epithelium **แต่ไม่มีผนังกล้ามเนื้อหนา** อยู่ฝังภายในต่อมลูกหมาก
@@ -262,7 +262,7 @@ flowchart TD
 
 ### Visual 6: Prostatic Concretion, Bulbourethral Gland & Penis (`ch12_prostate_corpora_amylacea_penis.png`)
 
-![Prostate Corpora Amylacea Bulbourethral Gland and Penis Handout](../assets/images/dtan203/ch12_prostate_corpora_amylacea_penis.png)
+![Prostate Corpora Amylacea Bulbourethral Gland and Penis Handout](images/dtan203/ch12_prostate_corpora_amylacea_penis.webp)
 
 **Landmark-by-Landmark Walkthrough (3 Scientific Sub-Panels + Closing Slide):**
 1. **Top-Left Sub-Panel (`Prostatic concretion / Corpora amylacea`):**

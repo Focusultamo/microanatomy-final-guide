@@ -240,7 +240,7 @@
 ## 3. Visual & Diagram Walkthrough (อธิบายภาพสไลด์จริงและแผนภาพทีละจุด)
 
 ### ภาพที่ 1: Macroscopic Compact vs Spongy Bone (`ch01_compact_vs_spongy_bone.png`)
-![Macroscopic structures of bone](../assets/images/dtan212/ch01_compact_vs_spongy_bone.png)
+![Macroscopic structures of bone](images/dtan212/ch01_compact_vs_spongy_bone.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **มุมขวาบน (`Articular surface`)**: ผิวด้านนอกสุดของหัวกระดูกต้นขา (Femoral head) ที่ทำหน้าที่เป็นข้อต่อ บริเวณนี้ถูกคลุมด้วย Articular hyaline cartilage จึง **ไม่มี Periosteum** คลุม
@@ -250,7 +250,7 @@
 ---
 
 ### ภาพที่ 2: รูปแบบทั้ง 3 ของ Lamellae ใน Mature Compact Bone (`ch01_lamellar_osteon_patterns.png`)
-![Mature compact bone lamellar patterns](../assets/images/dtan212/ch01_lamellar_osteon_patterns.png)
+![Mature compact bone lamellar patterns](images/dtan212/ch01_lamellar_osteon_patterns.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพขยายบนขวา (`Lamella`, `Osteocyte`, `Lacuna`, `Canaliculus`, `Central (Haversian) canal`)**: แสดง 1 Osteon ที่ผ่าออกเป็นชั้นๆ เห็นเส้นสายของ **Canaliculi** เชื่อมต่อระหว่าง **Lacunae** ที่มี **Osteocytes** อยู่ภายในเข้าหาหลอดเลือดใน **Central (Haversian) canal**
@@ -263,7 +263,7 @@
 ---
 
 ### ภาพที่ 3: Ground Section Cross-Section vs Longitudinal Section (`ch01_ground_section_osteon.png`)
-![Ground section cross and longitudinal views](../assets/images/dtan212/ch01_ground_section_osteon.png)
+![Ground section cross and longitudinal views](images/dtan212/ch01_ground_section_osteon.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ฝั่งซ้าย (`Cross section`) และวงกลมแดง (`Haversian system / osteon`)**: ภาพตัดขวางของ Ground section เห็นวงของ Concentric lamellae ซ้อนรอบ **Haversian canal** ที่ติดสีดำทึบตรงกลาง, จุดรีสีดำเรียงเป็นวงคือ **Lacunae** (ว่างเปล่า ไม่มีตัวเซลล์ Osteocyte), และสังเกตท่อสีดำแนวนอนด้านล่างซ้ายที่เชื่อมระหว่าง 2 Haversian canals นั่นคือ **Volkmann's canal**
@@ -272,7 +272,7 @@
 ---
 
 ### ภาพที่ 4: เปรียบเทียบ Ground Section vs Decalcified Section ระดับ Osteon (`ch01_decalcified_haversian_system.png`)
-![Ground vs Decalcified Haversian system](../assets/images/dtan212/ch01_decalcified_haversian_system.png)
+![Ground vs Decalcified Haversian system](images/dtan212/ch01_decalcified_haversian_system.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพซ้าย (Ground section ของ 1 Osteon)**: เห็นรูตรงกลางคือ **Haversian canal**, รอบนอกมีจุดดำคือ **Lacunae** ที่มีเส้นสายละเอียดสีดำคล้ายขาแมงมุมแผ่ออกรอบด้านคือ **Canaliculi**, และเห็นรอยต่อสีจาง/เข้มรอบวงนอกสุดของ Osteon คือ **Cement line** — จุดสำคัญคือ **ไม่เห็นตัวเซลล์ Osteocyte หรือหลอดเลือด**
@@ -284,7 +284,7 @@
 ---
 
 ### ภาพที่ 5: Dual Lineages ของเซลล์กระดูก (`ch01_bone_cell_lineages.png`)
-![Bone cells different lineages](../assets/images/dtan212/ch01_bone_cell_lineages.png)
+![Bone cells different lineages](images/dtan212/ch01_bone_cell_lineages.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ฝั่งซ้าย `(a) Osteoclastogenesis` (สาย Hematopoietic)**: เริ่มจาก **Hematopoietic stem cell** $\rightarrow$ **Osteoclast precursor cell (CFU-M)** $\rightarrow$ **Mononucleated osteoclasts** หลายเซลล์มารวมตัวกัน (Fusion) $\rightarrow$ **Multinucleated osteoclast** $\rightarrow$ ยึดติดผิวกระดูกเป็น **Bone-resorbing osteoclast** ที่มี Ruffled border หลั่ง **$\text{H}^+$**, **CTSK (Cathepsin K)** และ **MMP** ลงในแอ่งสลายกระดูก
@@ -293,7 +293,7 @@
 ---
 
 ### ภาพที่ 6: โครงสร้าง Polarized Osteoclast และ Howship's Lacuna (`ch01_osteoclast_howship_lacuna.png`)
-![Osteoclast and Howship lacuna](../assets/images/dtan212/ch01_osteoclast_howship_lacuna.png)
+![Osteoclast and Howship lacuna](images/dtan212/ch01_osteoclast_howship_lacuna.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **มุมขวาบน (`Howship's lacuna` / `resorption bay` / `osteoclast`)**: ภาพ H&E แสดง **Osteoclast** ขนาดใหญ่หลายนิวเคลียสวางตัวแนบสนิทในแอ่งเว้า (**Howship's lacuna / Resorption bay**) บนผิว **bone** ที่มี Osteocytes ฝังอยู่ด้านข้าง
@@ -304,7 +304,7 @@
 ---
 
 ### ภาพที่ 7: ขั้นตอน Intramembranous Bone Formation (`ch01_intramembranous_ossification.png`)
-![Intramembranous bone formation](../assets/images/dtan212/ch01_intramembranous_ossification.png)
+![Intramembranous bone formation](images/dtan212/ch01_intramembranous_ossification.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ช่องซ้ายบน**: เซลล์ **Mesenchymal cells** รวมตัวกันเป็นกระจุกแล้วเปลี่ยนเป็น **Osteoblasts** เริ่มหลั่ง Osteoid
@@ -315,7 +315,7 @@
 ---
 
 ### ภาพที่ 8: 5 Zones ของ Endochondral (Intracartilaginous) Ossification (`ch01_endochondral_ossification_5zones.png`)
-![Intracartilaginous ossification 5 zones](../assets/images/dtan212/ch01_endochondral_ossification_5zones.png)
+![Intracartilaginous ossification 5 zones](images/dtan212/ch01_endochondral_ossification_5zones.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **แผนภาพด้านขวา (จากบนลงล่าง `1` ถึง `5`)**:

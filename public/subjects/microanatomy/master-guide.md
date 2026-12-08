@@ -4,7 +4,7 @@
 
 > [!IMPORTANT]
 > **จุดเริ่มต้นสำหรับเปิดอ่านแบบเต็มทุกบท:**
-> เปิดอ่าน [README_MASTER_INDEX.md](file:///home/antigravity/microanatomy_final/README_MASTER_INDEX.md) เพื่อดูสารบัญฉบับเต็ม ลิงก์ไฟล์ต้นฉบับทั้ง 53 ไฟล์ใน `raw_sources/`, ไฟล์ถอดคำพูดอาจารย์ใน `youtube_transcripts_dtan212/`, และภาพสไลด์ความละเอียดสูงทั้งหมดใน `assets/images/`
+> เปิดอ่าน [README_MASTER_INDEX.md](README_MASTER_INDEX.md) เพื่อดูสารบัญฉบับเต็ม ลิงก์ไฟล์ต้นฉบับทั้ง 53 ไฟล์ใน `raw_sources/`, ไฟล์ถอดคำพูดอาจารย์ใน `youtube_transcripts_dtan212/`, และภาพสไลด์ความละเอียดสูงทั้งหมดใน `assets/images/`
 
 ---
 
@@ -21,53 +21,53 @@ flowchart TD
 ```
 
 ### ลิงก์เปิดอ่านสรุปแยกรายบท (DTAN212 Tissues Final + คำพูดอาจารย์ `@DTMU58`)
-- **บทที่ 01:** [01_Bone_Tissue_and_Ossification.md](file:///home/antigravity/microanatomy_final/summaries_dtan212_tissues/01_Bone_Tissue_and_Ossification.md) (**12 ข้อ**) — Osteoid/Hydroxyapatite, RANKL/OPG, Ground vs Decal, 5 Zones, Modeling/Remodeling, Hand-wrist X-ray & TMJ + [คำพูดอาจารย์ `iOqNTppesuU`](file:///home/antigravity/microanatomy_final/youtube_transcripts_dtan212/01_Bone_Lecture_Verbal_Notes.md)
-- **บทที่ 02:** [02_Blood_Corpuscles.md](file:///home/antigravity/microanatomy_final/summaries_dtan212_tissues/02_Blood_Corpuscles.md) (**12 ข้อ**) — Plasma vs Serum, Osmotic Crenation vs Hemolysis, Platelets, 5 WBCs, Tertiary Gelatinase, Area B 100-Cell Count + [คำพูดอาจารย์ `ELpIWtdwOnY`](file:///home/antigravity/microanatomy_final/youtube_transcripts_dtan212/02_Blood_Lecture_Verbal_Notes.md)
-- **บทที่ 03:** [03_Hemopoiesis_and_Bone_Marrow.md](file:///home/antigravity/microanatomy_final/summaries_dtan212_tissues/03_Hemopoiesis_and_Bone_Marrow.md) (**11 ข้อ**) — Erythropoiesis & Blood Loss Paradox, Littoral Cell, Granulopoiesis Golgi Face Note, Megakaryocyte Endomitosis + [คำพูดอาจารย์ `asQR-8WuNM4`](file:///home/antigravity/microanatomy_final/youtube_transcripts_dtan212/03_Hemopoiesis_Lecture_Verbal_Notes.md)
-- **บทที่ 04:** [04_Muscle_Tissue.md](file:///home/antigravity/microanatomy_final/summaries_dtan212_tissues/04_Muscle_Tissue.md) (**11 ข้อ**) — Sarcomere Bands (`A` constant!), Triad Hotdog vs Diad Z-line, Smooth vs Collagen, Dense Bodies/`CaM-MLCK`, MI Scar + [คำพูดอาจารย์ `LgqG1MQAXa8`](file:///home/antigravity/microanatomy_final/youtube_transcripts_dtan212/04_Muscle_Lecture_Verbal_Notes.md)
-- **บทที่ 05:** [05_Nervous_Tissue.md](file:///home/antigravity/microanatomy_final/summaries_dtan212_tissues/05_Nervous_Tissue.md) (**12 ข้อ**) — 3-Criteria Neuron Nucleus, Dental Ruffini PDL & A-delta vs C, Spindle vs GTO, BBB/CNS vs PNS, Node of Ranvier + [คำพูดอาจารย์ `zZE2nelugP8` & `DIKNBTYDWRA`](file:///home/antigravity/microanatomy_final/youtube_transcripts_dtan212/05_Nervous_Part1_and_Part2_Verbal_Notes.md)
-- **บทที่ 06:** [06_DTAN212_Lab_Spotter_and_Mock_Exam.md](file:///home/antigravity/microanatomy_final/summaries_dtan212_tissues/06_DTAN212_Lab_Spotter_and_Mock_Exam.md) — **Lab Spotter Algorithm + Top 20 Traps + YouTube Verbal Matrix + 25-Q Final Mock Exam**
+- **บทที่ 01:** [01_Bone_Tissue_and_Ossification.md](summaries_dtan212_tissues/01_Bone_Tissue_and_Ossification.md) (**12 ข้อ**) — Osteoid/Hydroxyapatite, RANKL/OPG, Ground vs Decal, 5 Zones, Modeling/Remodeling, Hand-wrist X-ray & TMJ + [คำพูดอาจารย์ `iOqNTppesuU`](youtube_transcripts_dtan212/01_Bone_Lecture_Verbal_Notes.md)
+- **บทที่ 02:** [02_Blood_Corpuscles.md](summaries_dtan212_tissues/02_Blood_Corpuscles.md) (**12 ข้อ**) — Plasma vs Serum, Osmotic Crenation vs Hemolysis, Platelets, 5 WBCs, Tertiary Gelatinase, Area B 100-Cell Count + [คำพูดอาจารย์ `ELpIWtdwOnY`](youtube_transcripts_dtan212/02_Blood_Lecture_Verbal_Notes.md)
+- **บทที่ 03:** [03_Hemopoiesis_and_Bone_Marrow.md](summaries_dtan212_tissues/03_Hemopoiesis_and_Bone_Marrow.md) (**11 ข้อ**) — Erythropoiesis & Blood Loss Paradox, Littoral Cell, Granulopoiesis Golgi Face Note, Megakaryocyte Endomitosis + [คำพูดอาจารย์ `asQR-8WuNM4`](youtube_transcripts_dtan212/03_Hemopoiesis_Lecture_Verbal_Notes.md)
+- **บทที่ 04:** [04_Muscle_Tissue.md](summaries_dtan212_tissues/04_Muscle_Tissue.md) (**11 ข้อ**) — Sarcomere Bands (`A` constant!), Triad Hotdog vs Diad Z-line, Smooth vs Collagen, Dense Bodies/`CaM-MLCK`, MI Scar + [คำพูดอาจารย์ `LgqG1MQAXa8`](youtube_transcripts_dtan212/04_Muscle_Lecture_Verbal_Notes.md)
+- **บทที่ 05:** [05_Nervous_Tissue.md](summaries_dtan212_tissues/05_Nervous_Tissue.md) (**12 ข้อ**) — 3-Criteria Neuron Nucleus, Dental Ruffini PDL & A-delta vs C, Spindle vs GTO, BBB/CNS vs PNS, Node of Ranvier + [คำพูดอาจารย์ `zZE2nelugP8` & `DIKNBTYDWRA`](youtube_transcripts_dtan212/05_Nervous_Part1_and_Part2_Verbal_Notes.md)
+- **บทที่ 06:** [06_DTAN212_Lab_Spotter_and_Mock_Exam.md](summaries_dtan212_tissues/06_DTAN212_Lab_Spotter_and_Mock_Exam.md) — **Lab Spotter Algorithm + Top 20 Traps + YouTube Verbal Matrix + 25-Q Final Mock Exam**
 
 ### ลิงก์เปิดอ่านสรุปแยกรายบท (DTAN203 Organs Final + Labfinal)
-- **บทที่ 08:** [08_GI_Tract_Esophagus_Stomach_Intestine.md](file:///home/antigravity/microanatomy_final/summaries_dtan203_organs/08_GI_Tract_Esophagus_Stomach_Intestine.md) — Esophagus 3 Parts, 4 Junctions, Fundic Gland 5 Cells, Duodenum/Jejunum/Ileum, Colon/Appendix/Anal Canal
-- **บทที่ 09:** [09_Pancreas_Liver_Gallbladder.md](file:///home/antigravity/microanatomy_final/summaries_dtan203_organs/09_Pancreas_Liver_Gallbladder.md) — Centroacinar Cells, Secretin vs CCK, Sinusoid/Kupffer vs Space of Disse/Ito Cell Fibrosis, 3 Liver Lobule Models
-- **บทที่ 10:** [10_Urinary_System.md](file:///home/antigravity/microanatomy_final/summaries_dtan203_organs/10_Urinary_System.md) — Glomerular Filtration Barrier/Podocytes, PCT vs DCT vs Thin Loop vs Collecting Duct, JGA/RAAS, Arterial Order, Urothelium
-- **บทที่ 11:** [11_Female_Reproductive_System.md](file:///home/antigravity/microanatomy_final/summaries_dtan203_organs/11_Female_Reproductive_System.md) — Folliculogenesis, Corpus Luteum, Endometrial 3 Phases, Cervix SCJ, Vagina No-MM Trap, Placenta, Mammary Apocrine/Merocrine
-- **บทที่ 12:** [12_Male_Reproductive_System.md](file:///home/antigravity/microanatomy_final/summaries_dtan203_organs/12_Male_Reproductive_System.md) — Sertoli & BTB, Spermatogenesis vs Spermiogenesis, Leydig/Reinke, Ductuli Efferentes Scalloped Lumen, Epididymis/Vas Deferens/Prostate
-- **บทที่ 13:** [13_Organs_of_Special_Senses.md](file:///home/antigravity/microanatomy_final/summaries_dtan203_organs/13_Organs_of_Special_Senses.md) — Cornea 5 Layers, Canal of Schlemm, Retina 10 Layers & Fovea, Cochlea/Organ of Corti vs Macula vs Crista, Olfactory & Taste Buds
-- **บทที่ 14:** [14_Endocrine_Glands.md](file:///home/antigravity/microanatomy_final/summaries_dtan203_organs/14_Endocrine_Glands.md) — Pituitary Portal vs Tract & Herring Bodies, Pineal Brain Sand, Thyroid Scalloping & C Cells, Parathyroid, Adrenal GFR/Medulla, Islets
-- **บทที่ 15:** [15_DTAN203_Lab_Final_Spotter_and_Mock_Exam.md](file:///home/antigravity/microanatomy_final/summaries_dtan203_organs/15_DTAN203_Lab_Final_Spotter_and_Mock_Exam.md) — **เจาะ `Labfinal.pdf` 94 หน้า + 12 คู่สไลด์หน้าตาคล้ายกัน + 20-Q Final Mock Exam**
+- **บทที่ 08:** [08_GI_Tract_Esophagus_Stomach_Intestine.md](summaries_dtan203_organs/08_GI_Tract_Esophagus_Stomach_Intestine.md) — Esophagus 3 Parts, 4 Junctions, Fundic Gland 5 Cells, Duodenum/Jejunum/Ileum, Colon/Appendix/Anal Canal
+- **บทที่ 09:** [09_Pancreas_Liver_Gallbladder.md](summaries_dtan203_organs/09_Pancreas_Liver_Gallbladder.md) — Centroacinar Cells, Secretin vs CCK, Sinusoid/Kupffer vs Space of Disse/Ito Cell Fibrosis, 3 Liver Lobule Models
+- **บทที่ 10:** [10_Urinary_System.md](summaries_dtan203_organs/10_Urinary_System.md) — Glomerular Filtration Barrier/Podocytes, PCT vs DCT vs Thin Loop vs Collecting Duct, JGA/RAAS, Arterial Order, Urothelium
+- **บทที่ 11:** [11_Female_Reproductive_System.md](summaries_dtan203_organs/11_Female_Reproductive_System.md) — Folliculogenesis, Corpus Luteum, Endometrial 3 Phases, Cervix SCJ, Vagina No-MM Trap, Placenta, Mammary Apocrine/Merocrine
+- **บทที่ 12:** [12_Male_Reproductive_System.md](summaries_dtan203_organs/12_Male_Reproductive_System.md) — Sertoli & BTB, Spermatogenesis vs Spermiogenesis, Leydig/Reinke, Ductuli Efferentes Scalloped Lumen, Epididymis/Vas Deferens/Prostate
+- **บทที่ 13:** [13_Organs_of_Special_Senses.md](summaries_dtan203_organs/13_Organs_of_Special_Senses.md) — Cornea 5 Layers, Canal of Schlemm, Retina 10 Layers & Fovea, Cochlea/Organ of Corti vs Macula vs Crista, Olfactory & Taste Buds
+- **บทที่ 14:** [14_Endocrine_Glands.md](summaries_dtan203_organs/14_Endocrine_Glands.md) — Pituitary Portal vs Tract & Herring Bodies, Pineal Brain Sand, Thyroid Scalloping & C Cells, Parathyroid, Adrenal GFR/Medulla, Islets
+- **บทที่ 15:** [15_DTAN203_Lab_Final_Spotter_and_Mock_Exam.md](summaries_dtan203_organs/15_DTAN203_Lab_Final_Spotter_and_Mock_Exam.md) — **เจาะ `Labfinal.pdf` 94 หน้า + 12 คู่สไลด์หน้าตาคล้ายกัน + 20-Q Final Mock Exam**
 
 ---
 
 ## 2. คลังภาพสไลด์จุดตัดข้อสอบที่ออกบ่อย (High-Yield Slide & Diagram Carousel)
 
 ````carousel
-![Intracartilaginous Bone Formation 5 Zones](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/fd9fa1e8-4226-4c2f-ac14-3138c3540813/images/ch01_endochondral_ossification_5zones.png)
+![Intracartilaginous Bone Formation 5 Zones](images/dtan212/ch01_endochondral_ossification_5zones.webp)
 **บทที่ 01 (Bone — 5 Zones of Endochondral Ossification):** 1) Reserve -> 2) Proliferation (mitosis เรียงเหรียญ) -> 3) Hypertrophy (สะสม Glycogen/Lipid/ALP, **เซลล์ยังมีชีวิต!**) -> 4) Calcification (**เซลล์ตาย**) -> 5) Ossification (หลอดเลือด + Osteoblast สร้างกระดูกบนแกน calcified cartilage)
 <!-- slide -->
-![Muscle Sarcomere EM and Myofilament Cross-Section](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/fd9fa1e8-4226-4c2f-ac14-3138c3540813/images/ch04_sarcomere_em_bands.png)
+![Muscle Sarcomere EM and Myofilament Cross-Section](images/dtan212/ch04_sarcomere_em_bands.webp)
 **บทที่ 04 (Muscle — Sarcomere EM):** **A band (ความยาวคงที่เสมอแม้กล้ามเนื้อหดตัว 10%!)** ประกอบด้วย Thick + overlapping Thin filaments; **I band** (Thin อย่างเดียว) และ **H zone** (Thick อย่างเดียว) หดสั้นลงขณะหดตัว; **M line** ยึด Thick filaments
 <!-- slide -->
-![Cerebellum 3 Layers and Purkinje Cell](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/fd9fa1e8-4226-4c2f-ac14-3138c3540813/images/ch05_cerebellum_layers_purkinje.png)
+![Cerebellum 3 Layers and Purkinje Cell](images/dtan212/ch05_cerebellum_layers_purkinje.webp)
 **บทที่ 05 (Nervous — Cerebellum Cortex):** แยก 3 ชั้นจากนอกเข้าใน: 1) Molecular layer -> 2) **Purkinje cell layer** (เซลล์ตัวใหญ่เรียงแถวเดียว แตกแขนง Dendrite เข้า Molecular layer เป็น Efferent เพียงชนิดเดียวของ Cerebellar cortex!) -> 3) Granular layer (นิวเคลียสอัดแน่น)
 <!-- slide -->
-![Duodenum vs Jejunum vs Ileum Micrographs](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/fd9fa1e8-4226-4c2f-ac14-3138c3540813/images/ch08_duodenum_jejunum_ileum_micrographs.png)
+![Duodenum vs Jejunum vs Ileum Micrographs](images/dtan203/ch08_duodenum_jejunum_ileum_micrographs.webp)
 **บทที่ 08 (GI — Small Intestine 3 Parts):** **Duodenum** = Leaflet villi + **Brunner's gland ใน SM**; **Jejunum** = Tall fork-shaped villi + SM ว่างเปล่า; **Ileum** = Club villi + **Goblet cells มากสุด** + **Peyer's patches** ทะลุ MM
 <!-- slide -->
-![Three Liver Lobule Models and Zones I to III](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/fd9fa1e8-4226-4c2f-ac14-3138c3540813/images/ch09_hepatic_lobule_vs_portal_vs_acinus.png)
+![Three Liver Lobule Models and Zones I to III](images/dtan203/ch09_hepatic_lobule_vs_portal_vs_acinus.webp)
 **บทที่ 09 (Liver — 3 Lobule Models):** **Classic lobule** (6 เหลี่ยม แกน Central vein, เลือดไหลเข้า), **Portal lobule** (3 เหลี่ยม แกน Portal triad, น้ำดีไหลเข้า), **Hepatic acinus** (ข้าวหลามตัด **Zone I** ออกซิเจน/สารอาหารสูงสุด -> **Zone III** รอบ Central vein ขาดเลือด/พังจากแอลกอฮอล์ง่ายสุด)
 <!-- slide -->
-![Glomerular Filtration Barrier 3 Layers](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/fd9fa1e8-4226-4c2f-ac14-3138c3540813/images/ch10_glomerular_filtration_barrier.png)
+![Glomerular Filtration Barrier 3 Layers](images/dtan203/ch10_glomerular_filtration_barrier.webp)
 **บทที่ 10 (Urinary — Filtration Barrier 3 Layers):** 1) Fenestrated glomerular endothelium (**ไม่มี diaphragm**) -> 2) **GBM** (Ion/charge-selective filter ที่มี Heparan sulfate ประจุลบ) -> 3) **Filtration slit diaphragm** ระหว่าง Pedicels ของ **Podocytes (Visceral layer)** (Size-selective filter)
 <!-- slide -->
-![Endometrial Cycle 3 Phases](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/fd9fa1e8-4226-4c2f-ac14-3138c3540813/images/ch11_endometrial_phases.png)
+![Endometrial Cycle 3 Phases](images/dtan203/ch11_endometrial_phases.webp)
 **บทที่ 11 (Female — Endometrial Phases):** **Proliferative** (Estrogen, ต่อมเหยียดตรง) -> **Secretory/Luteal** (Progesterone, ต่อมหยักฟันเลื่อย/ขดงอ + Spiral arteries ขดแน่น) -> **Menstrual** (ขาด Progesterone/Estrogen ทำให้ Spiral arteries หดเกร็งและ Functionale หลุดลอก)
 <!-- slide -->
-![Retina 10 Layers Histology](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/fd9fa1e8-4226-4c2f-ac14-3138c3540813/images/ch13_retina_10_layers.png)
+![Retina 10 Layers Histology](images/dtan203/ch13_retina_10_layers.webp)
 **บทที่ 13 (Special Senses — 10 Layers of Retina):** ไล่จากนอก (Choroid) เข้าใน (Vitreous): 1 RPE -> 2 Rods/Cones -> 3 OLM -> 4 ONL -> 5 OPL -> 6 INL -> 7 IPL -> 8 Ganglion -> 9 Nerve fiber -> 10 **ILM (ฐาน Müller cells)**; แสงเดินทางสวนจากชั้น 10 -> 2!
 <!-- slide -->
-![Adrenal Cortex Zones and Spongiocytes](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/fd9fa1e8-4226-4c2f-ac14-3138c3540813/images/ch14_adrenal_cortex_zones.png)
+![Adrenal Cortex Zones and Spongiocytes](images/dtan203/ch14_adrenal_cortex_zones.webp)
 **บทที่ 14 (Endocrine — Adrenal Cortex):** ใต้ Capsule เรียง **G-F-R**: **ZG** (กระจุกโค้ง -> Aldosterone คุมด้วย RAAS), **ZF** (สายตรงยาว, **Spongiocytes** ฟองน้ำไขมัน -> Cortisol คุมด้วย ACTH), **ZR** (ร่างแหประสาน -> Androgens); ด้านในคือ **Medulla** (Chromaffin cells จาก Neural crest)
 ````
 
@@ -90,7 +90,7 @@ flowchart TD
 
 > [!WARNING]
 > **ข้อควรระวังพิเศษในการจำสไลด์ Labfinal:**
-> สำหรับ **Ducts of Kidney** ให้ตรวจดู **Papillary duct (Duct of Bellini)** ใน `Labfinal.pdf` p.48 ที่อาจารย์ชี้เชื่อมกับ Minor calyx และโน้ตกำกับ transitional/columnar junction รวมถึงตรวจดูรายละเอียด **Urine/GI/Endocrine** ที่อาจารย์ใช้สีลูกศรเฉพาะจุดในไฟล์ [15_DTAN203_Lab_Final_Spotter_and_Mock_Exam.md](file:///home/antigravity/microanatomy_final/summaries_dtan203_organs/15_DTAN203_Lab_Final_Spotter_and_Mock_Exam.md) และ [06_DTAN212_Lab_Spotter_and_Mock_Exam.md](file:///home/antigravity/microanatomy_final/summaries_dtan212_tissues/06_DTAN212_Lab_Spotter_and_Mock_Exam.md) ก่อนสอบจริงครับ
+> สำหรับ **Ducts of Kidney** ให้ตรวจดู **Papillary duct (Duct of Bellini)** ใน `Labfinal.pdf` p.48 ที่อาจารย์ชี้เชื่อมกับ Minor calyx และโน้ตกำกับ transitional/columnar junction รวมถึงตรวจดูรายละเอียด **Urine/GI/Endocrine** ที่อาจารย์ใช้สีลูกศรเฉพาะจุดในไฟล์ [15_DTAN203_Lab_Final_Spotter_and_Mock_Exam.md](summaries_dtan203_organs/15_DTAN203_Lab_Final_Spotter_and_Mock_Exam.md) และ [06_DTAN212_Lab_Spotter_and_Mock_Exam.md](summaries_dtan212_tissues/06_DTAN212_Lab_Spotter_and_Mock_Exam.md) ก่อนสอบจริงครับ
 
 ---
 
@@ -100,11 +100,11 @@ flowchart TD
 
 | คลิป / หัวข้อ | จุดเน้นสำคัญและคำใบ้ Lab/Lecture ที่อาจารย์พูดย้ำในคลิป | ไฟล์บันทึกคำบรรยายเต็ม |
 | :--- | :--- | :--- |
-| **Bone tissue (2)**<br>[`51:03` — `iOqNTppesuU`](https://youtu.be/iOqNTppesuU) | • **Hand-wrist X-ray** ดู Epiphyseal line สำหรับจัดฟัน ([05:52](https://youtu.be/iOqNTppesuU?t=352)) & **TMJ = Fibrocartilage** ([08:59](https://youtu.be/iOqNTppesuU?t=539))<br>• **Woven vs Mature** ต่างกันหนึ่งเดียวที่ **การเรียงตัวคอลลาเจน** ([14:43](https://youtu.be/iOqNTppesuU?t=883))<br>• **Modeling** (คนละที่) vs **Remodeling** (ที่เดียวกัน); **แยก Bone vs Cartilage** (แดง vs ม่วง, Lamella vs เนียน, มีเลือด vs ไม่มี) ([48:53](https://youtu.be/iOqNTppesuU?t=2933)) | [01_Bone_Lecture_Verbal_Notes.md](file:///home/antigravity/microanatomy_final/youtube_transcripts_dtan212/01_Bone_Lecture_Verbal_Notes.md) |
-| **Blood corpuscle**<br>[`54:10` — `ELpIWtdwOnY`](https://youtu.be/ELpIWtdwOnY) | • ใช้ **Specific granule เท่านั้น** แบ่ง; Neutrophil มี **Tertiary gelatinase** ไวสุด ([16:23](https://youtu.be/ELpIWtdwOnY?t=983))<br>• **Wright stain** ดู **Area B**; Lab เน้น **Identify WBC** ไม่ถาม Reticulocyte ([33:06](https://youtu.be/ELpIWtdwOnY?t=1986), [51:15](https://youtu.be/ELpIWtdwOnY?t=3075))<br>• **Heme** -> Bilirubin + $Fe^{3+}$ vs **Globin** -> โปรตีน ([44:30](https://youtu.be/ELpIWtdwOnY?t=2670)) | [02_Blood_Lecture_Verbal_Notes.md](file:///home/antigravity/microanatomy_final/youtube_transcripts_dtan212/02_Blood_Lecture_Verbal_Notes.md) |
-| **Hemopoietic tissue**<br>[`58:43` — `asQR-8WuNM4`](https://youtu.be/asQR-8WuNM4) | • **Littoral cell** (Marrow) vs Kupffer; **Blood loss มากเกินไป -> กดสร้าง RBC** ([30:24](https://youtu.be/asQR-8WuNM4?t=1824))<br>• **Megakaryocyte = Mononucleated** หลายพู ([43:27](https://youtu.be/asQR-8WuNM4?t=2607)) + ระวังจุดต่างคำพูด **Golgi trans/cis** vs สไลด์แล็บ (`[35:55–37:10]`)<br>• **เก็บอ่านท้ายสุด** และแล็บออกเฉพาะตัวที่หน้าตาเด่นชัดเจน ([54:35](https://youtu.be/asQR-8WuNM4?t=3275)) | [03_Hemopoiesis_Lecture_Verbal_Notes.md](file:///home/antigravity/microanatomy_final/youtube_transcripts_dtan212/03_Hemopoiesis_Lecture_Verbal_Notes.md) |
-| **Muscle**<br>[`59:22` — `LgqG1MQAXa8`](https://youtu.be/LgqG1MQAXa8) | • หดตัว: **A band คงที่**, H & I แคบลง ([31:17](https://youtu.be/LgqG1MQAXa8?t=1877))<br>• **Triad "Hotdog"** (A–I) vs **Cardiac Diad** (Z-line); EM **ไม่ต้องแยก 3 junction ใน Intercalated disc** ([43:21](https://youtu.be/LgqG1MQAXa8?t=2601))<br>• แยก **Smooth vs Collagen** (ชมพูเข้มกว่า + นิวเคลียสอ้วนแน่น) ([48:18](https://youtu.be/LgqG1MQAXa8?t=2898)) | [04_Muscle_Lecture_Verbal_Notes.md](file:///home/antigravity/microanatomy_final/youtube_transcripts_dtan212/04_Muscle_Lecture_Verbal_Notes.md) |
-| **Nervous tissue 1 & 2**<br>[`zZE2nelugP8`](https://youtu.be/zZE2nelugP8) & [`DIKNBTYDWRA`](https://youtu.be/DIKNBTYDWRA) | • **3 กฎนิวเคลียสนิวรอน** (กลม + อ่อน/ขาว + Nucleolus เด่น) & แยก **Axon XS (แพ็คแน่น) vs Neuron (Cytoplasm กั้น)** ([40:13](https://youtu.be/DIKNBTYDWRA?t=2413))<br>• **Ruffini ใน PDL** ([50:35](https://youtu.be/zZE2nelugP8?t=3035)), **A-delta** (แปล๊บ) vs **C fiber** (ตื้อเรื้อรัง)<br>• หา **Node of Ranvier** ก่อน + **Neurokeratin network**; CNS Tracts **ไม่มี Schwann/CT sheaths** | [05_Nervous_Part1_and_Part2_Verbal_Notes.md](file:///home/antigravity/microanatomy_final/youtube_transcripts_dtan212/05_Nervous_Part1_and_Part2_Verbal_Notes.md) |
+| **Bone tissue (2)**<br>[`51:03` — `iOqNTppesuU`](https://youtu.be/iOqNTppesuU) | • **Hand-wrist X-ray** ดู Epiphyseal line สำหรับจัดฟัน ([05:52](https://youtu.be/iOqNTppesuU?t=352)) & **TMJ = Fibrocartilage** ([08:59](https://youtu.be/iOqNTppesuU?t=539))<br>• **Woven vs Mature** ต่างกันหนึ่งเดียวที่ **การเรียงตัวคอลลาเจน** ([14:43](https://youtu.be/iOqNTppesuU?t=883))<br>• **Modeling** (คนละที่) vs **Remodeling** (ที่เดียวกัน); **แยก Bone vs Cartilage** (แดง vs ม่วง, Lamella vs เนียน, มีเลือด vs ไม่มี) ([48:53](https://youtu.be/iOqNTppesuU?t=2933)) | [01_Bone_Lecture_Verbal_Notes.md](youtube_transcripts_dtan212/01_Bone_Lecture_Verbal_Notes.md) |
+| **Blood corpuscle**<br>[`54:10` — `ELpIWtdwOnY`](https://youtu.be/ELpIWtdwOnY) | • ใช้ **Specific granule เท่านั้น** แบ่ง; Neutrophil มี **Tertiary gelatinase** ไวสุด ([16:23](https://youtu.be/ELpIWtdwOnY?t=983))<br>• **Wright stain** ดู **Area B**; Lab เน้น **Identify WBC** ไม่ถาม Reticulocyte ([33:06](https://youtu.be/ELpIWtdwOnY?t=1986), [51:15](https://youtu.be/ELpIWtdwOnY?t=3075))<br>• **Heme** -> Bilirubin + $Fe^{3+}$ vs **Globin** -> โปรตีน ([44:30](https://youtu.be/ELpIWtdwOnY?t=2670)) | [02_Blood_Lecture_Verbal_Notes.md](youtube_transcripts_dtan212/02_Blood_Lecture_Verbal_Notes.md) |
+| **Hemopoietic tissue**<br>[`58:43` — `asQR-8WuNM4`](https://youtu.be/asQR-8WuNM4) | • **Littoral cell** (Marrow) vs Kupffer; **Blood loss มากเกินไป -> กดสร้าง RBC** ([30:24](https://youtu.be/asQR-8WuNM4?t=1824))<br>• **Megakaryocyte = Mononucleated** หลายพู ([43:27](https://youtu.be/asQR-8WuNM4?t=2607)) + ระวังจุดต่างคำพูด **Golgi trans/cis** vs สไลด์แล็บ (`[35:55–37:10]`)<br>• **เก็บอ่านท้ายสุด** และแล็บออกเฉพาะตัวที่หน้าตาเด่นชัดเจน ([54:35](https://youtu.be/asQR-8WuNM4?t=3275)) | [03_Hemopoiesis_Lecture_Verbal_Notes.md](youtube_transcripts_dtan212/03_Hemopoiesis_Lecture_Verbal_Notes.md) |
+| **Muscle**<br>[`59:22` — `LgqG1MQAXa8`](https://youtu.be/LgqG1MQAXa8) | • หดตัว: **A band คงที่**, H & I แคบลง ([31:17](https://youtu.be/LgqG1MQAXa8?t=1877))<br>• **Triad "Hotdog"** (A–I) vs **Cardiac Diad** (Z-line); EM **ไม่ต้องแยก 3 junction ใน Intercalated disc** ([43:21](https://youtu.be/LgqG1MQAXa8?t=2601))<br>• แยก **Smooth vs Collagen** (ชมพูเข้มกว่า + นิวเคลียสอ้วนแน่น) ([48:18](https://youtu.be/LgqG1MQAXa8?t=2898)) | [04_Muscle_Lecture_Verbal_Notes.md](youtube_transcripts_dtan212/04_Muscle_Lecture_Verbal_Notes.md) |
+| **Nervous tissue 1 & 2**<br>[`zZE2nelugP8`](https://youtu.be/zZE2nelugP8) & [`DIKNBTYDWRA`](https://youtu.be/DIKNBTYDWRA) | • **3 กฎนิวเคลียสนิวรอน** (กลม + อ่อน/ขาว + Nucleolus เด่น) & แยก **Axon XS (แพ็คแน่น) vs Neuron (Cytoplasm กั้น)** ([40:13](https://youtu.be/DIKNBTYDWRA?t=2413))<br>• **Ruffini ใน PDL** ([50:35](https://youtu.be/zZE2nelugP8?t=3035)), **A-delta** (แปล๊บ) vs **C fiber** (ตื้อเรื้อรัง)<br>• หา **Node of Ranvier** ก่อน + **Neurokeratin network**; CNS Tracts **ไม่มี Schwann/CT sheaths** | [05_Nervous_Part1_and_Part2_Verbal_Notes.md](youtube_transcripts_dtan212/05_Nervous_Part1_and_Part2_Verbal_Notes.md) |
 
 ---
 
@@ -112,9 +112,9 @@ flowchart TD
 
 เมื่อกลับมาเปิดทบทวนในรอบถัดไป ระบบ **Graphify (`1,180 nodes · 2,143 edges · 42 communities`)** จะช่วยให้ AI ค้นหาเฉพาะหัวข้อหรือกลไกที่ต้องการโดยลดการใช้โทเคนลงเฉลี่ย **`47.8x`** (`~1,646 tokens` ต่อคำถาม แทนการอ่านไฟล์สรุปทั้งหมด `~78,666 tokens`):
 
-- **แผนภาพกราฟความสัมพันธ์แบบโต้ตอบ (Interactive Browser Graph):** [graph.html](file:///home/antigravity/microanatomy_final/graphify-out/graph.html)
-- **รายงานภาพรวม (God Nodes & Cross-Chapter Bridges):** [GRAPH_REPORT.md](file:///home/antigravity/microanatomy_final/graphify-out/GRAPH_REPORT.md)
-- **สารบัญ Wiki 52 บทความ:** [index.md](file:///home/antigravity/microanatomy_final/graphify-out/wiki/index.md)
+- **แผนภาพกราฟความสัมพันธ์แบบโต้ตอบ (Interactive Browser Graph):** [graph.html](#subject=microanatomy&view=graph)
+- **รายงานภาพรวม (God Nodes & Cross-Chapter Bridges):** [GRAPH_REPORT.md](graphify/GRAPH_REPORT.md)
+- **สารบัญ Wiki 52 บทความ:** [index.md](graphify/GRAPH_REPORT.md)
 
 ```bash
 graphify query "Vagina vs Esophagus muscularis mucosae"

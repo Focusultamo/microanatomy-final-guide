@@ -1,22 +1,30 @@
 import { marked } from 'marked';
-import katex from 'katex';
-import 'katex/dist/katex.min.css';
-import mermaid from 'mermaid';
+import { escapeHtml, slugifyHeading, createLruMap, formatSeconds } from './utils.js';
 
-export const DEFAULT_YOUTUBE_TITLES = {
-  iOqNTppesuU: 'Bone Tissue (2) [06/10/69] — @DTMU58',
-  ELpIWtdwOnY: 'Blood Corpuscles [15/10/69] — @DTMU58',
-  'asQR-8WuNM4': 'Hemopoietic Tissue [29/10/69] — @DTMU58',
-  LgqG1MQAXa8: 'Muscle Tissue [04/11/69] — @DTMU58',
-  zZE2nelugP8: 'Nervous Tissue Part 1 [11/11/69] — @DTMU58',
-  DIKNBTYDWRA: 'Nervous Tissue Part 2 [13/11/69] — @DTMU58',
-};
+export { formatSeconds };
 
-export function formatSeconds(sec) {
-  const s = Math.max(0, Number(sec) || 0);
-  const mins = Math.floor(s / 60);
-  const rem = s % 60;
-  return `${String(mins).padStart(2, '0')}:${String(rem).padStart(2, '0')}`;
+let katexModulePromise = null;
+let mermaidModulePromise = null;
+let activeMermaidTheme = null;
+let mermaidSeq = 0;
+
+const mermaidSvgCache = createLruMap(80);
+
+function hasMathSyntax(str) {
+  return /\$\$[\s\S]+?\$\$|\$(?!\s)[^$\n]+?(?<!\s)\$/.test(str);
+}
+
+async function loadKatex() {
+  katexModulePromise ??= Promise.all([
+    import('katex'),
+    import('katex/dist/katex.min.css'),
+  ]).then(([mod]) => mod.default || mod);
+  return katexModulePromise;
+}
+
+async function loadMermaid() {
+  mermaidModulePromise ??= import('mermaid').then((mod) => mod.default || mod);
+  return mermaidModulePromise;
 }
 
 export function rewriteMarkdownPaths(raw, context = {}) {
@@ -24,79 +32,13 @@ export function rewriteMarkdownPaths(raw, context = {}) {
   const subjectDocs = Array.isArray(context.subjectDocs) ? context.subjectDocs : [];
   let text = raw;
 
-  // Artifact images -> ./subjects/<slug>/images/artifact/<file>
+  // Subject relative image references -> ./subjects/<slug>/images/<file>
   text = text.replace(
-    /(?:file:\/\/)?\/home\/antigravity\/\.gemini\/jetski\/brain\/v1\/default\/jetski_remote_agents_3p_devbox\/fd9fa1e8-4226-4c2f-ac14-3138c3540813\/images\/([A-Za-z0-9_.-]+)/g,
-    `./subjects/${slug}/images/artifact/$1`
-  );
-
-  // Workspace images -> ./subjects/<slug>/images/<dtan212|dtan203>/<file>
-  text = text.replace(
-    /(?:file:\/\/\/home\/antigravity\/microanatomy_final\/|\.\.\/|\.\/)?assets\/images\/(dtan212|dtan203)\/([A-Za-z0-9_.-]+)/g,
-    `./subjects/${slug}/images/$1/$2`
-  );
-
-  // Generic subject relative images: images/... or ../images/... or ./images/... (for any future subject)
-  text = text.replace(
-    /(!\[[^\]]*\]\()(?:\.\.\/|\.\/)?images\/([^)\s]+)\)/g,
+    /(!\[[^\]]*\]\()(?:\.\.\/|\.\/)?(?:assets\/)?images\/([^)\s]+)\)/g,
     `$1./subjects/${slug}/images/$2)`
   );
 
-  // Generic assets/images/... for future subjects
-  text = text.replace(
-    /(!\[[^\]]*\]\()(?:\.\.\/|\.\/)?assets\/images\/([^)\s]+)\)/g,
-    `$1./subjects/${slug}/images/$2)`
-  );
-
-  // Master Guide & Index links -> #subject=<slug>&doc=<id>
-  text = text.replace(
-    /file:\/\/\/home\/antigravity\/\.gemini\/jetski\/brain\/v1\/default\/jetski_remote_agents_3p_devbox\/fd9fa1e8-4226-4c2f-ac14-3138c3540813\/Microanatomy_Final_High_Yield_Master_Guide\.md(?:#[^)\s]*)?/g,
-    `#subject=${slug}&doc=master-guide`
-  );
-  text = text.replace(
-    /file:\/\/\/home\/antigravity\/microanatomy_final\/README_MASTER_INDEX\.md(?:#[^)\s]*)?/g,
-    `#subject=${slug}&doc=master-index`
-  );
-
-  // DTAN212, DTAN203, YouTube verbal links -> #subject=<slug>&doc=<id>
-  text = text.replace(
-    /file:\/\/\/home\/antigravity\/microanatomy_final\/summaries_dtan212_tissues\/([A-Za-z0-9_.-]+)\.md(?:#[^)\s]*)?/g,
-    `#subject=${slug}&doc=dtan212-$1`
-  );
-  text = text.replace(
-    /file:\/\/\/home\/antigravity\/microanatomy_final\/summaries_dtan203_organs\/([A-Za-z0-9_.-]+)\.md(?:#[^)\s]*)?/g,
-    `#subject=${slug}&doc=dtan203-$1`
-  );
-  text = text.replace(
-    /file:\/\/\/home\/antigravity\/microanatomy_final\/youtube_transcripts_dtan212\/([A-Za-z0-9_.-]+)\.md(?:#[^)\s]*)?/g,
-    `#subject=${slug}&doc=yt-$1`
-  );
-
-  // Graphify report / html / wiki / json links
-  text = text.replace(
-    /file:\/\/\/home\/antigravity\/microanatomy_final\/graphify-out\/GRAPH_REPORT\.md/g,
-    `#subject=${slug}&doc=graphify-report`
-  );
-  text = text.replace(
-    /file:\/\/\/home\/antigravity\/microanatomy_final\/graphify-out\/graph\.html/g,
-    `#subject=${slug}&doc=graph-viewer`
-  );
-  text = text.replace(
-    /file:\/\/\/home\/antigravity\/microanatomy_final\/graphify-out\/wiki\/index\.md/g,
-    `#subject=${slug}&doc=graphify-report`
-  );
-  text = text.replace(
-    /file:\/\/\/home\/antigravity\/microanatomy_final\/graphify-out\/graph\.json/g,
-    `./subjects/${slug}/graphify/graph.json`
-  );
-
-  // Relative microanatomy folder links
-  text = text.replace(/\((?:\.\.\/|\.\/)?summaries_dtan212_tissues\/([A-Za-z0-9_.-]+)\.md\)/g, `(#subject=${slug}&doc=dtan212-$1)`);
-  text = text.replace(/\((?:\.\.\/|\.\/)?summaries_dtan203_organs\/([A-Za-z0-9_.-]+)\.md\)/g, `(#subject=${slug}&doc=dtan203-$1)`);
-  text = text.replace(/\((?:\.\.\/|\.\/)?youtube_transcripts_dtan212\/([A-Za-z0-9_.-]+)\.md\)/g, `(#subject=${slug}&doc=yt-$1)`);
-  text = text.replace(/\((?:\.\.\/|\.\/)?README_MASTER_INDEX\.md\)/g, `(#subject=${slug}&doc=master-index)`);
-
-  // Generic relative .md links inside any subject -> resolve against subjectDocs
+  // Relative .md links inside a subject -> #subject=<slug>&doc=<id>[&h=<anchor>]
   if (subjectDocs.length) {
     text = text.replace(/(\[[^\]]+\]\()([^)\s#]+?\.md)(#[^)\s]*)?\)/g, (full, prefix, mdTarget, hashPart = '') => {
       if (/^(?:https?:|file:|#)/i.test(mdTarget)) return full;
@@ -107,7 +49,8 @@ export function rewriteMarkdownPaths(raw, context = {}) {
         subjectDocs.find((d) => d.relPath.endsWith(`/${cleaned}`)) ||
         subjectDocs.find((d) => d.relPath.split('/').pop() === base);
       if (hit) {
-        return `${prefix}#subject=${slug}&doc=${hit.id})`;
+        const hAnchor = hashPart ? `&h=${encodeURIComponent(hashPart.slice(1))}` : '';
+        return `${prefix}#subject=${slug}&doc=${hit.id}${hAnchor})`;
       }
       return full;
     });
@@ -116,13 +59,14 @@ export function rewriteMarkdownPaths(raw, context = {}) {
   return text;
 }
 
-function renderInlineAndBlockMath(source, katexHtmlStore) {
-  let out = source;
+async function renderInlineAndBlockMath(source, katexHtmlStore) {
+  let out = source.replace(/\\\$/g, 'ESCAPEDDOLLARTOKEN');
+  if (!hasMathSyntax(out)) {
+    return out;
+  }
 
-  // Escape literal \$ before math detection
-  out = out.replace(/\\\$/g, 'ESCAPEDDOLLARTOKEN');
+  const katex = await loadKatex();
 
-  // Display math $$...$$
   out = out.replace(/\$\$\s*\n?([\s\S]+?)\n?\s*\$\$/g, (_, expr) => {
     const idx = katexHtmlStore.length;
     try {
@@ -134,12 +78,11 @@ function renderInlineAndBlockMath(source, katexHtmlStore) {
         })
       );
     } catch {
-      katexHtmlStore.push(`<pre>${expr}</pre>`);
+      katexHtmlStore.push(`<pre>${escapeHtml(expr)}</pre>`);
     }
     return `\n\nKATEXBLOCK${idx}TOKEN\n\n`;
   });
 
-  // Inline math $...$
   out = out.replace(/\$(?!\s)([^$\n]+?)(?<!\s)\$/g, (full, expr) => {
     if (/^\d[\d,.\s]*$/.test(expr.trim())) {
       return full;
@@ -154,7 +97,7 @@ function renderInlineAndBlockMath(source, katexHtmlStore) {
         })
       );
     } catch {
-      katexHtmlStore.push(`<code>${expr}</code>`);
+      katexHtmlStore.push(`<code>${escapeHtml(expr)}</code>`);
     }
     return `KATEXINLINE${idx}TOKEN`;
   });
@@ -162,7 +105,7 @@ function renderInlineAndBlockMath(source, katexHtmlStore) {
   return out;
 }
 
-function parseInlineMarkdownWithMath(mdSnippet) {
+async function parseInlineMarkdownWithMath(mdSnippet) {
   const katexStore = [];
   const inlineCodeStore = [];
 
@@ -172,7 +115,7 @@ function parseInlineMarkdownWithMath(mdSnippet) {
     return `INLINECODECAP${id}TOKEN`;
   });
 
-  work = renderInlineAndBlockMath(work, katexStore);
+  work = await renderInlineAndBlockMath(work, katexStore);
   work = work.replace(/INLINECODECAP(\d+)TOKEN/g, (_, i) => inlineCodeStore[Number(i)]);
   work = work.replace(/ESCAPEDDOLLARTOKEN/g, '$');
 
@@ -182,31 +125,25 @@ function parseInlineMarkdownWithMath(mdSnippet) {
   return html;
 }
 
-function escapeHtml(str) {
-  return String(str)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
-}
-
-function buildCarouselHtml(rawBlock, carouselIdx) {
+async function buildCarouselHtml(rawBlock, carouselIdx) {
   const slideParts = rawBlock
     .split(/<!--\s*slide\s*-->/i)
     .map((s) => s.trim())
     .filter(Boolean);
 
-  const slides = slideParts.map((part) => {
-    let imgSrc = '';
-    let imgAlt = '';
-    const remainder = part.replace(/!\[([^\]]*)\]\(([^)]+)\)/, (_, alt, src) => {
-      imgAlt = alt.trim();
-      imgSrc = src.trim();
-      return '';
-    });
-    const captionHtml = parseInlineMarkdownWithMath(remainder.trim());
-    return { imgSrc, imgAlt, captionHtml };
-  });
+  const slides = await Promise.all(
+    slideParts.map(async (part) => {
+      let imgSrc = '';
+      let imgAlt = '';
+      const remainder = part.replace(/!\[([^\]]*)\]\(([^)]+)\)/, (_, alt, src) => {
+        imgAlt = alt.trim();
+        imgSrc = src.trim();
+        return '';
+      });
+      const captionHtml = await parseInlineMarkdownWithMath(remainder.trim());
+      return { imgSrc, imgAlt, captionHtml };
+    })
+  );
 
   if (!slides.length) return '';
 
@@ -215,7 +152,7 @@ function buildCarouselHtml(rawBlock, carouselIdx) {
     .map(
       (s, i) => `
       <button type="button" class="carousel-thumb ${i === 0 ? 'is-active' : ''}" data-slide-idx="${i}" aria-label="ดูสไลด์ที่ ${i + 1}">
-        <img src="${escapeHtml(s.imgSrc)}" alt="${escapeHtml(s.imgAlt || `Slide ${i + 1}`)}" loading="lazy" />
+        <img src="${escapeHtml(s.imgSrc)}" alt="${escapeHtml(s.imgAlt || `Slide ${i + 1}`)}" loading="lazy" decoding="async" />
       </button>`
     )
     .join('');
@@ -233,25 +170,25 @@ function buildCarouselHtml(rawBlock, carouselIdx) {
       </div>
     </div>
     <div class="carousel-stage">
-      <img class="carousel-main-img" src="${escapeHtml(first.imgSrc)}" alt="${escapeHtml(first.imgAlt)}" loading="eager" />
+      <img class="carousel-main-img" src="${escapeHtml(first.imgSrc)}" alt="${escapeHtml(first.imgAlt)}" loading="eager" decoding="async" />
     </div>
     <div class="carousel-caption">${first.captionHtml}</div>
     <div class="carousel-thumbs">${thumbsHtml}</div>
   </section>`;
 }
 
-export function renderMarkdownDocument(rawMarkdown, context = {}) {
+export async function renderMarkdownDocument(rawMarkdown, context = {}) {
   let text = rewriteMarkdownPaths(rawMarkdown, context);
 
-  const carousels = [];
+  const carouselBodies = [];
   const mermaidBlocks = [];
   const codeBlocks = [];
   const inlineCodeSpans = [];
   const katexStore = [];
 
   text = text.replace(/````carousel\s*\n([\s\S]*?)````/g, (_, body) => {
-    const id = carousels.length;
-    carousels.push(buildCarouselHtml(body, id));
+    const id = carouselBodies.length;
+    carouselBodies.push(body);
     return `\n\nCAROUSELSLOT${id}TOKEN\n\n`;
   });
 
@@ -273,7 +210,10 @@ export function renderMarkdownDocument(rawMarkdown, context = {}) {
     return `INLINECODE${id}TOKEN`;
   });
 
-  text = renderInlineAndBlockMath(text, katexStore);
+  text = await renderInlineAndBlockMath(text, katexStore);
+  const carousels = await Promise.all(
+    carouselBodies.map((body, idx) => buildCarouselHtml(body, idx))
+  );
 
   text = text.replace(/INLINECODE(\d+)TOKEN/g, (_, i) => inlineCodeSpans[Number(i)]);
   text = text.replace(/CODEBLOCK(\d+)TOKEN/g, (_, i) => codeBlocks[Number(i)]);
@@ -300,7 +240,10 @@ export function renderMarkdownDocument(rawMarkdown, context = {}) {
   return { html };
 }
 
-function initMermaidTheme(theme) {
+function initMermaidTheme(mermaid, theme) {
+  if (activeMermaidTheme === theme) return;
+  activeMermaidTheme = theme;
+
   if (theme === 'dark') {
     mermaid.initialize({
       startOnLoad: false,
@@ -338,23 +281,38 @@ function initMermaidTheme(theme) {
   }
 }
 
-let mermaidSeq = 0;
-
 export async function renderMermaidCards(container, theme) {
   const cards = Array.from(container.querySelectorAll('.mermaid-card'));
   if (!cards.length) return;
-  initMermaidTheme(theme);
 
+  const pending = [];
   for (const card of cards) {
     const def = card.dataset.mermaidDef || '';
     const target = card.querySelector('.mermaid-svg-wrap');
     if (!def || !target) continue;
+
+    const cacheKey = `${theme}::${def}`;
+    const cachedSvg = mermaidSvgCache.get(cacheKey);
+    if (cachedSvg) {
+      target.innerHTML = cachedSvg;
+    } else {
+      pending.push({ def, target, cacheKey });
+    }
+  }
+
+  if (!pending.length) return;
+
+  const mermaid = await loadMermaid();
+  initMermaidTheme(mermaid, theme);
+
+  for (const item of pending) {
     try {
       const renderId = `mermaid-svg-${++mermaidSeq}`;
-      const { svg } = await mermaid.render(renderId, def);
-      target.innerHTML = svg;
+      const { svg } = await mermaid.render(renderId, item.def);
+      mermaidSvgCache.set(item.cacheKey, svg);
+      item.target.innerHTML = svg;
     } catch (err) {
-      target.innerHTML = `<pre>${escapeHtml(def)}</pre><p style="color:var(--caution-border);font-size:12px;">Mermaid parse note: ${escapeHtml(err?.message || String(err))}</p>`;
+      item.target.innerHTML = `<pre>${escapeHtml(item.def)}</pre><p class="mermaid-error-note">Mermaid parse note: ${escapeHtml(err?.message || String(err))}</p>`;
     }
   }
 }
@@ -367,8 +325,9 @@ const ALERT_LABELS = {
   CAUTION: 'ระวังสับสน (Caution)',
 };
 
-export async function hydrateRenderedArticle(container, theme, callbacks) {
-  const ytTitleMap = { ...DEFAULT_YOUTUBE_TITLES, ...(callbacks.youtubeTitles || {}) };
+export async function hydrateRenderedArticle(container, theme, callbacks = {}) {
+  const ytTitleMap = callbacks.youtubeTitles || {};
+  const fallbackCaption = callbacks.subjectTitle || 'Study Slide';
 
   // 1. Transform GitHub Alert blockquotes
   const quotes = Array.from(container.querySelectorAll('blockquote'));
@@ -410,7 +369,7 @@ export async function hydrateRenderedArticle(container, theme, callbacks) {
     wrap.appendChild(tbl);
   }
 
-  // 3. Upgrade internal subject/doc links & YouTube timestamp pills
+  // 3. Upgrade internal links, raw source links & YouTube timestamp pills
   const links = Array.from(container.querySelectorAll('a[href]'));
   for (const a of links) {
     const href = a.getAttribute('href') || '';
@@ -423,16 +382,19 @@ export async function hydrateRenderedArticle(container, theme, callbacks) {
           subjectSlug: params.get('subject') || '',
           docId: params.get('doc') || '',
           headingId: params.get('h') || '',
+          view: params.get('view') || '',
         });
       });
       continue;
     }
 
-    if (href.startsWith('file://')) {
+    if (href.startsWith('#raw-source:') || href.startsWith('file://')) {
       a.addEventListener('click', (e) => {
         e.preventDefault();
-        const base = href.split('/').pop();
-        alert(`ไฟล์ต้นฉบับ "${base}" ถูกสกัดและกลั่นเนื้อหาไว้ในบทสรุปทั้งหมดแล้วครับ (ดูไฟล์ต้นฉบับได้ที่คลังบนเครื่องเซิร์ฟเวอร์)`);
+        const base = href.startsWith('#raw-source:')
+          ? href.slice('#raw-source:'.length)
+          : href.split('/').pop();
+        callbacks.onNotify?.(`ไฟล์ต้นฉบับ "${base}" ถูกสกัดเนื้อหาไว้ในบทสรุปทั้งหมดแล้ว`);
       });
       continue;
     }
@@ -446,7 +408,6 @@ export async function hydrateRenderedArticle(container, theme, callbacks) {
       pill.className = 'yt-timestamp-pill';
       pill.dataset.videoId = videoId;
       pill.dataset.startSec = String(startSec);
-      pill.dataset.originalHref = href;
       pill.title = `เปิดคลิป ${ytTitleMap[videoId] || videoId} ที่เวลา ${formatSeconds(startSec)}`;
 
       const labelText = a.textContent.trim();
@@ -456,7 +417,6 @@ export async function hydrateRenderedArticle(container, theme, callbacks) {
           videoId,
           startSec,
           title: ytTitleMap[videoId] || `Lecture Clip (${videoId})`,
-          originalHref: href,
         });
       });
       a.replaceWith(pill);
@@ -509,7 +469,10 @@ export async function hydrateRenderedArticle(container, theme, callbacks) {
     const openCurrentZoom = () => {
       const cur = slides[Number(widget.dataset.current || 0)];
       if (cur) {
-        callbacks.onZoomImage?.({ src: cur.imgSrc, caption: cur.imgAlt || `Slide ${Number(widget.dataset.current || 0) + 1}` });
+        callbacks.onZoomImage?.({
+          src: cur.imgSrc,
+          caption: cur.imgAlt || `Slide ${Number(widget.dataset.current || 0) + 1}`,
+        });
       }
     };
     zoomBtn?.addEventListener('click', openCurrentZoom);
@@ -535,30 +498,25 @@ export async function hydrateRenderedArticle(container, theme, callbacks) {
     );
   }
 
-  // 5. Make regular micrograph images zoomable
+  // 5. Make article images lazy + async + zoomable
   const imgs = Array.from(container.querySelectorAll('img')).filter(
     (img) => !img.closest('.carousel-widget')
   );
   for (const img of imgs) {
     img.loading = 'lazy';
+    img.decoding = 'async';
     img.addEventListener('click', () => {
-      callbacks.onZoomImage?.({ src: img.src, caption: img.alt || 'Microanatomy Slide' });
+      callbacks.onZoomImage?.({ src: img.src, caption: img.alt || fallbackCaption });
     });
   }
 
-  // 6. Build TOC headings with unique IDs
+  // 6. Build TOC headings synchronously & notify immediately
   const headings = Array.from(container.querySelectorAll('h1, h2, h3'));
   const usedIds = new Set();
   const tocItems = [];
   headings.forEach((h, index) => {
     const raw = h.textContent.trim();
-    let slug = raw
-      .toLowerCase()
-      .replace(/[^\w\u0E00-\u0E7F\s-]/g, '')
-      .trim()
-      .replace(/\s+/g, '-')
-      .slice(0, 64);
-    if (!slug) slug = `section-${index + 1}`;
+    const slug = slugifyHeading(raw) || `section-${index + 1}`;
     let unique = slug;
     let suffix = 2;
     while (usedIds.has(unique)) {
@@ -573,7 +531,9 @@ export async function hydrateRenderedArticle(container, theme, callbacks) {
     });
   });
 
-  // 7. Render Mermaid diagrams & wire zoom buttons
+  callbacks.onTocReady?.(tocItems);
+
+  // 7. Lazy-render Mermaid diagrams & wire zoom buttons
   await renderMermaidCards(container, theme);
   const mCards = Array.from(container.querySelectorAll('.mermaid-card'));
   for (const card of mCards) {

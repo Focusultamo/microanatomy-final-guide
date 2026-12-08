@@ -190,7 +190,7 @@
 
 ### 3.1 ภาพรวมเปรียบเทียบกล้ามเนื้อ 3 ชนิด (`ch04_muscle_3types_overview.png`)
 
-![Muscle 3 Types Overview](../assets/images/dtan212/ch04_muscle_3types_overview.png)
+![Muscle 3 Types Overview](images/dtan212/ch04_muscle_3types_overview.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **คอลัมน์ซ้าย (Skeletal Muscle):** ภาพ LM และภาพวาดแสดงเส้นใย **ทรงกระบอกยาวตรง (Long cylindrical)** เรียงขนานกันไม่แตกแขนง, เห็น **ลายขวาง (Cross-striations)** เด่นชัด, และ **นิวเคลียสรูปไข่หลายอันวางชิดขอบเซลล์ (Peripheral multinucleated)**; ด้านล่างแสดงตำแหน่งเกาะกระดูกเพื่อการเคลื่อนไหวแบบ Voluntary
@@ -201,7 +201,7 @@
 
 ### 3.2 ภาพ EM และแผนผังแถบ Sarcomere (`ch04_sarcomere_em_bands.png`)
 
-![Sarcomere EM and Bands](../assets/images/dtan212/ch04_sarcomere_em_bands.png)
+![Sarcomere EM and Bands](images/dtan212/ch04_sarcomere_em_bands.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพ EM ด้านซ้ายบน & แผนภาพด้านล่างซ้าย:** แสดง **1 Sarcomere** ขอบเขตตั้งแต่ **Z-line ถึง Z-line**; ตรงกลางมีแถบเข้ม **A band** (หนาเท่าความยาว Thick myosin filaments + ส่วนซ้อนทับ Thin actin filaments) โดยมีแถบสีจาง **H band** อยู่กึ่งกลาง A band และเส้นทึบ **M line** ผ่ากลาง H band; ขนาบสองข้างด้วยแถบสีจาง **I band** ที่ถูกผ่าครึ่งโดย **Z-line**
@@ -216,7 +216,7 @@
 
 ### 3.3 ภาพระบบ SR, T-tubule และ Triad ในกล้ามเนื้อลาย (`ch04_sarcoplasmic_reticulum_triad.png`)
 
-![Sarcoplasmic Reticulum and Triad](../assets/images/dtan212/ch04_sarcoplasmic_reticulum_triad.png)
+![Sarcoplasmic Reticulum and Triad](images/dtan212/ch04_sarcoplasmic_reticulum_triad.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **โมเดล 3 มิติขวาบน (Netter):** สังเกตท่อสีชมพูอมขาวที่พาดขวางรอบแต่ละ Myofibril คือ **T-tubule** (เกิดจากการเว้าตัวเข้าของ **Sarcolemma**) ขนาบสองข้างด้วยถุงปลายโป่ง **Terminal cisternae (TC)** ของ **SR** ที่เชื่อมโยงเป็นร่างแหคลุม A และ I bands — ทั้งชุด (TC + T-tubule + TC) เรียกว่า **Triad** (*ลายมืออาจารย์: "เหมือน Hot Dog"*), ตั้งอยู่ที่ตำแหน่ง **A–I junction**; ด้านข้างระหว่าง Myofibrils มี **Mitochondria** เรียงราย
@@ -254,7 +254,7 @@ flowchart TD
 
 ### 3.5 ภาพชั้นเนื้อเยื่อเกี่ยวพันหุ้มกล้ามเนื้อลาย (`ch04_skeletal_ct_layers.png`)
 
-![Skeletal Muscle CT Layers](../assets/images/dtan212/ch04_skeletal_ct_layers.png)
+![Skeletal Muscle CT Layers](images/dtan212/ch04_skeletal_ct_layers.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **แผนภาพ 3 มิติทางซ้าย (Junqueira):** ไล่จากนอกเข้าใน: **Tendon / Deep fascia** ต่อเนื่องเป็น **Epimysium** หุ้ม **กล้ามเนื้อทั้งมัด** → แบ่งออกเป็นมัดย่อยคือ **Fascicle** ซึ่งหุ้มด้วย **Perimysium** (มีเส้นเลือด **BV** และเส้นประสาท **nerve** วิ่งผ่าน) → ภายใน Fascicle มีแต่ละเซลล์ (**Muscle fiber**) หุ้มด้วย **Endomysium** และภายในเซลล์มีแท่ง **Myofibrils**
@@ -267,7 +267,7 @@ flowchart TD
 
 ### 3.6 ภาพกล้ามเนื้อหัวใจ: Intercalated Disc & Diad (`ch04_cardiac_intercalated_disc.png`)
 
-![Cardiac Muscle Diad and Intercalated Disc](../assets/images/dtan212/ch04_cardiac_intercalated_disc.png)
+![Cardiac Muscle Diad and Intercalated Disc](images/dtan212/ch04_cardiac_intercalated_disc.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **โมเดลด้านบนขวา & ภาพขยาย Diad:** แสดง **T-tubule สีฟ้าอมเขียวขนาดใหญ่** พาดตรงตำแหน่ง **Z-line** มี **Terminal cisterna ของ SR** ขนาบเพียง **1 ด้าน** เกิดเป็น **Diad (Dyad)** (*ลายมืออาจารย์: "เหมือนเท้าเหยียบท่อ ≠ Hotdog"* เทียบกับ Triad ด้านล่างขวาของ Skeletal muscle!)
@@ -279,7 +279,7 @@ flowchart TD
 
 ### 3.7 ภาพกล้ามเนื้อเรียบ: Smooth vs Collagen & Filament Lattice (`ch04_smooth_muscle_filaments_dense_bodies.png`)
 
-![Smooth Muscle Filaments and Histology](../assets/images/dtan212/ch04_smooth_muscle_filaments_dense_bodies.png)
+![Smooth Muscle Filaments and Histology](images/dtan212/ch04_smooth_muscle_filaments_dense_bodies.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพวาดเซลล์ขวาบน:** เซลล์รูปกระสวย **ไม่มีลายขวาง**, นิวเคลียสเดี่ยว **In the center**, เส้นใย **Thick – thin filaments** พาดเฉียงไขว้ไปมาตามยาวและแนวทแยงทั่วเซลล์
@@ -290,7 +290,7 @@ flowchart TD
 
 ### 3.8 ภาพ EM และกลไก Caveolae ในกล้ามเนื้อเรียบ (`ch04_smooth_muscle_caveolae.png`)
 
-![Smooth Muscle Caveolae and Dense Bodies](../assets/images/dtan212/ch04_smooth_muscle_caveolae.png)
+![Smooth Muscle Caveolae and Dense Bodies](images/dtan212/ch04_smooth_muscle_caveolae.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพวาดขวาบน (Histology & Cell Biology):** แสดงโครงสร้างเฉพาะครบชุดของ Smooth muscle: **Basal lamina** ล้อมเซลล์, **Cytoplasmic dense body** และ **Plasma membrane dense body** (เทียบเท่า Z-disc ยึด Actin-myosin bundle), **Gap junction** เชื่อมเซลล์ข้างเคียง, และ **Caveola / Pinocytotic vesicle** เว้าจากเยื่อหุ้มเซลล์

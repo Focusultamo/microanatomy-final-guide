@@ -209,7 +209,7 @@
 
 ### ภาพที่ 1: ระบบไหลเวียน Hypothalamo-hypophyseal Portal System ของต่อมใต้สมองส่วนหน้า
 
-![Pituitary Portal System](../assets/images/dtan203/ch14_pituitary_portal_system.png)
+![Pituitary Portal System](images/dtan203/ch14_pituitary_portal_system.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **Hypothalamus Nucleus (ด้านบน):** ตัวเซลล์ประสาท neurosecretory ใน hypothalamus สร้าง **Releasing Factors / Inhibiting Factors (RF/IF)** และส่งลงมาตามปลายแอกซอน
@@ -221,7 +221,7 @@
 
 ### ภาพที่ 2: การจำแนกเซลล์ของ Anterior Lobe (Pars Distalis) บน EM, H&E และ Special Stain
 
-![Pars Distalis Chromophils](../assets/images/dtan203/ch14_pars_distalis_chromophils.png)
+![Pars Distalis Chromophils](images/dtan203/ch14_pars_distalis_chromophils.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ตารางสรุปด้านซ้าย (แบ่ง 3 กลุ่มตาม Staining affinity):**
@@ -254,7 +254,7 @@ flowchart TD
 
 ### ภาพที่ 3: โครงสร้าง Pars Nervosa — Unmyelinated Axons, Herring Bodies และ Pituicytes
 
-![Pars Nervosa and Herring Bodies](../assets/images/dtan203/ch14_pars_nervosa_herring_bodies.png)
+![Pars Nervosa and Herring Bodies](images/dtan203/ch14_pars_nervosa_herring_bodies.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพ EM ด้านขวาบน:** แสดง **Herring body** ขนาดใหญ่ภายในมี neurosecretory vesicles (บรรจุ Oxytocin หรือ ADH) อัดแน่นเป็นเม็ดกลมสีดำ
@@ -268,7 +268,7 @@ flowchart TD
 
 ### ภาพที่ 4: ต่อมไทรอยด์ — Follicular Cells, Colloid (Scalloped Edge) และกลไกสร้าง T3, T4
 
-![Thyroid Follicles and Mechanism](../assets/images/dtan203/ch14_thyroid_follicles_c_cells.png)
+![Thyroid Follicles and Mechanism](images/dtan203/ch14_thyroid_follicles_c_cells.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพ H&E ด้านล่างซ้าย-กลาง:** แสดง **Thyroid follicles** บุด้วย **Follicular cells** ล้อมรอบ **Colloid** สีชมพู (Extracellular storage ของ *inactive* T3/T4) แทรกด้วยหลอดเลือด (**BV**) โดยในภาพขยายตรงกลางแสดง **Scalloped edge** (ขอบ colloid หยักเป็นฟันปลาจากการดูดกลับ colloid droplets เมื่อถูกกระตุ้นด้วย TSH = Active state!) และช่องว่าง **retracted after fixation**
@@ -280,7 +280,7 @@ flowchart TD
 
 ### ภาพที่ 5: ต่อมพาราไทรอยด์ — Principal (Chief) Cells, Oxyphil Cells และ Adipose Tissue
 
-![Parathyroid Chief and Oxyphil Cells](../assets/images/dtan203/ch14_parathyroid_chief_oxyphil.png)
+![Parathyroid Chief and Oxyphil Cells](images/dtan203/ch14_parathyroid_chief_oxyphil.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **แผนภาพกลไกตรงกลางด้านบน:** แสดงบทบาทของ **↑ PTH** ต่อ 3 อวัยวะเพื่อ **↑ Blood Ca²⁺**: (1) **Bone** เพิ่ม bone resorption & Ca²⁺ efflux, (2) **Kidney** เพิ่มการสร้าง 1,25-(OH)₂-Vit D, เพิ่ม Ca²⁺ reabsorption และลด PO₄³⁻ reabsorption, (3) **Intestine** เพิ่มการดูดซึม Ca²⁺ และ PO₄³⁻
@@ -293,7 +293,7 @@ flowchart TD
 
 ### ภาพที่ 6: ต่อมหมวกไตชั้นนอก (Adrenal Cortex: ZG, ZF, ZR) และ Spongiocytes
 
-![Adrenal Cortex Zones](../assets/images/dtan203/ch14_adrenal_cortex_zones.png)
+![Adrenal Cortex Zones](images/dtan203/ch14_adrenal_cortex_zones.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพรวมลำดับชั้นด้านล่างขวา (diFiore's):** ไล่จาก **Capsule** (ด้านบน) ลงสู่ **Medulla** (ด้านล่าง) เห็นขอบเขต 3 ชั้นชัดเจน:
@@ -331,7 +331,7 @@ flowchart LR
 
 ### ภาพที่ 7: ตับอ่อนส่วนไร้ท่อ (Islets of Langerhans) และการย้อม Immunofluorescence (Mouse vs Human)
 
-![Islets of Langerhans Immunofluorescence](../assets/images/dtan203/ch14_islets_of_langerhans_immuno.png)
+![Islets of Langerhans Immunofluorescence](images/dtan203/ch14_islets_of_langerhans_immuno.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ตารางสรุปด้านบน:**

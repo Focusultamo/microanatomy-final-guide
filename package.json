@@ -1,11 +1,12 @@
 {
   "name": "web_reader",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "type": "module",
   "scripts": {
     "sync": "node scripts/sync-content.mjs && node scripts/build-registry.mjs",
     "registry": "node scripts/build-registry.mjs",
+    "optimize:images": "python3 scripts/optimize-images.py",
     "subject:list": "node scripts/manage-subject.mjs list",
     "subject:add": "node scripts/manage-subject.mjs add",
     "subject:remove": "node scripts/manage-subject.mjs remove",

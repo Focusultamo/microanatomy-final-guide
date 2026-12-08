@@ -173,7 +173,7 @@ flowchart TD
 
 ### Spotter 1: Ground Bone Section — Cross & Longitudinal Section (กระดูกทึบแบบขัดบาง)
 
-![](../assets/images/dtan212/ch01_ground_section_osteon.png)
+![](images/dtan212/ch01_ground_section_osteon.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพซ้าย (Cross section):** สังเกตเนื้อพื้นสีเหลือง-น้ำตาลโปร่งแสง ไม่มีสีชมพู-ม่วงของ H&E → ฟันธงทันทีว่าเป็น **Ground section**
@@ -192,7 +192,7 @@ flowchart TD
 
 ### Spotter 2: Decalcified Compact Bone — LM & TEM (กระดูกทึบแบบละลายแคลเซียม)
 
-![](../assets/images/dtan212/lab212_decalcified_osteon_lm_tem.png)
+![](images/dtan212/lab212_decalcified_osteon_lm_tem.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพซ้าย (Light Microscopy, H&E):** เนื้อกระดูกติดสีชมพู (Organic matrix: Type I collagen) แสดงว่าผ่านการ **Decalcification** แล้ว:
@@ -208,7 +208,7 @@ flowchart TD
 
 ### Spotter 3: Endochondral (Intracartilaginous) Ossification — 5 Zones of Epiphyseal Plate
 
-![](../assets/images/dtan212/ch01_endochondral_ossification_5zones.png)
+![](images/dtan212/ch01_endochondral_ossification_5zones.webp)
 
 **Landmark-by-Landmark Walkthrough (ไล่จากบน [Epiphysis] ลงล่าง [Diaphysis]):**
 1. **Zone 1 — Zone of reserve cartilage:** กระดูกอ่อน Hyaline ดั้งเดิม เซลล์ Chondrocytes อยู่เดี่ยวๆ กระจัดกระจายในเมทริกซ์สีฟ้า-ม่วงอ่อน ยังไม่เรียงแถว
@@ -221,7 +221,7 @@ flowchart TD
 
 ### Spotter 4: Peripheral Blood Smear (Wright-Giemsa) — แยก 5 WBCs + Band Neutrophil + Platelet
 
-![](../assets/images/dtan212/lab212_blood_smear_5wbc.png)
+![](images/dtan212/lab212_blood_smear_5wbc.webp)
 
 **Landmark-by-Landmark Walkthrough (เทียบขนาดกับ RBC รอบข้าง ~7.5 µm เสมอ!):**
 1. **มุมบนซ้าย (Upper-left):** นิวเคลียสรูปตัว **U / เกือกม้า ความกว้างสม่ำเสมอ** ยังไม่คอดแบ่งเป็นพู, ไซโตพลาสซึมชมพูอมม่วงจาง → **Band (Stab) Neutrophil** (และห่างไปทางขวาประมาณ 2 นาฬิกาของเซลล์นี้คือ **Platelet** ชิ้นเล็กจิ๋ว ~2–3 µm สีม่วงเข้ม ไม่มีนิวเคลียส!)
@@ -235,7 +235,7 @@ flowchart TD
 
 ### Spotter 5: Cardiac Muscle (Cross & Longitudinal Section + 3D Ultrastructure)
 
-![](../assets/images/dtan212/lab212_cardiac_muscle_lm.png)
+![](images/dtan212/lab212_cardiac_muscle_lm.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพซ้ายล่าง (Cross section, H&E):** เห็นหน้าตัดกล้ามเนื้อหัวใจหลายขนาดมีช่องว่าง CT ที่มีหลอดเลือดแทรกอยู่; จุดสำคัญคือ **Nucleus (`Nu`) กลมใหญ่ 1 อันอยู่ตรงกลางเซลล์** (ต่างจาก Skeletal XS ที่นิวเคลียสแบนชิดขอบ!)
@@ -252,7 +252,7 @@ flowchart TD
 
 ### Spotter 6: Skeletal Muscle Sarcomere — TEM & Banding Architecture
 
-![](../assets/images/dtan212/ch04_sarcomere_em_bands.png)
+![](images/dtan212/ch04_sarcomere_em_bands.webp)
 
 **Landmark-by-Landmark Walkthrough (ออกสอบทั้ง Lecture คำนวณ และ Lab ชี้ EM `56` Lab Q27 / `51` Q6/81):**
 1. **Z-line (Z-disc):** เส้นทึบดำคมกริบขีดแบ่งครึ่ง **I-band**; ระยะจาก **Z-line ถึง Z-line = 1 Sarcomere** (หน่วยย่อยการทำงานเล็กสุดของ Myofibril)
@@ -268,7 +268,7 @@ flowchart TD
 
 ### Spotter 7: Craniospinal (DRG) vs. Autonomic Ganglion (แยกปมประสาท 2 วินาที!)
 
-![](../assets/images/dtan212/ch05_ganglia_sensory_vs_autonomic.png)
+![](images/dtan212/ch05_ganglia_sensory_vs_autonomic.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพบน — Craniospinal Ganglion (เช่น Dorsal Root Ganglion / Trigeminal / Geniculate Ganglion):**
@@ -290,7 +290,7 @@ flowchart TD
 
 ### Spotter 8: Cerebral Cortex — Silver-Stained Pyramidal Cells (เซลล์พีระมิดในเปลือกสมองใหญ่)
 
-![](../assets/images/dtan212/lab212_cerebrum_pyramidal.png)
+![](images/dtan212/lab212_cerebrum_pyramidal.webp)
 
 **Landmark-by-Landmark Walkthrough (ออกสอบแทบทุกปีใน `54` Quiz p.2, `55` Lab Q12, `56` Lab Q40, `Pre-final 2568` Q19):**
 1. **ภาพบน (Cerebrum Overview):** สังเกตการจัดเรียงเนื้อเยื่อสมองใหญ่สลับกับไขสันหลัง: **Gray matter (Cerebral cortex) อยู่ชั้นนอก (3–6 ชั้น)** และ **White matter อยู่ชั้นใน**

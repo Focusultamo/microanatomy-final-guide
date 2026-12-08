@@ -45,9 +45,9 @@ flowchart TD
 | **Station 5** | **Inferior Pharyngeal Constrictor (2 Parts) & Esophagus Transition** | **ก.** ชี้ **Inferior constrictor m.** ถาม Origin ทั้ง 2 ส่วน -> **Thyropharyngeus** (Oblique line of thyroid cartilage) & **Cricopharyngeus** (Side of cricoid cartilage) | **ข.** ปักต่ำกว่า **Lower border of cricoid cartilage** เล็กน้อย ถามว่าเป็น Laryngopharynx หรือ Esophagus? -> **Esophagus!** (ระดับ **C6** คือจุดสิ้นสุด Laryngopharynx) | `52` Lab p.5<br>`55` Lab Q2b<br>`57` Lab Q11b |
 | **Station 6** | **Stylopharyngeus m. & Glossopharyngeal n. (CN IX) ใน Gap 2** | **ก.** มัดเชือก **Stylopharyngeus m.** ถาม Origin & Insertion -> Origin: **Medial side of base of styloid process**; Insertion: **Posterior & superior borders of thyroid cartilage** (แทรก **Gap 2**) | **ข.** กล้ามเนื้อนี้เลี้ยงด้วย **Pharyngeal plexus** ใช่หรือไม่? -> **ไม่ใช่!** เป็นกล้ามเนื้อเพียงมัดเดียวของ Pharynx ที่เลี้ยงโดย **Glossopharyngeal nerve (CN IX)** โดยตรง! (Action: Elevate pharynx & larynx) | `52` Lab p.5<br>`55` Lab Q4a, Q5b<br>`57` Lab Q31b<br>`Alt` Lab Q15a–b |
 
-#### Visual Landmark Walkthrough 1: Pharynx & Four Gaps (`ch01_pharyngeal_four_gaps.png`)
+#### Visual Landmark Walkthrough 1: Pharynx & Four Gaps (`ch01_pharyngeal_four_gaps.webp`)
 
-![](../images/ch01_pharyngeal_four_gaps.png)
+![](../images/ch01_pharyngeal_four_gaps.webp)
 
 **วิธีไล่ Landmark 4 ช่องว่าง (Four Gaps) บนร่างและโมเดลใน 10 วินาที:**
 1. **Gap 1 (เหนือต่อ Superior constrictor):** อยู่ใต้ฐานกะโหลกศีรษะและเหนือขอบบนของ Superior constrictor (ซึ่งเกาะที่ Hamulus และ Pterygomandibular raphe) มี 3 โครงสร้างผ่าน คือ **Levator veli palatini m.**, **Auditory (pharyngotympanic) tube**, และ **Ascending palatine artery** *(แขนงจาก Facial a. ที่ขึ้นไปเลี้ยง Soft palate — ออกใน `Alt` Lab Q25!)*.
@@ -69,9 +69,9 @@ flowchart TD
 | **Station 12** | **Cricothyroid m. vs. Thyroarytenoid / Vocalis m.** | **ก.** ปัก **Cricothyroid m.** ถาม Nerve & ผลต่อเสียง -> เลี้ยงด้วย **External laryngeal n.** (ข้อยกเว้น!), หดตัวแล้ว **Pitch UP (เสียงสูงขึ้น)** | **ข.** กล้ามเนื้อใดทำหน้าที่ **Pitch ตรงข้าม** กับ Cricothyroid (Lowering pitch / หย่อน Vocal ligament)? -> **Vocalis & Thyroarytenoid** (เลี้ยงด้วย **RLN**) | `56` Lab Q22b<br>`57` Lab Q17b, Q40<br>`Alt` Lab Q41a, Q49b |
 | **Station 13** | **Posterior Cricoarytenoid vs. Lateral Cricoarytenoid & Transverse/Oblique Arytenoids** | **ก.** กล้ามเนื้อใดหดตัวตอน **หายใจเข้าลึก (Forced inspiration)** / เปิด Rima glottidis? -> **Posterior cricoarytenoid m.** (**Safety muscle of larynx** — Abductor เดียวของกล่องเสียง!) | **ข.** ปัก **Lateral cricoarytenoid, Transverse arytenoid (เดี่ยว), Oblique arytenoid (รูป X)** ถาม Action ร่วมกัน -> **Adduct vocal ligaments / ปิด Rima glottidis** (เลี้ยงด้วย **Recurrent laryngeal n.** ทั้งหมด) | `52` Lab p.4<br>`54` Lab Q3a<br>`55` Lab Q1b<br>`56` Lab Q22a<br>`Alt` Lab Q45b, Q46a |
 
-#### Visual Landmark Walkthrough 2: Intrinsic Laryngeal Muscles & Cricoid Landmarks (`ch02_larynx_intrinsic_muscles_cricoid.png`)
+#### Visual Landmark Walkthrough 2: Intrinsic Laryngeal Muscles & Cricoid Landmarks (`ch02_larynx_intrinsic_muscles_cricoid.webp`)
 
-![](../images/ch02_larynx_intrinsic_muscles_cricoid.png)
+![](../images/ch02_larynx_intrinsic_muscles_cricoid.webp)
 
 **วิธีชี้กล้ามเนื้อบนโมเดลกล่องเสียงภายใน 5 วินาที (ดูทิศทางดึง Muscular Process!):**
 1. **ด้านหน้า-ข้าง (Anterolateral):** **Cricothyroid m.** วิ่งเฉียงขึ้นจาก Arch of cricoid ไป Thyroid lamina — เลี้ยงด้วย **External laryngeal n.** เพียงมัดเดียว ทำหน้าที่ดึง Thyroid ก้มไปข้างหน้าเพื่อ **Tense vocal ligament (เสียงสูงขึ้น)**.
@@ -93,9 +93,9 @@ flowchart TD
 | **Station 19** | **Occipital, Posterior Auricular & Ascending Pharyngeal Arteries** | **ก.** ปักแขนงด้านหลังของ ECA: ล่างคู่กับ Facial a. = **Occipital a.** (มี Descending br. เชื่อม **Deep cervical a.** = **ECA ↔ Subclavian**); บน = **Posterior auricular a.** | **ข.** ปัก **Ascending pharyngeal a.** (ด้าน **Medial** ใกล้จุดแยก CCA, แขนงเล็กที่สุดของ ECA) ถามว่า: เลี้ยง Major salivary glands หรือไม่? -> **ไม่เลี้ยง!** | `52` Lab p.6<br>`55` Lab Q1a, Q2a<br>`57` Lec Q16, Q22<br>`Alt` Lab Q26a |
 | **Station 20** | **Maxillary Artery (Middle Meningeal, PSA, Buccal, Infraorbital) & Vertebral/Basilar a.** | **ก.** ปัก **Middle meningeal a.** (ถูกโอบด้วย **Auriculotemporal n.**, เลือดออก **Epidural**), **Buccal a.** (ส่วน 2 พาดบน Buccinator), หรือ **Posterior superior alveolar a.** | **ข.** ปัก **Vertebral a.** (ลอด Transverse foramina C6–C1) -> รวมกันเป็น **Basilar a.**; และถ้าห้ามเลือด **เบ้าฟันเขี้ยวบน (Upper canine)** ต้องผูก **Infraorbital a.** (ให้ ASA)! | `54` Lab Q3a–b<br>`57` Lec Q19<br>`Alt` Lab Q16a–b, Q31b |
 
-#### Visual Landmark Walkthrough 3: External Carotid Artery & Relations (`ch03_eca_branches_overview.png`)
+#### Visual Landmark Walkthrough 3: External Carotid Artery & Relations (`ch03_eca_branches_overview.webp`)
 
-![](../images/ch03_eca_branches_overview.png)
+![](../images/ch03_eca_branches_overview.webp)
 
 **สูตรจำ 8 แขนง ECA บนร่างและภาพวาด (3 หน้า – 2 หลัง – 1 ใน – 2 ปลาย):**
 1. **3 Anterior (ไล่จากล่างขึ้นบน):**
@@ -121,11 +121,11 @@ flowchart TD
 | **Station 25** | **Inferior Deep Cervical Nodes & Jugulo-omohyoid Node** | **ก.** ปัก **Inferior deep cervical / Jugulo-omohyoid node** (ใกล้ **Intermediate tendon of omohyoid**) | **ข.** รับตรงจากส่วนใดของลิ้น & Drain ลงท่อใด? -> **Central body of anterior 2/3 of tongue (Bilateral)** + Secondary จาก Submental/Occipital -> เทเข้า **Jugular trunk** -> **Thoracic duct (ซ้าย) / Right lymphatic duct (ขวา)** | `52` Lab p.2<br>`55` Lab Q4a–b<br>`Alt` Lab Q33a–b |
 | **Station 26** | **Thoracic Duct (Left) & Right Lymphatic Duct (Right)** *(ที่ Root of neck)* | **ก.** ปัก **Thoracic duct** (ซ้าย) หรือ **Right lymphatic duct** (ขวา) ที่ **Venous angle** | **ข.** (1) เปิดเข้าจุดตัดของหลอดเลือดใด? -> **Junction of Internal jugular vein & Subclavian vein** (ซ้าย/ขวาตามข้าง!) (2) **Thoracic duct** รับจากไหน? -> **ครึ่งล่างของร่างกายทั้ง 2 ข้าง + ครึ่งบนฝั่งซ้าย (3/4 ของร่างกาย)** *(อยู่หลัง L CCA & Vagus n., หน้า L Subclavian a.)* | `52` Lab p.5<br>`55` Lab Q3a–b<br>`Alt` Lab Q38a–b |
 
-#### Visual Landmark Walkthrough 4: Cadaver & Model Lymph Nodes + Ducts (`lab_lymph_nodes_cadaver.png`)
+#### Visual Landmark Walkthrough 4: Cadaver & Model Lymph Nodes + Ducts (`lab_lymph_nodes_cadaver.webp`)
 
-![](../images/lab_lymph_nodes_cadaver.png)
+![](../images/lab_lymph_nodes_cadaver.webp)
 
-**คู่มือชี้จุดจริงบนภาพสไลด์แล็บ (`lab_lymph_nodes_cadaver.png`):**
+**คู่มือชี้จุดจริงบนภาพสไลด์แล็บ (`lab_lymph_nodes_cadaver.webp`):**
 1. **ภาพบนซ้าย (Model — Superficial Lymph Nodes):** ไล่แนว **Pericraniocervical ring** จากหลังมาหน้า: **Occipital** (หลังสุด, เหนือ Trapezius) → **Retroauricular / Mastoid** (หลังใบหูบน Mastoid process) → **Superficial parotid** (หน้า Tragus บน Parotid capsule) → **Facial / Buccal** (ตามแนว Facial v.) → **Submandibular** (ใต้ขอบล่าง Mandible) → **Submental** (ใต้คาง); และเรียงลงด้านข้างคอตาม EJV = **Superficial cervical (External jugular) nodes**.
 2. **ภาพบนกลาง & บนขวา (Cadaver Dissection):**
    - **บนกลาง:** ใต้คางปัก **Submental node** (เข็มสีชมพู), ด้านข้างหน้าต่อรูหูเห็น **Deep parotid nodes** (วงเหลือง 2 เม็ดฝังในเนื้อต่อม), แนวด้านหน้าคอ = **Anterior jugular node** (เข็มสีฟ้า), ตามแนว IJV ส่วนบน = **Superior deep cervical node** (เข็มสีแดง).
@@ -147,11 +147,11 @@ flowchart TD
 | **Station 31** | **Medial Pterygoid, Lateral Pterygoid & Temporalis Muscles** | **ก.** มัด **Medial pterygoid m.** ถามว่ากั้น **Pterygomandibular space** กับ **Lateral pharyngeal space** ใช่หรือไม่? -> **ใช่!** | **ข.** มัด **Temporalis m.** ถาม: (1) กั้น **Superficial กับ Deep temporal spaces** (2) อยู่ในชั้น SCALP หรือไม่? -> **ไม่ตรงกับชั้นใดเลย (None)!** *(ส่วน Lateral pterygoid กั้น Deep temporal/Infratemporal กับ Pterygomandibular)* | `54` Lab Q1, p.9<br>`56` Lec Q24<br>`57` Lec Q30<br>`Alt` Lab Q34a |
 | **Station 32** | **Pretracheal Fascia, Thyroid Gland, Buccopharyngeal, Alar & Prevertebral Fascia** | **ก.** ปัก **Thyroid gland** ถามว่าคลุมด้วย **Pretracheal fascia** ใช่หรือไม่? -> **ใช่!** (Visceral division of MLDCF) | **ข.** ปัก **Prevertebral fascia / Retropharyngeal space**: หน้าที่ของ Retropharyngeal space? -> **Allowing free movement of pharynx during deglutition**; **Alar fascia** สิ้นสุดที่ **C7** โดยเชื่อมกับ Buccopharyngeal fascia (ทะลุ Alar = **Danger space** -> Posterior mediastinum!) | `55` Lab Q3a–b<br>`Alt` Lab Q4a, Q24a, Q39b |
 
-#### Visual Landmark Walkthrough 5: Approved SCALP Layer Map & Neck Fascia (`lab_scalp_pacs_approved.png` + `ch05_neck_fascia_cross_section.png`)
+#### Visual Landmark Walkthrough 5: Approved SCALP Layer Map & Neck Fascia (`lab_scalp_pacs_approved.webp` + `ch05_neck_fascia_cross_section.webp`)
 
-![](../images/lab_scalp_pacs_approved.png)
+![](../images/lab_scalp_pacs_approved.webp)
 
-**สรุปวิธีเทียบชั้น S-C-A-L-P ของศีรษะและคอจากภาพ Approved Sheet (`lab_scalp_pacs_approved.png`):**
+**สรุปวิธีเทียบชั้น S-C-A-L-P ของศีรษะและคอจากภาพ Approved Sheet (`lab_scalp_pacs_approved.webp`):**
 1. **แถบ P – A – C – S (ซ้าย→ขวา บนภาพกลางขวา):**
    - **S (Skin):** ผิวหนัง, Cutaneous nerves (และ Sensory br. of facial n. ตามชีท).
    - **C (Connective tissue / Subcutaneous fat):** ชั้นไขมันใต้ผิวหนัง, **Auriculotemporal n. (C)**; *(หมายเหตุ: กลุ่ม Superficial lymph nodes เช่น Occipital, Mastoid, Facial nodes ในชีทเก่าพี่เปาจัดเป็น **C**, แต่ในการสอนสดยุคใหม่บางคาบจัดเป็น **L** — ดูรายละเอียดใน Part 2!)*.
@@ -160,9 +160,9 @@ flowchart TD
    - **P (Pericranium / Deep Temporal Fascia / Parotideomasseteric Fascia / SLDCF-Investing Fascia):** แผ่น **Investing fascia**, **Masseter m.**, **SCM**, **Submandibular gland** (หุ้มด้วย Investing fascia!), **Zygomatico-orbital a.**, **Stylomandibular ligament** (ส่วนหนาตัวของ Investing fascia!).
    - **ลึกกว่า P ("ไม่ตรงกับชั้นใดเลย / None of the above"):** **Buccinator m., Buccal br. of facial n. (ที่เลี้ยง buccinator), Buccal fat pad, Temporalis m., Stylohyoid m., Stylohyoid ligament, External carotid artery (ECA), Carotid sheath, IJV, CN X**.
 
-![](../images/ch05_neck_fascia_cross_section.png)
+![](../images/ch05_neck_fascia_cross_section.webp)
 
-**จุดชี้สำคัญบนภาคตัดขวางคอ (`ch05_neck_fascia_cross_section.png`):**
+**จุดชี้สำคัญบนภาคตัดขวางคอ (`ch05_neck_fascia_cross_section.webp`):**
 - **ชั้นนอกสุดใต้ Platysma (สีแดงวงใหญ่รอบคอ) = Investing fascia:** แตกออก 2 ชั้นหุ้ม **SCM** และ **Trapezius** (จำลักษณะเป็นรูป **"เลข 8 นอน / ราเม็ง"**).
 - **วงด้านหน้าคอ (สีฟ้า-เขียว) = Cervical visceral fascia (MLDCF):** ด้านหน้าหุ้ม **Thyroid gland & Trachea** = **Pretracheal fascia** (ขึ้นบนติดแค่ Hyoid bone/Thyroid cartilage!); ด้านหลังหุ้ม **Pharynx & Esophagus** = **Buccopharyngeal fascia** (ขึ้นบนติดถึง **Skull base**!).
 - **วงด้านข้าง 2 ข้าง = Carotid sheath:** บรรจุ CCA/ICA + IJV + CN X (Vagus n.).
@@ -184,9 +184,9 @@ flowchart TD
 | **Station 39** | **Anatomical Snuffbox & Radial Artery** *(โคนนิ้วโป้งด้านหลัง)* | **ก.** ระบุขอบเขต **Anatomical snuffbox**: Medial = **Extensor pollicis longus**; Lateral = **Extensor pollicis brevis & Abductor pollicis longus** (อักเสบ = **De Quervain's**, **Finkelstein test**) | **ข.** ชี้หลอดเลือดแดงบนพื้น (**Scaphoid & Trapezium**) ถามชื่อ & ใช้คลำชีพจรได้หรือไม่? -> **Radial artery**, **คลำ Pulse ได้!** | `55` Lab Q2b, Q6b<br>`56` Lec Q23<br>`57` Lab Q1b, Lec Q29 |
 | **Station 40** | **Intrinsic Hand Muscles (Thenar, Adductor Pollicis, Lumbricals, DAB/PAD) & Hand Joints** | **ก.** ปัก **Adductor pollicis** (หรือ **1st Dorsal interosseous**) กับ **Abductor pollicis brevis (Thenar)** ถามว่าเลี้ยงด้วย **Ulnar n.** ทั้งคู่ใช่หรือไม่? -> **ไม่ใช่!** Adductor pollicis & Interossei = **Ulnar n.**, แต่ 3 Thenar + 2 Lateral lumbricals = **Median n.**! | **ข.** ภาพมือ **กางนิ้ว (Abduction)** vs **หุบนิ้ว (Adduction)**: กาง = **Dorsal interossei (DAB)**; หุบ = **Palmar interossei (PAD)**; ชี้ **MCP joint** = **Ellipsoidal/Condyloid**, **1st CMC** = **Saddle/Biaxial**; Dermatome นิ้วชี้ = **C7**! | `52` Lab p.1–2<br>`55` Lab Q1a–b, Q4a–b, Q6a–b<br>`56` Lab Q6a–b<br>`57` Lab Q38b, Lec Q44<br>`Alt` Lab Q2b, Q12a |
 
-#### Visual Landmark Walkthrough 6: Brachial Plexus & Anatomical Snuffbox (`ch06_brachial_plexus_diagram.png` + `ch06_anatomical_snuffbox_boundaries.png`)
+#### Visual Landmark Walkthrough 6: Brachial Plexus & Anatomical Snuffbox (`ch06_brachial_plexus_diagram.webp` + `ch06_anatomical_snuffbox_boundaries.webp`)
 
-![](../images/ch06_brachial_plexus_diagram.png)
+![](../images/ch06_brachial_plexus_diagram.webp)
 
 **วิธีไล่ Brachial Plexus (`C5–T1`) จาก Roots → Branches ในห้องแล็บ:**
 1. **Supraclavicular (Roots & Trunks):**
@@ -197,7 +197,7 @@ flowchart TD
    - **Medial cord** (สีเหลือง): ให้ **Medial pectoral n.** (เลี้ยง **Pec minor + Pec major**) และแตกเป็น **Ulnar n.** (`C8–T1` — อ้อมหลัง Medial epicondyle!) + Medial root of Median n.
    - **Posterior cord** (สีเทา — รวม Posterior divisions ทั้งหมด): ให้ Upper/Lower **Subscapular n.** (Subscapularis & Teres major), **Thoracodorsal n.** (Latissimus dorsi), และ 2 แขนงปลายใหญ่ คือ **Axillary n.** (`C5–C6` — อ้อม Surgical neck เลี้ยง **Deltoid & Teres minor**) กับ **Radial n.** (`C5–T1` — ลอด Spiral groove เลี้ยง **Triceps, Anconeus, Extensors of forearm & Brachioradialis**).
 
-![](../images/ch06_anatomical_snuffbox_boundaries.png)
+![](../images/ch06_anatomical_snuffbox_boundaries.webp)
 
 **วิธีไล่ Anatomical Snuffbox บนโมเดลมือและมือตัวเอง:**
 - เหยียด (Extend) นิ้วหัวแม่มือเต็มที่จะเห็นแอ่งสามเหลี่ยมที่โคนนิ้วโป้งด้านหลัง:
@@ -285,9 +285,9 @@ flowchart TD
 | ชั้น SCALP | เทียบเท่าโครงสร้างใน Head & Neck | รายการที่ **ตรงกันทุกสำนัก (`ขสก.` ชัวร์ 100%)** | จุดแยกวิเคราะห์เมื่อความเห็นชีทต่างกัน (P'Pao vs Aj. PJ/KJ/P'Nung) |
 | :--- | :--- | :--- | :--- |
 | **S (Skin)** | ผิวหนังศีรษะและคอ | - **Cutaneous nerves**<br>- **Sensory branches of facial n.** (ที่เลี้ยงผิวหนังตามชีท) | โจทย์มักไม่ค่อยหลอกชั้นนี้ แต่มักใช้เป็นตัวลวงคู่กับ **Auriculotemporal n.** (ต้องตอบ **C** ไม่ใช่ S!) |
-| **C (Connective tissue)** | Subcutaneous fibroadipose tissue (ก่อนถึง SMAS / Platysma) | - **Auriculotemporal nerve (`C`)** *(ออก `54` Q6, `55` Q5, `56` Q28, `57` Q28 — ตอบ `C`!)* | - **Occipital / Mastoid / Facial lymph nodes:** ใน **ชีทเก่าพี่เปา (`approved_kj_pj_notes_p1.png`)** และเฉลย `55` Q6 / `56` Q29 ตอบ **`C`**; แต่ใน **เลคเชอร์สอนสด/โน้ต P'Nung (`lab_scalp_pacs_approved.png` & `05_fascia_ppao`)** มองว่าอยู่ช่องหลวมระหว่างกล้ามเนื้อกับ Deep fascia จึงบอก **`L`** — *เข้าห้องสอบ: หากถามตามแนวเก่า ขสก. พี่เปา เลือก `C`, ยกเว้นอาจารย์เน้นในห้องปีนั้นว่าเป็น `L`* |
+| **C (Connective tissue)** | Subcutaneous fibroadipose tissue (ก่อนถึง SMAS / Platysma) | - **Auriculotemporal nerve (`C`)** *(ออก `54` Q6, `55` Q5, `56` Q28, `57` Q28 — ตอบ `C`!)* | - **Occipital / Mastoid / Facial lymph nodes:** ใน **ชีทเก่าพี่เปา (`approved_kj_pj_notes_p1.png`)** และเฉลย `55` Q6 / `56` Q29 ตอบ **`C`**; แต่ใน **เลคเชอร์สอนสด/โน้ต P'Nung (`lab_scalp_pacs_approved.webp` & `05_fascia_ppao`)** มองว่าอยู่ช่องหลวมระหว่างกล้ามเนื้อกับ Deep fascia จึงบอก **`L`** — *เข้าห้องสอบ: หากถามตามแนวเก่า ขสก. พี่เปา เลือก `C`, ยกเว้นอาจารย์เน้นในห้องปีนั้นว่าเป็น `L`* |
 | **A (Aponeurosis / SMAS)** | Galea aponeurotica, Temporoparietal fascia, **SMAS**, **Platysma** (Deep layer of superficial fascia) | - **Frontalis m., Platysma m., Muscles of facial expression**<br>- **Botox injection** (สำหรับกล้ามเนื้อแสดงสีหน้า `56` Q27, `57` Q27, `05_fascia_ppao`)<br>- **Facial n. (motor)** *(ยกเว้นแขนงเลี้ยง Buccinator)*<br>- **Facial a., Angular a., Supraorbital n., Infraorbital n.**<br>- **External jugular vein (`A`) & Anterior jugular vein (`A`)** *(กฎพี่จ้อน/พี่เปา: "vein ดูว่าเป็น superficial vein มั้ย ถ้าใช่ = ชั้น A"! `54` Q2, `56` Q25)* | - หมายเหตุ **Botox injection (`55` Q4 vs `56`/`57` Q27):** ถ้าโจทย์หมายถึงฉีดลดริ้วรอยหน้าผาก/ใบหน้า = **`A`** (กล้ามเนื้อแสดงสีหน้า); มีเฉพาะรุ่น `55` ที่เฉลยโน้ตเถียงว่าเป็น `E. none` (อ้างว่าฉีด Masseter = `P`) แต่ตัว `05_fascia_ppao` ระบุ **`ฉีด botox -> A`** ชัดเจน!<br>- หมายเหตุ **EJV / AJV:** ใน `05_fascial_plane_2025_blank.txt` บางบันทึกจดว่า EJV/AJV อยู่ช่อง `L` ระหว่าง Platysma กับ SCM, แต่กติกาตาราง **Approved (`approved_kj_pj_notes_p1.png` & `56` Q25)** ฟันธงให้ Superficial veins อยู่ที่ชั้น **`A`**! |
-| **L (Loose CT)** | Subgaleal / Danger space (ระหว่าง SMAS/Platysma กับ Deep fascia) | - **Communicating / Emissary veins (`L`)** *(เชื่อมหลอดเลือดชั้นตื้น-ลึก)* | - **Parotid gland & Temporal fat pad & Submandibular gland:**<br>  • ตาม **`05_fascia_ppao` & โน้ต Lab 57:** ช่องว่างที่มี **Parotid gland (ส่วน superficial)** วางตัวอยู่ระหว่าง SMAS (`A`) กับ Investing fascia (`P`) จัดเป็น **`L`**!<br>  • ตาม **ชีท Approved พี่เปา (`lab_scalp_pacs_approved.png`):** **Parotid gland (`P` หรือ `L`)**, **Submandibular gland (`P` — หุ้มด้วย Investing fascia!)**, **Temporal fat pad (`P` หรือ `L` ขึ้นกับชั้น Intermediate/Deep temporal fascia)** |
+| **L (Loose CT)** | Subgaleal / Danger space (ระหว่าง SMAS/Platysma กับ Deep fascia) | - **Communicating / Emissary veins (`L`)** *(เชื่อมหลอดเลือดชั้นตื้น-ลึก)* | - **Parotid gland & Temporal fat pad & Submandibular gland:**<br>  • ตาม **`05_fascia_ppao` & โน้ต Lab 57:** ช่องว่างที่มี **Parotid gland (ส่วน superficial)** วางตัวอยู่ระหว่าง SMAS (`A`) กับ Investing fascia (`P`) จัดเป็น **`L`**!<br>  • ตาม **ชีท Approved พี่เปา (`lab_scalp_pacs_approved.webp`):** **Parotid gland (`P` หรือ `L`)**, **Submandibular gland (`P` — หุ้มด้วย Investing fascia!)**, **Temporal fat pad (`P` หรือ `L` ขึ้นกับชั้น Intermediate/Deep temporal fascia)** |
 | **P (Pericranium / Deep Fascia)** | Pericranium, **Deep temporal fascia**, Parotideomasseteric fascia, **Investing layer of deep cervical fascia (SLDCF)** | - **Investing fascia (`P`)**<br>- **Sternocleidomastoid (SCM) (`P`)**<br>- **Masseter m. (`P`)**<br>- **Submandibular gland (`P`)** *(หุ้มด้วย Investing fascia — ออก Lab 56 Q8a!)*<br>- **Zygomatico-orbital a. (`P`)** | **คำถาม 3 กฎทอง (`approved_kj_pj_notes_p1.png`):**<br>1. **Nerve/Artery** ดูว่าไปเลี้ยง Structure ใด Structure นั้นอยู่ชั้นไหน -> ตอบชั้นนั้น<br>2. **Vein** ถ้าเป็น Superficial vein -> ตอบ **`A`**<br>3. ถ้าอยู่ **ระหว่าง 2 ชั้นที่ติดกัน** (เช่น C กับ A) -> ตอบชั้นบน/ตื้นกว่า (**`C`**)! |
 | **ไม่ตรงชั้นใดเลย (`None of the above`)** | อยู่ **ลึกกว่า** Investing fascia (P) หรือไม่เข้าพวกในแผนผัง SCALP | - **Buccinator m.** & **Buccal br. of facial n.** (ที่เลี้ยง Buccinator)<br>- **Buccal fat pad**<br>- **Temporalis m.**<br>- **Stylohyoid m.** (`54` Q3)<br>- **Stylohyoid ligament** (`54` Q7, `56` Q25b — *ระวังสลับกับ Stylomandibular lig. ซึ่งเป็น Investing fascia [P]!*)<br>- **External carotid artery (ECA)** (`54` Q5, `56` Q34!) | **ห้ามตอบ P เด็ดขาด!** เพราะโครงสร้างเหล่านี้อยู่ลึกกว่า Investing fascia / Deep temporal fascia หรือแยกเป็น Visceral/Masticator/Deep cervical plane แล้ว! |
 
@@ -694,7 +694,7 @@ flowchart TD
 ### เฉลยหมวด E: Fascial Planes & SCALP Classification (ข้อ 21–25)
 
 **ข้อ 21: ตอบ A** *(อ้างอิงแนวข้อสอบจริง DTMU `54` Q1–7, `55` Q2/Q4–6, `56` Q25/Q27–29/Q34, `57` Q27–28 & `approved_kj_pj_notes_p1.png`)*
-- **เหตุผลที่ถูก:** ตามกฎ **SCALP ฉบับ Approved (`lab_scalp_pacs_approved.png`)**:
+- **เหตุผลที่ถูก:** ตามกฎ **SCALP ฉบับ Approved (`lab_scalp_pacs_approved.webp`)**:
   - **Auriculotemporal nerve** อยู่ในชั้นไขมันใต้ผิวหนัง (**C**);
   - **Botox injection (ริ้วรอยใบหน้า)** และ **Superficial veins (EJV, AJV)** อยู่ในชั้นกล้ามเนื้อแสดงสีหน้า/SMAS (**A**);
   - **Investing fascia & Masseter m.** อยู่ในชั้นพังผืดลึก (**P**)!
@@ -715,7 +715,7 @@ flowchart TD
   - **C ผิด:** *Lateral pterygoid* กั้น Deep temporal/Infratemporal ↔ Pterygomandibular; *Geniohyoid* กั้นซ้าย–ขวาของ Sublingual space
   - **D & E ผิด:** *Quadratus labii superioris / Masseter / Platysma / Buccinator* ไม่ตรงคู่กั้นช่องทั้ง 4 ตามลำดับ
 
-**ข้อ 23: ตอบ C** *(อ้างอิงแนวข้อสอบจริง DTMU `05_fascial_plane_2025_blank` p.12, `05_sheet482` p.4/10, `ch05_neck_fascia_cross_section.png`)*
+**ข้อ 23: ตอบ C** *(อ้างอิงแนวข้อสอบจริง DTMU `05_fascial_plane_2025_blank` p.12, `05_sheet482` p.4/10, `ch05_neck_fascia_cross_section.webp`)*
 - **เหตุผลที่ถูก:** ปลายรากฟันกรามล่างซี่ที่ 2 และ 3 อยู่ **ต่ำกว่า Mylohyoid line** จึงทะลุเข้า **Submandibular space** โดยตรงก่อน (แล้วอ้อมขอบหลังของ Mylohyoid เข้าสู่ Sublingual space และ Submental space เกิด **Ludwig's angina**!); จากนั้นเชื้อลามไป **Lateral pharyngeal → Retropharyngeal space** (อยู่ระหว่าง **Buccopharyngeal fascia** กับ **Alar fascia** ซึ่ง **Alar fascia สิ้นสุดที่ระดับ C7** โดยรวมกับ Buccopharyngeal fascia); เมื่อทะลุ Alar fascia ไปด้านหลังจะเข้า **Danger space** (ระหว่าง Alar กับ Prevertebral fascia) ซึ่งเปิดยาวลงสู่ **Posterior mediastinum** ถึง Diaphragm!
 - **วิเคราะห์ตัวเลือกที่ผิด:**
   - **A ผิด:** ฟันกรามล่างซี่ที่ 2–3 ทะลุเข้า **Submandibular space** ก่อน (ฟันที่ทะลุเข้า Sublingual ก่อนคือฟันหน้าล่าง/กรามน้อยที่ปลายรากอยู่ **เหนือ** Mylohyoid line!)

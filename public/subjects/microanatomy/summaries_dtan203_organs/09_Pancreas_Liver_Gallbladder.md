@@ -165,7 +165,7 @@ flowchart TD
 
 ### ภาพที่ 1: ตับอ่อน Exocrine Acini, Centroacinar Cells และเปรียบเทียบกับ Parotid Gland (`ch09_pancreas_acini_centroacinar.png`)
 
-![Pancreas Acini and Centroacinar Cells](../assets/images/dtan203/ch09_pancreas_acini_centroacinar.png)
+![Pancreas Acini and Centroacinar Cells](images/dtan203/ch09_pancreas_acini_centroacinar.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพบนซ้าย (Pancreas vs Parotid H&E):**
@@ -180,7 +180,7 @@ flowchart TD
 
 ### ภาพที่ 2: โครงสร้างการจัดเรียงตัวของตับหมู vs ตับคน และองค์ประกอบพื้นฐาน (`ch09_liver_structural_organization.png`)
 
-![Structural Organization of the Liver](../assets/images/dtan203/ch09_liver_structural_organization.png)
+![Structural Organization of the Liver](images/dtan203/ch09_liver_structural_organization.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพบนขวา (Pig vs Human Liver — ข้อสอบ Lab X!):**
@@ -194,7 +194,7 @@ flowchart TD
 
 ### ภาพที่ 3: รายละเอียด Portal Triad ในสไลด์ตับ (`ch09_portal_triad_histology.png`)
 
-![Portal Triad Histology](../assets/images/dtan203/ch09_portal_triad_histology.png)
+![Portal Triad Histology](images/dtan203/ch09_portal_triad_histology.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพล่างซ้าย (Portal Triad H&E — เปรียบเทียบกับ Quiz 7 Q2!):**
@@ -208,7 +208,7 @@ flowchart TD
 
 ### ภาพที่ 4: Sinusoid, Space of Disse และ Kupffer Cells (`ch09_sinusoid_space_of_disse.png`)
 
-![Sinusoid and Space of Disse](../assets/images/dtan203/ch09_sinusoid_space_of_disse.png)
+![Sinusoid and Space of Disse](images/dtan203/ch09_sinusoid_space_of_disse.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพบนและล่างซ้าย (Sinusoid EM & Diagram):**
@@ -249,7 +249,7 @@ flowchart LR
 
 ### ภาพที่ 5: เปรียบเทียบ 3 โมเดลของ Liver Lobules (`ch09_hepatic_lobule_vs_portal_vs_acinus.png`)
 
-![Three Models of Liver Lobules](../assets/images/dtan203/ch09_hepatic_lobule_vs_portal_vs_acinus.png)
+![Three Models of Liver Lobules](images/dtan203/ch09_hepatic_lobule_vs_portal_vs_acinus.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ซ้าย — Classical Hepatic Lobule (Polygonal / Hexagonal):** พื้นที่สีน้ำเงินรูปหกเหลี่ยมมี **Central vein** เป็นศูนย์กลาง และลูกศรดำชี้เลือดไหลเข้าจาก **Portal canals** ทั้ง 6 มุม $\to$ **Anatomical model**
@@ -263,7 +263,7 @@ flowchart LR
 
 ### ภาพที่ 6: ผนังของถุงน้ำดี (`ch09_gallbladder_mucosa_wall.png`)
 
-![Gallbladder Mucosa and Wall](../assets/images/dtan203/ch09_gallbladder_mucosa_wall.png)
+![Gallbladder Mucosa and Wall](images/dtan203/ch09_gallbladder_mucosa_wall.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **รูปวาดด้านล่างซ้าย & สไลด์ขวา (3 Layers Only!):**
