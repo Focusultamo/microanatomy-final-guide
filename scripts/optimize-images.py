@@ -1,52 +1,91 @@
 from pathlib import Path
+import re
 from PIL import Image
 
-subjects_dir = Path('/home/antigravity/microanatomy_final/web_reader/public/subjects')
-pngs = sorted(
-    p for p in subjects_dir.rglob('*.png')
-    if 'images' in p.parts
-)
+SUBJECTS_DIR = Path('/home/antigravity/microanatomy_final/web_reader/public/subjects')
+RASTER_EXTS = {'.png', '.jpg', '.jpeg'}
+IMG_REF_RE = re.compile(r'([A-Za-z0-9_./-]+)\.(?:png|jpe?g)\b', re.IGNORECASE)
 
-before_total = 0
-after_total = 0
-resized_count = 0
 
-for p in pngs:
-    orig_size = p.stat().st_size
-    before_total += orig_size
-    with Image.open(p) as im:
+def convert_to_webp(src: Path) -> tuple[int, int, bool]:
+    orig_size = src.stat().st_size
+    resized = False
+    with Image.open(src) as im:
         w, h = im.size
         work = im
         if max(w, h) > 1600:
             scale = 1600.0 / max(w, h)
             new_size = (max(1, int(round(w * scale))), max(1, int(round(h * scale))))
             work = work.resize(new_size, Image.Resampling.LANCZOS)
+            resized = True
+
+        if work.mode in ('RGBA', 'LA') or (work.mode == 'P' and 'transparency' in work.info):
+            rgba = work.convert('RGBA')
+            bg = Image.new('RGB', rgba.size, (255, 255, 255))
+            bg.paste(rgba, mask=rgba.getchannel('A'))
+            rgb = bg
+        elif work.mode != 'RGB':
+            rgb = work.convert('RGB')
+        else:
+            rgb = work
+
+        dst = src.with_suffix('.webp')
+        rgb.save(dst, format='WEBP', quality=85, method=6)
+
+    new_size = dst.stat().st_size
+    if src != dst:
+        src.unlink(missing_ok=True)
+    return orig_size, new_size, resized
+
+
+def main() -> None:
+    rasters = sorted(
+        p for p in SUBJECTS_DIR.rglob('*')
+        if p.is_file() and 'images' in p.parts and p.suffix.lower() in RASTER_EXTS
+    )
+
+    before_total = 0
+    after_total = 0
+    resized_count = 0
+    for src in rasters:
+        b, a, r = convert_to_webp(src)
+        before_total += b
+        after_total += a
+        if r:
             resized_count += 1
 
-        if work.mode == 'RGBA':
-            alpha = work.getchannel('A')
-            if alpha.getextrema() == (255, 255):
-                work = work.convert('RGB')
+    all_webps = sorted(
+        p for p in SUBJECTS_DIR.rglob('*.webp')
+        if p.is_file() and 'images' in p.parts
+    )
+    webp_total = sum(p.stat().st_size for p in all_webps)
 
-        if work.mode == 'RGBA':
-            quantized = work.quantize(colors=256, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.FLOYDSTEINBERG)
-        elif work.mode in ('RGB', 'L'):
-            rgb = work.convert('RGB') if work.mode != 'RGB' else work
-            quantized = rgb.quantize(colors=256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.FLOYDSTEINBERG)
-        else:
-            quantized = work
+    rewritten_docs = 0
+    for subj_dir in sorted(d for d in SUBJECTS_DIR.iterdir() if d.is_dir()):
+        img_root = subj_dir / 'images'
+        if not img_root.exists():
+            continue
+        webp_stems = {p.stem for p in img_root.rglob('*.webp')}
+        for md in sorted(subj_dir.rglob('*.md')):
+            txt = md.read_text(encoding='utf-8')
 
-        tmp = p.with_suffix('.opt.png')
-        quantized.save(tmp, format='PNG', optimize=True)
-        opt_size = tmp.stat().st_size
-        if opt_size < orig_size:
-            tmp.replace(p)
-            after_total += opt_size
-        else:
-            tmp.unlink(missing_ok=True)
-            after_total += orig_size
+            def _repl(match: re.Match[str]) -> str:
+                prefix = match.group(1)
+                stem = Path(prefix).name
+                return f'{prefix}.webp' if stem in webp_stems else match.group(0)
 
-print(
-    f"[optimize-images] Processed {len(pngs)} PNGs (resized={resized_count}): "
-    f"{before_total / (1024*1024):.1f} MB -> {after_total / (1024*1024):.1f} MB"
-)
+            updated = IMG_REF_RE.sub(_repl, txt)
+            if updated != txt:
+                md.write_text(updated, encoding='utf-8')
+                rewritten_docs += 1
+
+    print(
+        f'[optimize-images] Converted {len(rasters)} raster image(s) (resized={resized_count}): '
+        f'{before_total / (1024 * 1024):.2f} MB -> {after_total / (1024 * 1024):.2f} MB | '
+        f'Total WebP assets: {len(all_webps)} files ({webp_total / (1024 * 1024):.2f} MB) | '
+        f'Updated {rewritten_docs} markdown doc(s)'
+    )
+
+
+if __name__ == '__main__':
+    main()

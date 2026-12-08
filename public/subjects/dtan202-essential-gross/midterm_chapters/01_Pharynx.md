@@ -30,7 +30,7 @@
 4. **Larynx** (1 ช่อง — ผ่านทาง **Laryngeal inlet**)
 5. **Esophagus** (1 ช่อง — ต่อเนื่องทางด้านล่างที่ระดับ C6)
 
-![การแบ่งส่วนทั้ง 3 ของคอหอยและจุดสังเกตทางกายวิภาคในแนวตัดแบ่งครึ่งซ้ายขวา](../images/ch01_pharynx_subdivisions_boundaries.png)
+![การแบ่งส่วนทั้ง 3 ของคอหอยและจุดสังเกตทางกายวิภาคในแนวตัดแบ่งครึ่งซ้ายขวา](../images/ch01_pharynx_subdivisions_boundaries.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Sagittal Landmarks):**
 - ภาพแสดงแถบสีแยก 3 ส่วนชัดเจน: **Nasopharynx (สีชมพู)** อยู่หลัง Nasal cavity และเหนือต่อ Soft palate; **Oropharynx (สีส้ม)** อยู่หลัง Oral cavity ระหว่าง Soft palate กับขอบบน Epiglottis; **Laryngopharynx (สีฟ้า)** อยู่หลัง Larynx จนถึง **Esophagus**
@@ -69,7 +69,7 @@
   - **หน้าที่:** เชื่อม **Tympanic cavity (Middle ear)** กับ **Nasopharynx** เพื่อ **ปรับสมดุลความดันอากาศ** ทั้งสองฝั่งของแก้วหู
   - **Clinical Trap (`Exam 55 Lab Q1`):** ในเด็กเล็กท่อนี้ **สั้นกว่าและวางตัวในแนวราบมากกว่าผู้ใหญ่** เชื้อจาก Nasopharynx จึงลุกลามเข้า **Middle ear** เกิดหูชั้นกลางอักเสบ (Otitis media) ได้ง่าย — **ระวัง!** ท่อนี้ไม่ได้เชื่อมกับ External ear หรือ Inner ear!
 
-![จุดสังเกตรอบรูเปิดท่อหูใน Nasopharynx บนภาพตัดซากจริงและแผนผังหมายเลข 1 ถึง 4](../images/ch01_nasopharynx_auditory_landmarks.png)
+![จุดสังเกตรอบรูเปิดท่อหูใน Nasopharynx บนภาพตัดซากจริงและแผนผังหมายเลข 1 ถึง 4](../images/ch01_nasopharynx_auditory_landmarks.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Nasopharynx & Auditory Landmarks):**
 - **ภาพซ้ายบน (Cadaver sagittal dissection):** ชี้ชัดเจนที่ **Torus tubarius**, **Pharyngeal recess** ด้านหลัง, **Salpingopharyngeal fold** ทอดลงล่าง, รวมถึงความสัมพันธ์ด้านหน้ากับ **Tensor veli palatini** และ **Levator veli palatini**, ด้านหลังเห็นช่อง **Retropharyngeal space**, ด้านล่างเห็น **Palatine tonsil, Genioglossus, Geniohyoid, Mylohyoid**
@@ -89,7 +89,7 @@
   3. **Palatine tonsils** — ด้านข้างล่าง (Tonsillar fossa ของ Oropharynx)
   4. **Lingual tonsil** — ล่างสุด (Posterior 1/3 / Base of tongue ใน Oropharynx)
 
-![แผนภาพวงแหวนน้ำเหลือง Waldeyer และตำแหน่งต่อมทอนซิลทั้ง 4 กลุ่ม](../images/ch01_waldeyer_ring_tonsils.png)
+![แผนภาพวงแหวนน้ำเหลือง Waldeyer และตำแหน่งต่อมทอนซิลทั้ง 4 กลุ่ม](../images/ch01_waldeyer_ring_tonsils.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Waldeyer's Tonsillar Ring):**
 - ภาพซ้ายบนและขวาล่างแสดงการจัดเรียงเป็นวงแหวน (บน: **Adenoid**, ข้างบน: **Tubal tonsils**, ข้างล่าง: **Palatine tonsils**, ล่าง: **Lingual tonsil**)
@@ -112,7 +112,7 @@
 > **กับดัก CN IX vs Internal Laryngeal Nerve (`Exam 57 Q2`):**  
 > หาก **CN IX เสีย** สิ่งที่กระทบคือ **Stylopharyngeus m.** (Motor) และ **Palatine tonsil / Oropharynx** (Sensory) **ไม่ใช่ Piriform recess!** เพราะเยื่อบุ Piriform recess รับความรู้สึกด้วย **Internal laryngeal nerve (แขนงของ CN X)**
 
-![มุมมองด้านหลังแสดง Laryngopharynx และเส้นประสาทใต้เยื่อเมือกใน Piriform Recess](../images/ch01_piriform_recess_laryngopharynx.png)
+![มุมมองด้านหลังแสดง Laryngopharynx และเส้นประสาทใต้เยื่อเมือกใน Piriform Recess](../images/ch01_piriform_recess_laryngopharynx.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Piriform Recess):**
 - **ภาพขวาบน (Posterior view ผ่าเปิดผนังหลัง):** ไล่ความลึกของ 3 ส่วน: Nasopharynx (เห็น **Choanae** ด้านบน), Oropharynx (เห็น **Soft palate, Root of tongue**), Laryngopharynx (เห็น **Epiglottis, Aryepiglottic fold**, และ **Piriform recess with fold over internal laryngeal n.** อยู่ขนาบสองข้าง)
@@ -153,7 +153,7 @@
 > **จำจุดเกาะปลายที่ Thyroid cartilage ให้แม่น (`Exam 55 Lab Q3`):**  
 > กล้ามเนื้อของ Pharynx ที่มา **Insert ที่ขอบของ Thyroid cartilage** มี 2 มัดคือ **Stylopharyngeus** (Posterior & superior borders) และ **Palatopharyngeus** (Posterior border) — ส่วน **Inferior constrictor (Thyropharyngeus)** มี **Origin** ที่ **Oblique line of thyroid cartilage** (`Exam 57 Q6`)
 
-![ภาพด้านหลังของกล้ามเนื้อคอหอย 3 มัดชั้นนอกวงกลมและ 3 มัดชั้นในตามยาว](../images/ch01_pharyngeal_muscles_constriction.png)
+![ภาพด้านหลังของกล้ามเนื้อคอหอย 3 มัดชั้นนอกวงกลมและ 3 มัดชั้นในตามยาว](../images/ch01_pharyngeal_muscles_constriction.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Pharyngeal Muscles):**
 - **ภาพซ้าย (Netter, Posterior view):** ฝั่งซ้ายของภาพคงชั้น **Outer circular (Superior, Middle, Inferior constrictors + Cricopharyngeus)** เกาะรวมที่ **Pharyngeal raphe** โดยมี **Stylopharyngeus m.** แทรกระหว่าง Superior กับ Middle constrictor; ฝั่งขวาของภาพตัด Constrictors ออกเพื่อเปิดให้เห็น **Inner longitudinal (Salpingopharyngeus, Palatopharyngeus, Stylopharyngeus)** เกาะลงบน **Posterior border of thyroid cartilage lamina**
@@ -171,7 +171,7 @@ flowchart TD
     G4["Gap 4: ใต้ Inferior constrictor (ใต้ Cricopharyngeus)"] --> G4C["Recurrent laryngeal n. / Inferior laryngeal a. และ v."]
 ```
 
-![แผนภาพด้านข้างแสดงช่องว่างทั้ง 4 จากการเกยทับของกล้ามเนื้อ Constrictor ทั้ง 3 มัด](../images/ch01_pharyngeal_four_gaps.png)
+![แผนภาพด้านข้างแสดงช่องว่างทั้ง 4 จากการเกยทับของกล้ามเนื้อ Constrictor ทั้ง 3 มัด](../images/ch01_pharyngeal_four_gaps.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Four Pharyngeal Gaps):**
 - ภาพ **Lateral view** แสดงเลข **1–4** เรียงจากบนลงล่างตามแนวกล้ามเนื้อ:
@@ -199,7 +199,7 @@ flowchart LR
     CN10S["CN X (via Pharyngeal plexus / Int. laryngeal n.)"] --> S3["Sensory: Laryngopharynx และ Piriform recess"]
 ```
 
-![ระบบประสาทสั่งการและรับความรู้สึกของคอหอยแสดง Pharyngeal Plexus และ 3 โซนรับความรู้สึก](../images/ch01_pharynx_nerve_artery_supply.png)
+![ระบบประสาทสั่งการและรับความรู้สึกของคอหอยแสดง Pharyngeal Plexus และ 3 โซนรับความรู้สึก](../images/ch01_pharynx_nerve_artery_supply.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Innervation of Pharynx):**
 - **ภาพขวาบน (Posterior view):** เห็น **Pharyngeal plexus of nerves** ทอดเป็นร่างแหบน **Middle pharyngeal constrictor**, เส้น **CN IX** วิ่งโค้งคู่กับ **Stylopharyngeus m.** เหนือต่อขอบบน Middle constrictor, ขนาบข้างด้วย **Sympathetic trunk** (มี Superior/Middle/Inferior cervical ganglia), **Vagus nerve (CN X)**, **Internal/External carotid arteries**, และ **Recurrent laryngeal nerves** ด้านล่าง

@@ -230,7 +230,7 @@ flowchart TD
 
 ### Visual 1: Primary Multilaminar Follicle (`ch11_primary_multilaminar_follicle.png`)
 
-![Primary Multilaminar Follicle Slide](../assets/images/dtan203/ch11_primary_multilaminar_follicle.png)
+![Primary Multilaminar Follicle Slide](images/dtan203/ch11_primary_multilaminar_follicle.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **Panel `a` (Schematic Overview & Ultrastructure Inset):**
@@ -245,7 +245,7 @@ flowchart TD
 
 ### Visual 2: Mature / Graafian Follicle (`ch11_graafian_follicle.png`)
 
-![Graafian Follicle Slide](../assets/images/dtan203/ch11_graafian_follicle.png)
+![Graafian Follicle Slide](images/dtan203/ch11_graafian_follicle.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **Panel `a` (Schematic Structure):**
@@ -263,7 +263,7 @@ flowchart TD
 
 ### Visual 3: Corpus Luteum & Corpus Hemorrhagicum (`ch11_corpus_luteum.png`)
 
-![Corpus Luteum and Corpus Hemorrhagicum Slide](../assets/images/dtan203/ch11_corpus_luteum.png)
+![Corpus Luteum and Corpus Hemorrhagicum Slide](images/dtan203/ch11_corpus_luteum.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **Top-Left Lifecycle Flowchart:** แสดงเส้นทางหลังตกไข่ (`Ovulation` เกิดจาก `LH`) แยกเป็น `+ Fertilization +` (ได้ Zygote และ Placenta หลั่ง `hCG` ค้ำจุน `Corpus luteum of pregnancy` 3 เดือน) กับ `- Fertilization -` (`Degenerated oocyte` และ `Corpus luteum` เสื่อมเป็น `Corpus albicans`)
@@ -277,7 +277,7 @@ flowchart TD
 
 ### Visual 4: Endometrial Cycle — 3 Phases Comparison (`ch11_endometrial_phases.png`)
 
-![Endometrial Phases Comparison Slide](../assets/images/dtan203/ch11_endometrial_phases.png)
+![Endometrial Phases Comparison Slide](images/dtan203/ch11_endometrial_phases.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **Proliferative Phase (คอลัมน์ซ้าย):**
@@ -294,7 +294,7 @@ flowchart TD
 
 ### Visual 5: Cervix & Transformation Zone (`ch11_cervix_transformation_zone.png`)
 
-![Cervix and Transformation Zone Slide](../assets/images/dtan203/ch11_cervix_transformation_zone.png)
+![Cervix and Transformation Zone Slide](images/dtan203/ch11_cervix_transformation_zone.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **Top-Left Schematic & Low-Power H&E:** แสดงความต่อเนื่องจาก `Endocervical canal` (`Endocervix`) สู่ช่องคลอด (`Ectocervix` และ `Lateral fornix`) และเห็น **`Nabothian cyst`** (ถุงน้ำขนาดใหญ่ที่เกิดจากท่อของ cervical gland อุดตัน)
@@ -306,7 +306,7 @@ flowchart TD
 
 ### Visual 6: Mammary Glands — Inactive vs Pregnant vs Lactating (`ch11_mammary_gland_stages.png`)
 
-![Mammary Gland Stages Slide](../assets/images/dtan203/ch11_mammary_gland_stages.png)
+![Mammary Gland Stages Slide](images/dtan203/ch11_mammary_gland_stages.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **Top-Center & Left Reference Diagrams:** แผนภาพ Netter แสดงการเจริญจากวัยเด็ก (A) → วัยสาว (B, Estrogen) → วัยผู้ใหญ่/ตั้งครรภ์ (C, Progesterone) และแถบภาพวาด 3 ระยะจากบนลงล่างแสดงการแตกแขนงของ alveoli ที่เพิ่มขึ้นสวนทางกับไขมันที่ลดลง

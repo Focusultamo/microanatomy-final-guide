@@ -225,7 +225,7 @@
 
 ### 3.1 ภาพชนิดโครงสร้างของ Neuron (`ch05_neuron_structural_types.png`)
 
-![Neuron Structural Types](../assets/images/dtan212/ch05_neuron_structural_types.png)
+![Neuron Structural Types](images/dtan212/ch05_neuron_structural_types.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ส่วนบน (2. Bipolar Neuron):** มี Cell body อยู่ตรงกลาง ยื่น **1 Dendrite** ออกด้านซ้ายและ **1 Axon** ออกด้านขวา — พบเฉพาะในระบบรับสัมผัสพิเศษ 3 แห่งในภาพด้านล่างคือ **Inner ear** (รูปหูซ้าย), **Retina** (รูปตาตรงกลาง), และ **Olfactory epithelium** (รูปโพรงจมูกด้านขวา)
@@ -235,7 +235,7 @@
 
 ### 3.2 ภาพ Meissner's Corpuscle (`ch05_meissner_corpuscle.png`)
 
-![Meissner Corpuscle](../assets/images/dtan212/ch05_meissner_corpuscle.png)
+![Meissner Corpuscle](images/dtan212/ch05_meissner_corpuscle.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **แผนภาพด้านบน (Meissner's corpuscle):** รูปไข่ (**Ovoid shaped**), วางตัวใน **Dermal papilla** แนบใต้ **Epidermis** ของผิวหนังไร้ขน (เช่น ฝ่ามือ ฝ่าเท้า ปลายนิ้ว) และ **Oral mucosa** (เช่น เพดานแข็ง ปลายลิ้น); แสดงเส้นใยประสาท (**Spiral nerve endings สีฟ้า**) พันวนสลับกับแผ่นตัวเซลล์ของ **Modified Schwann cells** เรียงซ้อนตามขวาง ล้อมด้วย **Capsule** — รับ **Fine touch (2-point discrimination) & Low-frequency vibration**
@@ -245,7 +245,7 @@
 
 ### 3.3 ภาพ Pacinian Corpuscle (`ch05_pacinian_corpuscle.png`)
 
-![Pacinian Corpuscle](../assets/images/dtan212/ch05_pacinian_corpuscle.png)
+![Pacinian Corpuscle](images/dtan212/ch05_pacinian_corpuscle.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **แผนภาพด้านบนและล่างซ้าย:** โครงสร้าง **ขนาดใหญ่รูปไข่ (Large, ovoid)** มักพบลึกกว่า Meissner ใน **Deep dermis (Reticular dermis) หรือ Subcutaneous tissue** (ที่มีไขมันล้อมรอบ) ของฝ่ามือ ฝ่าเท้า ปลายนิ้ว — มี **Nerve fiber 1 เส้นอยู่ตรงจุดกึ่งกลาง (Inner bulb)** ล้อมด้วยชั้นเซลล์แบนและของเหลวเรียงซ้อนเป็นวงกลมร่วมศูนย์กลางหลายสิบชั้นดูคล้าย **"หัวหอมผ่าซีก (Onion-like appearance)"**
@@ -255,7 +255,7 @@
 
 ### 3.4 ภาพ Astrocytes และ Blood-Brain Barrier (`ch05_astrocyte_blood_brain_barrier.png`)
 
-![Astrocytes and Blood-Brain Barrier](../assets/images/dtan212/ch05_astrocyte_blood_brain_barrier.png)
+![Astrocytes and Blood-Brain Barrier](images/dtan212/ch05_astrocyte_blood_brain_barrier.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **แผนภาพด้านบน ("Blood brain barrier"):** แสดงภาพตัดขวางหลอดเลือดฝอยใน CNS ที่ล้อมรอบ 3 ชั้นชัดเจน (ตามลำดับจากในออกนอก):
@@ -270,7 +270,7 @@
 
 ### 3.5 ภาพ Myelinated Nerve Fiber และ Nerve Conduction (`ch05_myelinated_axon_schwann.png`)
 
-![Myelinated Nerve Fiber and Conduction](../assets/images/dtan212/ch05_myelinated_axon_schwann.png)
+![Myelinated Nerve Fiber and Conduction](images/dtan212/ch05_myelinated_axon_schwann.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **แผนภาพบนซ้าย (a → d ขั้นตอนการสร้าง Myelin โดย Schwann cell):** แสดง Schwann cell โอบ Axon เกิด **Mesaxon** แล้วม้วนพันทับหลายรอบเกิด **Major dense line** และ **Intraperiod line** โดยมี **Inner & Outer mesaxon**
@@ -305,7 +305,7 @@ flowchart LR
 
 ### 3.7 ภาพเยื่อหุ้มเส้นประสาท (Connective Tissue Sheath of Peripheral Nerve) (`ch05_peripheral_nerve_sheaths.png`)
 
-![Peripheral Nerve CT Sheaths](../assets/images/dtan212/ch05_peripheral_nerve_sheaths.png)
+![Peripheral Nerve CT Sheaths](images/dtan212/ch05_peripheral_nerve_sheaths.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพ H&E ซ้าย (กำลังขยายต่ำ):** เห็น Nerve trunk ประกอบด้วยหลายกลุ่มมัดประสาท (**BNF = Bundles of nerve fibers / Fascicles**) อยู่รวมกัน โดยมีปลอกหุ้มหนาด้านนอกและแทรกระหว่างมัดพร้อม **หลอดเลือด (BV)** และ **ไขมัน (AT)** คือ **Epineurium (Epn)**
@@ -318,7 +318,7 @@ flowchart LR
 
 ### 3.8 ภาพเปรียบเทียบปมประสาท Craniospinal vs Autonomic (`ch05_ganglia_sensory_vs_autonomic.png`)
 
-![Craniospinal vs Autonomic Ganglion](../assets/images/dtan212/ch05_ganglia_sensory_vs_autonomic.png)
+![Craniospinal vs Autonomic Ganglion](images/dtan212/ch05_ganglia_sensory_vs_autonomic.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ครึ่งบน (Craniospinal ganglion — Sensory, NO Synapse):**
@@ -332,7 +332,7 @@ flowchart LR
 
 ### 3.9 ภาพชั้นของสมองน้อยและ Purkinje Cell (`ch05_cerebellum_layers_purkinje.png`)
 
-![Cerebellum Layers and Purkinje Cells](../assets/images/dtan212/ch05_cerebellum_layers_purkinje.png)
+![Cerebellum Layers and Purkinje Cells](images/dtan212/ch05_cerebellum_layers_purkinje.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพบน (3D Histology of Cerebellar Cortex):** แสดงรอยหยักของสมองน้อยประกอบด้วย **Cerebellar cortex (Gray matter) 3 ชั้น** ล้อมรอบแกนกลาง **Medullary center (White matter + Deep cerebellar nuclei)**

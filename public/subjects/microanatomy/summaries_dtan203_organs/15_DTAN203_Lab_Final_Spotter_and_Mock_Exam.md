@@ -151,7 +151,7 @@ flowchart TD
 
 ### Spotter 1: Fundic Glands of Stomach (`Labfinal.pdf` p.12 — Slide no. D3-87)
 
-![Fundic glands slide D3-87](../assets/images/dtan203/lab203_stomach_fundic_glands.png)
+![Fundic glands slide D3-87](images/dtan203/lab203_stomach_fundic_glands.webp)
 
 **Landmark Walkthrough (จากบนลงล่างตามภาพ):**
 1. **Surface mucous cells & Gastric pits (ด้านบนสุดของภาพ):** บุผิวด้วย **simple columnar epithelium** ชนิด **surface mucous cells** (ไม่พบ goblet cells) ยอดเซลล์ใสจางจากเมือก (mucigen); รอยเว้าลงไปคือ **Gastric pits** ที่ตื้นกว่า Pylorus อย่างชัดเจน (สัดส่วน Pit : Gland ประมาณ **1:3 ถึง 1:4**)
@@ -165,7 +165,7 @@ flowchart TD
 
 ### Spotter 2: Gastro-Duodenal Junction (`Labfinal.pdf` p.17 — Slide no. 63)
 
-![Gastro-duodenal junction slide 63](../assets/images/dtan203/lab203_gastroduodenal_junction.png)
+![Gastro-duodenal junction slide 63](images/dtan203/lab203_gastroduodenal_junction.webp)
 
 **Landmark Walkthrough (แยกซ้าย–ขวาให้ขาดภายใน 5 วินาที):**
 1. **Gastric side (ฝั่งขวา — Pyloric part):**
@@ -183,7 +183,7 @@ flowchart TD
 
 ### Spotter 3: Colon & Taeniae Coli (`Labfinal.pdf` p.30 — Slide no. D4-01)
 
-![Colon Taenia coli slide D4-01](../assets/images/dtan203/lab203_colon_taenia_coli.png)
+![Colon Taenia coli slide D4-01](images/dtan203/lab203_colon_taenia_coli.webp)
 
 **Landmark Walkthrough (สไลด์ยอดฮิตที่ออกซ้ำทุกปีใน `57_Micro_final`!):**
 1. **Crypts of Lieberkühn (ด้านบน):** พื้นผิวด้านในเรียบ **ไม่มี Villi**; ท่อ **Crypts of Lieberkühn** ยาวตรงเรียงติดกันใน lamina propria ลงไปจรด muscularis mucosae เต็มไปด้วย **goblet cells** ใส ๆ
@@ -199,7 +199,7 @@ flowchart TD
 
 #### 4A. Islets of Langerhans Triple/Dual Immunofluorescence (`ch14_islets_of_langerhans_immuno.png` — ตรงกับ `Labfinal` p.93–94 และ `57_Micro_final` Lab Q9 & Q32)
 
-![Islets of Langerhans Immunofluorescence](../assets/images/dtan203/ch14_islets_of_langerhans_immuno.png)
+![Islets of Langerhans Immunofluorescence](images/dtan203/ch14_islets_of_langerhans_immuno.webp)
 
 **Landmark Walkthrough (เปรียบเทียบ Mouse vs Human & ตาราง 4 เซลล์):**
 - **$\beta$-cells (B-cells — สีแดง Red ในภาพล่าง; 60–70%):** มากที่สุด อยู่ตรงกลาง/กระจายทั่ว islet สร้าง **Insulin** $\to$ กระตุ้น **Hepatic glycogenesis** ลดน้ำตาลในเลือด (เสีย $\to$ เบาหวาน Type 1 DM)
@@ -212,7 +212,7 @@ flowchart TD
 
 #### 4B. Hepatic Lobule & Portal Triad (`ch09_portal_triad_histology.png` — ตรงกับ `Labfinal` p.42 & `Quiz 7/9` Q2 & `57_Micro_final` Lab X)
 
-![Liver Portal Triad and Pig vs Human Lobule](../assets/images/dtan203/ch09_portal_triad_histology.png)
+![Liver Portal Triad and Pig vs Human Lobule](images/dtan203/ch09_portal_triad_histology.webp)
 
 **Landmark Walkthrough:**
 1. **Classic Liver Lobule (ภาพขวาบน & ขวาล่าง):** รูปหกเหลี่ยม (hexagonal) มี **Central vein** อยู่ตรงกลาง (หลอดเลือดผนังบางมาก มีแผ่น hepatocyte cords แผ่พุ่งเข้าหาเป็นรัศมี) และมี **Portal triads** ตามมุมของรูปหกเหลี่ยม — *สังเกตภาพขวาล่างที่ขอบรอบ lobule มีแถบ CT สีเทา-ฟ้าล้อมชัดเจน = **Pig liver** (คำตอบข้อสอบ Lab หน้า 19!)*
@@ -225,7 +225,7 @@ flowchart TD
 
 ### Spotter 5: Kidney Special Landmarks & Papillary Duct Trap (`Labfinal.pdf` p.48 — 0-text Instructor Slide)
 
-![Kidney landmarks Labfinal p48](../assets/images/dtan203/lab203_kidney_landmarks.png)
+![Kidney landmarks Labfinal p48](images/dtan203/lab203_kidney_landmarks.webp)
 
 **Landmark Walkthrough (ถอดรหัสภาพ 0-text หน้า 48 ของอาจารย์ทั้ง 4 ชุด):**
 1. **แถวบน (Renal Papilla, Papillary Duct & Minor Calyx):**
@@ -243,7 +243,7 @@ flowchart TD
 
 ### Spotter 6: Male Reproductive Spotter Sheet (`Labfinal.pdf` p.59 — 0-text Instructor Spotter)
 
-![Male reproductive spotter sheet Labfinal p59](../assets/images/dtan203/lab203_male_repro_spotter.png)
+![Male reproductive spotter sheet Labfinal p59](images/dtan203/lab203_male_repro_spotter.webp)
 
 **Landmark Walkthrough (แผ่นรวมข้อสอบ Lab ของ อ.ปานจิตต์ ตรงกับ `57_Micro_final` Lab Q12, Q17 และหน้า 17 เป๊ะ!):**
 1. **ภาพบน — Seminiferous Tubule & Interstitium (เลข 1–8):**
@@ -268,7 +268,7 @@ flowchart TD
 
 ### Spotter 7: Endometrial Phases (`ch11_endometrial_phases.png` — ตรงกับ `Labfinal` p.52 & `Quiz 11` Q4 & `57_Micro_final` Lab Q15, Q29, p.16)
 
-![Endometrial phases proliferative secretory menstrual](../assets/images/dtan203/ch11_endometrial_phases.png)
+![Endometrial phases proliferative secretory menstrual](images/dtan203/ch11_endometrial_phases.webp)
 
 **Landmark Walkthrough (สไลด์ที่ออก Lab ถึง 2–3 ข้อใน `57_Micro_final`!):**
 1. **การแบ่งชั้นจากในออกนอก (ทุกสไลด์มดลูก):**
@@ -284,7 +284,7 @@ flowchart TD
 
 ### Spotter 8: Pituitary Gland — Pars Distalis (`Labfinal.pdf` p.74 — Slide D4-50/52)
 
-![Pituitary pars distalis slide D4-50](../assets/images/dtan203/lab203_pituitary_pars_distalis.png)
+![Pituitary pars distalis slide D4-50](images/dtan203/lab203_pituitary_pars_distalis.webp)
 
 **Landmark Walkthrough (ตอบคำถามบนสไลด์ & โยงข้อสอบ `57_Micro_final` Lab Q33!):**
 1. **ภาพขยายมุมขวาบน (3 สีชี้ขาดใน Pars distalis):**
@@ -298,7 +298,7 @@ flowchart TD
 
 ### Spotter 9: Thyroid Gland — Active State & C Cells (`Labfinal.pdf` p.82 — Slide 78)
 
-![Thyroid active state slide 78](../assets/images/dtan203/lab203_thyroid_active_c_cells.png)
+![Thyroid active state slide 78](images/dtan203/lab203_thyroid_active_c_cells.webp)
 
 **Landmark Walkthrough (เทียบ Active vs Resting & C cells):**
 1. **Follicular cells (Active state — ในสไลด์หลัก & ภาพขวาบนลูกศรเหลือง):** รูปทรง **cuboidal ถึง columnar** (สูงกว่าใน Resting state หน้า 81 ที่แบนเป็น **low cuboidal ถึง squamous**); กระตุ้นโดย **TSH** จาก basophil ของ pars distalis ให้ดูดซึม colloid กลับเข้าไปย่อยและหลั่ง **active $T_3$ และ $T_4$** ออกสู่กระแสเลือด
@@ -310,7 +310,7 @@ flowchart TD
 
 ### Spotter 10: Adrenal Gland — Cortex Zones & Medulla (`Labfinal.pdf` p.88 — Slide 80)
 
-![Adrenal gland cortex zones slide 80](../assets/images/dtan203/lab203_adrenal_cortex_zones.png)
+![Adrenal gland cortex zones slide 80](images/dtan203/lab203_adrenal_cortex_zones.webp)
 
 **Landmark Walkthrough (เรียงจาก Capsule นอกสุด $\to$ Medulla ในสุด — ตรงกับ `Quiz 14` Q4–5 & `57_Micro_final` Lab Q40!):**
 1. **Capsule (มุมขวาบน):** Dense fibrous CT ล้อมรอบด้วยเนื้อเยื่อไขมัน

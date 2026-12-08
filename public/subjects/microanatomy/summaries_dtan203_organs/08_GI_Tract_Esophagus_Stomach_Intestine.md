@@ -258,7 +258,7 @@ flowchart TD
 
 ### ภาพที่ 1: โครงสร้าง 4 ชั้นมาตรฐานของทางเดินอาหาร (`ch08_gi_general_4layers.png`)
 
-![General 4 Layers of GI Tract](../assets/images/dtan203/ch08_gi_general_4layers.png)
+![General 4 Layers of GI Tract](images/dtan203/ch08_gi_general_4layers.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ด้านบนซ้าย (กล่องเหลือง Mucosa):** ชี้ 3 ชั้นย่อยของ Mucosa ได้แก่ **Epithelium**, **Lamina propria**, และ **Muscularis mucosae**
@@ -271,7 +271,7 @@ flowchart TD
 
 ### ภาพที่ 2: จุลกายวิภาคศาสตร์ของหลอดอาหาร (`ch08_esophagus_histology.png`)
 
-![Esophagus Histology](../assets/images/dtan203/ch08_esophagus_histology.png)
+![Esophagus Histology](images/dtan203/ch08_esophagus_histology.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **Epi (Epithelium):** ชั้นบนสุดหนาเด่นชัด เป็น **Stratified squamous non-keratinized epithelium** (มีเซลล์มีนิวเคลียสถึงผิวบนสุด ไม่พบชั้น Stratum corneum)
@@ -283,7 +283,7 @@ flowchart TD
 
 ### ภาพที่ 3: รอยต่อระหว่างหลอดอาหารและกระเพาะอาหาร (`ch08_gastroesophageal_junction.png`)
 
-![Gastro-esophageal Junction](../assets/images/dtan203/ch08_gastroesophageal_junction.png)
+![Gastro-esophageal Junction](images/dtan203/ch08_gastroesophageal_junction.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **เส้นประสีดำแนวตั้ง (Gastro-esophageal Junction):** แสดงจุดเปลี่ยนฉับพลันของ Epithelium (Squamocolumnar junction / Z-line)
@@ -298,7 +298,7 @@ flowchart TD
 
 ### ภาพที่ 4: ชนิดเซลล์ใน Fundic Gland ของกระเพาะอาหาร (`ch08_stomach_fundic_gland_cells.png`)
 
-![Stomach Fundic Gland Cells](../assets/images/dtan203/ch08_stomach_fundic_gland_cells.png)
+![Stomach Fundic Gland Cells](images/dtan203/ch08_stomach_fundic_gland_cells.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ส่วนบนสุด (Lumen of stomach & Gastric pit):** บุด้วย Surface mucous cells ต่อลงไปยัง **Mucous neck cells** ที่บริเวณคอต่อม (ตารางขวาระบุชัดเจน: หลั่ง **Mucus + Bicarbonate**)
@@ -334,7 +334,7 @@ flowchart LR
 
 ### ภาพที่ 5: โครงสร้างชั้นผนังของลำไส้เล็ก (`ch08_small_intestine_layers.png`)
 
-![Small Intestine Layers](../assets/images/dtan203/ch08_small_intestine_layers.png)
+![Small Intestine Layers](images/dtan203/ch08_small_intestine_layers.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ทางซ้าย (Lumen & Mucosa):** แสดงส่วนยื่นของเยื่อบุ (Villi ด้านบน) และ **Intestinal glands / Crypts of Lieberkühn** (Simple straight tubular glands) ที่ทอดตัวเต็มความหนา **LP (Lamina propria)** ลงมาชนแถบกล้ามเนื้อเรียบบางๆ คือ **Muscularis mucosae (MM)** (เส้นประสีแดงเส้นที่ 1–2)
@@ -346,7 +346,7 @@ flowchart LR
 
 ### ภาพที่ 6: ตารางสรุปเปรียบเทียบ 3 ส่วนของลำไส้เล็ก (`ch08_duodenum_jejunum_ileum_diff.png`)
 
-![Duodenum Jejunum Ileum Comparison Template](../assets/images/dtan203/ch08_duodenum_jejunum_ileum_diff.png)
+![Duodenum Jejunum Ileum Comparison Template](images/dtan203/ch08_duodenum_jejunum_ileum_diff.webp)
 
 **Landmark-by-Landmark Walkthrough (เติมคำตอบลงในตารางฝึกหัดของอาจารย์แบบสมบูรณ์!):**
 1. **Mucosa — Epithelium:** ทั้ง 3 ส่วนเป็น **Simple columnar epithelium with striated (brush) border & goblet cells** โดยปริมาณ Goblet cells เรียงจากน้อยไปมาก: **Duodenum < Jejunum < Ileum** ส่วนรูปร่าง Villi ต่างกันคือ **Duodenum = Leaflet-shaped**, **Jejunum = Tall & Fork-shaped**, **Ileum = Short & Club-shaped**
@@ -356,7 +356,7 @@ flowchart LR
 
 ### ภาพที่ 6B: สไลด์เปรียบเทียบ Duodenum vs Jejunum vs Ileum (`ch08_duodenum_jejunum_ileum_micrographs.png`)
 
-![Duodenum Jejunum Ileum Histological Micrographs](../assets/images/dtan203/ch08_duodenum_jejunum_ileum_micrographs.png)
+![Duodenum Jejunum Ileum Histological Micrographs](images/dtan203/ch08_duodenum_jejunum_ileum_micrographs.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **แผงซ้าย (Duodenum):** ภาพบนและล่างซ้ายแสดง **Villi รูปใบไม้ (Leaflet-shaped)** ชั้น **LP** มี Crypts of Lieberkühn (`CrLi`) คั่นด้วย **MM** (Muscularis mucosae) ซึ่งด้านล่างเป็นชั้น **SM** ที่อัดแน่นด้วย **Brunner's glands (`BrGl`)** สีชมพูจาง-อมม่วง (Mucous acini) เหนือ **ME** ชัดเจน
@@ -367,7 +367,7 @@ flowchart LR
 
 ### ภาพที่ 7: ไส้ติ่งและเนื้อเยื่อน้ำเหลือง MALT (`ch08_colon_appendix_malt.png`)
 
-![Appendix Histology and MALT](../assets/images/dtan203/ch08_colon_appendix_malt.png)
+![Appendix Histology and MALT](images/dtan203/ch08_colon_appendix_malt.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพบน (Low power X-section ของ Appendix):** เอกลักษณ์ที่จำได้ทันทีในแล็บคือเห็นวงกลมท่อขนาดเล็กที่มี **Lymphoid follicles (MALT) ติดสีม่วงเข้มกลมเรียงตัวเป็นพวงเต็มรอบวง** ในชั้น LP และ SM รอบๆ Lumen ขนาดเล็กขรุขระ

@@ -226,7 +226,7 @@ Retina แบ่งออกเป็น 2 บริเวณโดยมีข�
 
 ### ภาพที่ 1: โครงสร้าง 5 ชั้นของกระจกตา (Layers of Cornea)
 
-![5 Layers of Cornea](../assets/images/dtan203/ch13_cornea_5_layers.png)
+![5 Layers of Cornea](images/dtan203/ch13_cornea_5_layers.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **Corneal epithelium (บนสุด):** สังเกตแถบสีม่วงเข้มด้านบนสุด เป็น **Nonkeratinized stratified squamous epithelium** (~5–6 ชั้น) ด้านล่างสุดเป็นชั้น basal columnar/cuboidal และแบนราบลงเมื่อถึงผิวบน
@@ -239,7 +239,7 @@ Retina แบ่งออกเป็น 2 บริเวณโดยมีข�
 
 ### ภาพที่ 2: รอยต่อ Corneoscleral Junction (Limbus) และระบบระบาย Aqueous Humor
 
-![Corneoscleral Junction and Canal of Schlemm](../assets/images/dtan203/ch13_limbus_canal_of_schlemm.png)
+![Corneoscleral Junction and Canal of Schlemm](images/dtan203/ch13_limbus_canal_of_schlemm.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพจุลทรรศน์ด้านบนซ้าย (a) & ภาพ SEM (b):**
@@ -254,7 +254,7 @@ Retina แบ่งออกเป็น 2 บริเวณโดยมีข�
 
 ### ภาพที่ 3: จอประสาทตา 10 ชั้น (10 Layers of Neural Retina)
 
-![10 Layers of Neural Retina](../assets/images/dtan203/ch13_retina_10_layers.png)
+![10 Layers of Neural Retina](images/dtan203/ch13_retina_10_layers.webp)
 
 **Landmark-by-Landmark Walkthrough (ไล่จากด้านล่าง/นอก = 1 ไปด้านบน/ใน = 10 ตามตัวเลขในภาพ):**
 - **โครงสร้างใต้ Retina:** **Choroid** (มีเม็ดสีน้ำตาลและหลอดเลือด) และ **Lamina vitrea (Bruch's membrane)**
@@ -302,7 +302,7 @@ flowchart TD
 
 ### ภาพที่ 4: โครงสร้าง Cochlea, Scala Media, Stria Vascularis และ Organ of Corti
 
-![Cochlea and Scala Media](../assets/images/dtan203/ch13_cochlea_scala_media.png)
+![Cochlea and Scala Media](images/dtan203/ch13_cochlea_scala_media.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **แผนภาพบนขวา (a & b):** แสดงแกนเกลียว Cochlea ที่มี **Helicotrema** ตรงยอดเป็นจุดเชื่อม Scala vestibuli และ Scala tympani; เมื่อขยายหนึ่งขด (b) จะเห็นโพรง 3 ชั้น:
@@ -316,7 +316,7 @@ flowchart TD
 
 ### ภาพที่ 5: Macula ใน Utricle และ Saccule พร้อม Otolithic Membrane
 
-![Macula and Otolithic Membrane](../assets/images/dtan203/ch13_macula_statoconial_membrane.png)
+![Macula and Otolithic Membrane](images/dtan203/ch13_macula_statoconial_membrane.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพ H&E บนซ้าย:** แสดงความสัมพันธ์ทางกายวิภาคในโพรง vestibule ที่อยู่ติดกัน: **Macula of saccule** (แนวตั้งในผนัง saccule), **Macula of utricle** (แนวราบใน utricle) และ **Crista ampullaris of anterior semicircular canal** (สันนูนใน ampulla ข้างๆ กัน)
@@ -327,7 +327,7 @@ flowchart TD
 
 ### ภาพที่ 6: Crista Ampullaris และ Cupula (ไม่มี Otoliths!)
 
-![Crista Ampullaris and Cupula](../assets/images/dtan203/ch13_crista_ampullaris_cupula.png)
+![Crista Ampullaris and Cupula](images/dtan203/ch13_crista_ampullaris_cupula.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพ H&E บนขวา:** แสดง **Ampulla of semicircular canal** ล้อมด้วย **perilymph space** และ **bone**; ภายใน ampulla เห็นสันนูนทรงโค้งยื่นขึ้นมาคือ **Crista** (อยู่ใกล้กับ *utricle* และ *macula* ที่เป็นแนวราบ)
@@ -338,7 +338,7 @@ flowchart TD
 
 ### ภาพที่ 7: โครงสร้างของ Taste Bud (ต่อมรับรส)
 
-![Structure of Taste Buds](../assets/images/dtan203/ch13_taste_bud_structure.png)
+![Structure of Taste Buds](images/dtan203/ch13_taste_bud_structure.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **แผนภาพบนขวาและล่างซ้าย (a):** แสดงรูปร่าง **Barrel-shaped** ที่ฝังใน stratified squamous epithelium ของลิ้น ด้านบนเปิดออกเป็นรูเล็กๆ ชื่อ **Taste pore**; ภายในมีเซลล์ 3 ชนิด:

@@ -47,7 +47,7 @@
 > - **Tracheal cartilage** **ไม่ใช่** Laryngeal cartilage! (`Exam 54 Q3`)  
 > - ข้อใด **ไม่ใช่** จุดเกาะของ Intrinsic muscles of larynx? → **Corniculate cartilage** (และ Cuneiform) ส่วน Cricoid, Thyroid, Arytenoid, Epiglottis ล้วนมีกล้ามเนื้อ Intrinsic มาเกาะทั้งสิ้น (`Exam 57 Q10`)
 
-![โครงกระดูกอ่อนกล่องเสียงทั้ง 9 ชิ้นแบ่งเป็นชนิดเดี่ยว 3 ชิ้นและชนิดคู่ 3 คู่](../images/ch02_larynx_skeleton_cartilages.png)
+![โครงกระดูกอ่อนกล่องเสียงทั้ง 9 ชิ้นแบ่งเป็นชนิดเดี่ยว 3 ชิ้นและชนิดคู่ 3 คู่](../images/ch02_larynx_skeleton_cartilages.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (9 Laryngeal Cartilages):**
 - **Anterior view:** เห็น **Epiglottis** โผล่พ้นขอบบน **Thyroid cartilage** (มีรอยบาก Thyroid notch และ Thyrohyoid membrane เชื่อม Hyoid) และด้านล่างเห็นด้านหน้าแคบของ **Cricoid cartilage** (Arch) ต่อกับ Tracheal rings
@@ -61,7 +61,7 @@
    - **การเคลื่อนไหว:** **หมุน (Rotate)** และ **เลื่อนไถล (Slide)** Arytenoid cartilages
    - **ผลลัพธ์:** **กางออก (Abduct)** และ **หุบเข้า (Adduct)** Vocal ligaments → เปิด–ปิด **Rima glottidis**
 
-![กลไกการเคลื่อนไหวของข้อต่อ Cricothyroid และ Cricoarytenoid ในการตึง หย่อน กาง และหุบสายเสียง](../images/ch02_laryngeal_joints_abduction.png)
+![กลไกการเคลื่อนไหวของข้อต่อ Cricothyroid และ Cricoarytenoid ในการตึง หย่อน กาง และหุบสายเสียง](../images/ch02_laryngeal_joints_abduction.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Laryngeal Joints):**
 - **ฝั่งซ้าย (Lateral view — Cricothyroid joint):** จุดสีส้มคือ **Cricothyroid joint (pivot point)** ระหว่าง Inferior horn ของ Thyroid กับ Cricoid; เมื่อกล้ามเนื้อดึงตามแนวลูกศร Thyroid cartilage จะโน้มไปข้างหน้า–ลงล่าง (เส้นประ + ลูกศรโค้งส้ม) ทำให้ระยะระหว่าง Thyroid angle กับ Arytenoid ยืดออก → **Vocal ligament ตึงขึ้น**
@@ -86,13 +86,13 @@
 | **ขอบอิสระด้านล่าง / ด้านหน้า** | **Vestibular ligament** → หุ้มด้วยเยื่อเมือกเป็น **Vestibular fold ("False vocal fold")** *(สีชมพู, ไม่สั่นสร้างเสียง)* | **ด้านหน้าหนาตัวเป็น:** **Median cricothyroid ligament** *(เชื่อม Thyroid–Cricoid ด้านหน้า)* |
 | **ความสัมพันธ์กับช่องกล่องเสียง** | เป็นแกนผนังข้างของ **Laryngeal vestibule** | เป็น **Lateral wall ของ Infraglottic cavity** (`Exam 57 Q9`!) |
 
-![เยื่อ Quadrangular membrane และขอบอิสระทั้ง 2 เส้นคือ Aryepiglottic fold และ Vestibular fold](../images/ch02_quadrangular_membrane_vestibular.png)
+![เยื่อ Quadrangular membrane และขอบอิสระทั้ง 2 เส้นคือ Aryepiglottic fold และ Vestibular fold](../images/ch02_quadrangular_membrane_vestibular.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Quadrangular Membrane):**
 - **Lateral views:** เห็นแผ่น Quadrangular membrane เชื่อมขอบข้าง **Epiglottis** ไปยัง **Arytenoid cartilage** มีขอบบนหนาเป็น **Aryepiglottic ligament** และขอบล่างหนาเป็น **Vestibular ligament**
 - **Posterior & Posterolateral 3D views (สีเขียว):** แสดงตำแหน่ง **Quadrangular membrane** อยู่ด้านในและเหนือต่อกระดูกอ่อน มี **Cuneiform cartilage** แทรกอยู่ภายในเยื่อแผ่นนี้
 
-![กรวยเยื่อ Conus elasticus ที่ขอบบนเป็น Vocal ligament ด้านหน้าเป็น Median cricothyroid ligament และจุดเจาะ Cricothyrotomy](../images/ch02_conus_elasticus_cricothyrotomy.png)
+![กรวยเยื่อ Conus elasticus ที่ขอบบนเป็น Vocal ligament ด้านหน้าเป็น Median cricothyroid ligament และจุดเจาะ Cricothyrotomy](../images/ch02_conus_elasticus_cricothyrotomy.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Conus Elasticus & Cricothyrotomy):**
 - **ภาพขวาบน (3D & Anterior view):** รูปกรวย **Conus elasticus** พุ่งขึ้นจากขอบบน Cricoid cartilage มีขอบบนอิสระเป็น **Vocal ligament** และส่วนหนาตรงกลางด้านหน้าเป็น **Median cricothyroid ligament**
@@ -118,7 +118,7 @@
   - **Vestibular fold ("False vocal fold"):** อยู่ด้านนอก/บน, **สีชมพู (Pink)**
   - **Vocal fold ("True vocal fold"):** อยู่ด้านใน/ล่าง, **สีขาวมุก (Pearly white)** (เพราะเป็น Stratified squamous epithelium ไม่มีต่อมและเส้นเลือดน้อย, อาศัยเมือกจาก Saccule ใน Ventricle มาหล่อลื่น)
 
-![โครงสร้างช่องภายในกล่องเสียงทั้ง 4 ส่วน ชี้ Rima vestibuli, Ventricle, Saccule ที่มีต่อมเมือก, Rima glottidis และ Infraglottic cavity](../images/ch02_larynx_cavities_rima_glottidis.png)
+![โครงสร้างช่องภายในกล่องเสียงทั้ง 4 ส่วน ชี้ Rima vestibuli, Ventricle, Saccule ที่มีต่อมเมือก, Rima glottidis และ Infraglottic cavity](../images/ch02_larynx_cavities_rima_glottidis.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Laryngeal Cavities):**
 - **ภาพขวาบน (Superior view ผ่าน Laryngeal inlet):** เปรียบเทียบความกว้าง **Rima vestibuli** (ระหว่าง Vestibular folds ด้านนอก) กับ **Rima glottidis** (ระหว่าง Vocal folds ด้านในซึ่งแคบกว่า), เห็น **Cuneiform tubercle, Corniculate tubercle, Interarytenoid fold** ด้านหลัง
@@ -154,7 +154,7 @@
 > 3. **วางบนผิวนอก Conus elasticus (`Exam 55 Q4`):** **Thyroarytenoid & Vocalis muscles**  
 > 4. **วางบน Quadrangular membrane (`Exam 54 Q5`):** **Thyroepiglottic** (และ Aryepiglottic ในขอบบน)
 
-![กล้ามเนื้อที่เกาะจาก Cricoid cartilage ทั้ง 3 มัดพร้อมกลไก Abduction และ Adduction ของสายเสียง](../images/ch02_larynx_intrinsic_muscles_cricoid.png)
+![กล้ามเนื้อที่เกาะจาก Cricoid cartilage ทั้ง 3 มัดพร้อมกลไก Abduction และ Adduction ของสายเสียง](../images/ch02_larynx_intrinsic_muscles_cricoid.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Muscles from Cricoid Cartilage):**
 - **ด้านซ้าย–กลาง (Posterior & Posterolateral views):** เห็น **Posterior cricoarytenoid** เกาะเต็มหลัง Lamina of cricoid แล้วพุ่งเฉียงขึ้นข้างไปเกาะ Muscular process ของ Arytenoid ส่วน **Lateral cricoarytenoid** พุ่งเฉียงขึ้นหลังมาจาก Arch of cricoid (ภาพตัด Cricothyroid ออกเพื่อโชว์ด้านใน)
@@ -190,7 +190,7 @@ flowchart TD
 | **Sensory Nerve** | **Internal laryngeal n.** (← Superior laryngeal n. ← CN X)<br>*(รับความรู้สึก **ที่ Vocal fold และด้านบน** — เจาะ Thyrohyoid membrane)* | **Recurrent laryngeal n.** (← CN X)<br>*(รับความรู้สึก **ที่ Vocal fold และด้านล่าง**)* |
 | **Motor Nerve** | **Cricothyroid m. เท่านั้น** ← **External laryngeal n.** (← Superior laryngeal n. ← CN X) | **Intrinsic muscles อื่นทุกมัด (8 มัดที่เหลือ)** ← **Recurrent laryngeal n. (CN X)** |
 
-![แผนผังระบบประสาทของกล่องเสียงจาก CN X แยกแขนง Superior laryngeal nerve และ Recurrent laryngeal nerve ทั้งซ้ายและขวา](../images/ch02_larynx_blood_nerve_supply.png)
+![แผนผังระบบประสาทของกล่องเสียงจาก CN X แยกแขนง Superior laryngeal nerve และ Recurrent laryngeal nerve ทั้งซ้ายและขวา](../images/ch02_larynx_blood_nerve_supply.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Nerve Supply of Larynx):**
 - **แผนผังตรงกลาง:** **CN X** แตก **Superior laryngeal n.** แบ่งเป็น **External laryngeal n. (Motor เฉพาะ Cricothyroid m.)** และ **Internal laryngeal n. (Sensory เหนือ Vocal fold)** ส่วน **Recurrent laryngeal n. (RLN)** รับ **Sensory ใต้ Vocal fold** และ **Motor กล้ามเนื้อ Intrinsic ทั้งหมดยกเว้น Cricothyroid**

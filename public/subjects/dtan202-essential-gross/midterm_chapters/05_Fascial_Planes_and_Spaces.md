@@ -46,9 +46,9 @@
 
 บริเวณคอแบ่งพังผืดออกเป็น 2 ระดับใหญ่ คือ **Superficial cervical fascia** (หุ้มหลอดเลือดดำชั้นตื้นและ **Platysma**) และ **Deep cervical fascia** (หุ้มกล้ามเนื้อ อวัยวะ หลอดเลือด และเส้นประสาท ช่วยให้อวัยวะในคอขยับเลื่อนตัวได้สะดวกเมื่อกลืนหรือหันศีรษะ):
 
-![ภาพตัดขวางและแนวแกนกลางลำคอแสดงชั้นพังผืดคอทั้งหมด พร้อมการเทียบเคียงกับชั้น SCALP](../images/ch05_neck_fascia_cross_section.png)
+![ภาพตัดขวางและแนวแกนกลางลำคอแสดงชั้นพังผืดคอทั้งหมด พร้อมการเทียบเคียงกับชั้น SCALP](../images/ch05_neck_fascia_cross_section.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch05_neck_fascia_cross_section.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch05_neck_fascia_cross_section.webp`):**
 - **ภาพตัดขวางด้านซ้ายบน:** เห็นโครงสร้างคอเรียงจากนอกเข้าใน: Skin → Superficial fascia (มี **Platysma** ด้านหน้า) → **Investing fascia** (เส้นแดงรอบนอกสุดของ Deep fascia) → กลุ่ม **Cervical visceral fascia** (สีฟ้า/เขียวหุ้ม **Thyroid**, **Trachea**, **Esophagus**) → **Carotid sheath** (สีส้มขนาบข้าง ซ้าย-ขวา) → **Prevertebral fascia** (เส้นส้มหุ้ม **Vertebra** และกล้ามเนื้อรอบกระดูกสันหลัง) ภาพวาดตรงกลางเขียนสรุปหน้าตาเหมือน *"8 รอบนอก (8 ramen)"* (วงบน = Visceral, วงล่าง = Prevertebral, วงเล็กสองข้าง = Carotid sheath, วงใหญ่รอบนอก = Investing fascia)
 - **ภาพตัดตามยาว (Sagittal section) ด้านขวา:** สังเกตความยาวขึ้นด้านบนที่ไม่เท่ากันของ Visceral fascia! ด้านหน้า (**Pretracheal fascia**) สิ้นสุดแค่ **Hyoid bone** ส่วนด้านหลัง (**Buccopharyngeal fascia**) ยืดขึ้นไปสุดที่ **Base of skull**
 
@@ -63,9 +63,9 @@
 | **5. Alar fascia** | แผ่นพังผืดบางๆ แทรกอยู่ระหว่าง Buccopharyngeal fascia กับ Prevertebral fascia | • แบ่งช่องหลังคอหอยออกเป็น 2 ช่อง: Retropharyngeal space (หน้า) และ Danger space (หลัง)<br>• **สำคัญที่สุด:** **Alar fascia สิ้นสุดที่ระดับ C7 โดยเชื่อมรวม (Fusion) กับ Buccopharyngeal fascia!** |
 | **6. Carotid sheath** | ท่อ Loose CNT ทอดตัวจาก **Base of skull ถึง Root of neck** (ด้านข้างซ้าย-ขวา) | • **Contents:** **Common & Internal carotid arteries** (ด้าน Medial), **Internal jugular vein** (ด้าน Lateral), และ **Vagus nerve CN X** (อยู่ด้านหลังระหว่าง Artery กับ Vein) |
 
-![รายละเอียด Cervical visceral fascia แบ่งเป็น Pretracheal fascia ด้านหน้าและ Buccopharyngeal fascia ด้านหลัง](../images/ch05_cervical_visceral_pretracheal_buccopharyngeal.png)
+![รายละเอียด Cervical visceral fascia แบ่งเป็น Pretracheal fascia ด้านหน้าและ Buccopharyngeal fascia ด้านหลัง](../images/ch05_cervical_visceral_pretracheal_buccopharyngeal.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch05_cervical_visceral_pretracheal_buccopharyngeal.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch05_cervical_visceral_pretracheal_buccopharyngeal.webp`):**
 - **ภาพตัดตามยาวด้านซ้าย:** ลูกศรสีเขียวชี้ **Buccopharyngeal fascia** (เส้นเขียว) ที่ยื่นยาวขึ้นไปถึง Base of skull แล้วคลุมด้านหลังของ Pharynx/Esophagus ลงสู่ช่องอก (Posterior mediastinum) ส่วนลูกศรสีดำชี้ **Pretracheal fascia** (เส้นฟ้า) ด้านหน้า Trachea และ Thyroid gland ซึ่งด้านบนหยุดแค่กระดูก Hyoid และด้านล่างต่อเนื่องกับเยื่อหุ้มหัวใจ (Fibrous pericardium)
 - **คำบรรยายด้านล่างขวา:** ย้ำความต่อเนื่องด้านหน้าของ Buccopharyngeal fascia ว่าเมื่อคลุม Pharyngeal constrictor แล้วจะทอดผ่าน **Pterygomandibular raphe** ไปคลุม **Buccinator muscle** ในแก้ม
 
@@ -97,9 +97,9 @@ flowchart TD
     PT["Pretracheal Space (Ant. to Trachea / Thyroid)"] -->|"Descends Anteriorly"| PC["Anterior Mediastinum -> Fibrous Pericardium"]
 ```
 
-![แผนภาพแสดง Fascial spaces ของคอ การสิ้นสุดของ Alar fascia ที่ C7 และความแตกต่างระหว่าง Retropharyngeal space กับ Danger space](../images/ch05_carotid_sheath_danger_space.png)
+![แผนภาพแสดง Fascial spaces ของคอ การสิ้นสุดของ Alar fascia ที่ C7 และความแตกต่างระหว่าง Retropharyngeal space กับ Danger space](../images/ch05_carotid_sheath_danger_space.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch05_carotid_sheath_danger_space.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch05_carotid_sheath_danger_space.webp`):**
 - **ภาพตัดตามยาวซ้าย (Sagittal diagram):** สังเกตแนวเส้นปะสีฟ้า (**Alar fascia**) พาดลงมาเชื่อมรวมกับ **Buccopharyngeal fascia** ที่ระดับกระดูกสันหลังคอ **C7** ทำให้ **True retropharyngeal space** (สีส้มด้านหน้า) สิ้นสุดลง ส่วน **Danger space** (สีเหลืองด้านหลัง) ทอดยาวต่อลงสู่ช่องอกแบบ **No barrier**
 - **ภาพตัดขวางขวาล่าง:** ลูกศรสีแดงชี้ **Alar fascia** ที่คั่นกลางเป็นเส้นแบ่งเขตระหว่าง **Retropharyngeal space** (ด้านหน้าติด Esophagus/Pharynx) และ **Danger space** (ด้านหลังติด Prevertebral fascia หน้า Vertebral body) โดยมี **Carotid sheath** (วงกลมหลอดเลือด+เส้นประสาท) ขนาบอยู่สองข้าง
 
@@ -124,18 +124,18 @@ flowchart TD
    - ที่ขมับเชื่อมติดกับ **Deep temporal fascia** (คลุม Temporalis muscle, แยกออกเป็น 2 แผ่นเหนือ Zygomatic arch โดยมี Superficial/Intermediate temporal fat pad แทรกอยู่ และลึกกว่านั้นมี Deep temporal fat pad ที่ต่อเนื่องลงมาเป็น Buccal fat pad!)
    - ที่แก้มและลำคอเทียบเท่ากับ **Parotideomasseteric fascia** (สร้าง **Deep layer of Parotid capsule**) และ **Investing fascia (SLDCF)** ลงไปจนถึงกล้ามเนื้อที่หุ้ม
 
-![ความต่อเนื่องของชั้น SCALP กับ Temporoparietal fascia, SMAS, Temporal fascia และ Temporal fat pads บริเวณขมับและใบหน้า](../images/ch05_scalp_smas_temporal_fascia.png)
+![ความต่อเนื่องของชั้น SCALP กับ Temporoparietal fascia, SMAS, Temporal fascia และ Temporal fat pads บริเวณขมับและใบหน้า](../images/ch05_scalp_smas_temporal_fascia.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch05_scalp_smas_temporal_fascia.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch05_scalp_smas_temporal_fascia.webp`):**
 - **แถบสีเหลือง–แดง–ม่วง–น้ำเงิน:** ช่วยให้ไล่ระดับชั้นบริเวณขมับ (Temporal region) ได้ชัดเจน:
   - เส้นเหลือง = **Skin**
   - เส้นแดง = **Superficial temporal fascia (Temporoparietal fascia = SMAS = ชั้น A)** ต่อเนื่องลงมาเป็น **Superficial part of Parotid capsule** และชั้น **Platysma**
   - ช่องระหว่างเส้นแดงกับเส้นน้ำเงิน = **Loose CNT / Subgaleal layer (ชั้น L)** และมีจุดตัดของ **Frontal (temporal) branch of CN VII** พาดผ่านบน Zygomatic arch
   - เส้นม่วงและเส้นน้ำเงิน = **Intermediate & Deep temporal fascia (ชั้น P)** คลุม **Temporalis muscle** และมี **Superficial/Intermediate temporal fat pad** แทรกอยู่ระหว่างแผ่นพังผืดก่อนถึง Zygoma (มี Zygomatico-orbital a. & Zygomaticotemporal n. พาดผ่าน) ส่วน **Deep temporal fat pad** อยู่ลึกต่อ Deep temporal fascia และต่อเนื่องลงด้านหน้าเป็น **Buccal fat pad**
 
-![แผ่นสรุปเทียบชั้น SCALP ของศีรษะ ใบหน้า และคอ ฉบับ Approved โดย อ.ปานจิตต์ และ อ.ขจรเกียรติ ร่วมกับโน้ต อ.ทวีพงศ์](../images/lab_scalp_pacs_approved.png)
+![แผ่นสรุปเทียบชั้น SCALP ของศีรษะ ใบหน้า และคอ ฉบับ Approved โดย อ.ปานจิตต์ และ อ.ขจรเกียรติ ร่วมกับโน้ต อ.ทวีพงศ์](../images/lab_scalp_pacs_approved.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`lab_scalp_pacs_approved.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`lab_scalp_pacs_approved.webp`):**
 - **แถบคอลัมน์สี 4 แถบตรงกลาง (เรียงจากขวาไปซ้าย S → C → A → P):**
   - แถบ **S (แดง):** Skin ของศีรษะ → ใบหน้า → คอ
   - แถบ **C (เหลือง):** SubQ (Subcutaneous adipose tissue)
@@ -180,9 +180,9 @@ flowchart TD
 4. **Pterygomandibular space:** อยู่ระหว่างผิวด้านในของ **Ramus of mandible** (ด้านข้าง) กับ **Medial pterygoid muscle** (ด้านใกล้กลาง); ด้านบนเป็น Lateral pterygoid m., ด้านหน้าเป็น Pterygomandibular raphe, ด้านล่างเป็น Pterygomasseteric sling — **เป็นช่องที่ทันตแพทย์แทงเข็มฉีดยาชา Inferior Alveolar Nerve Block (IANB)!** ภายในมี *Inferior alveolar n./a./v.* และ *Lingual n.*
 5. **Parapharyngeal spaces (Lateral pharyngeal & Retropharyngeal spaces):** อยู่ลึกต่อ (Medial to) กล้ามเนื้อ **Medial pterygoid** (กล้ามเนื้อ **Medial pterygoid** จึงเป็นกำแพงกั้นระหว่าง Pterygomandibular space กับ Lateral pharyngeal space!)
 
-![ภาพตัดขวางแสดงความสัมพันธ์ของ Parapharyngeal space, Retropharyngeal space, Buccal space และ Pterygomandibular raphe](../images/ch05_parapharyngeal_transverse_section.png)
+![ภาพตัดขวางแสดงความสัมพันธ์ของ Parapharyngeal space, Retropharyngeal space, Buccal space และ Pterygomandibular raphe](../images/ch05_parapharyngeal_transverse_section.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch05_parapharyngeal_transverse_section.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch05_parapharyngeal_transverse_section.webp`):**
 - สังเกตจากด้านนอกเข้าด้านในบริเวณแก้มและกราม: Buccinator muscle → ทอดไปด้านหลังต่อกับ **Pterygomandibular raphe** (แถบสีชมพู) → **Superior pharyngeal constrictor muscle** → **Buccopharyngeal fascia** (เส้นสีฟ้าเข้ม)
 - ขนาบด้านนอกของ Buccinator คือ **Buccal space** (สีส้ม) ส่วนด้านในลึกต่อ **Medial pterygoid muscle** และด้านข้างต่อ Superior constrictor คือ **Lateral pharyngeal space** (ส่วนหนึ่งของ Parapharyngeal space) ซึ่งเปิดติดต่อด้านหลังเข้าสู่ **Retropharyngeal space** (แถบสีส้มกึ่งกลางหน้ากระดูกสันหลัง) โดยมี **Internal carotid a.** และ **Internal jugular v.** อยู่ด้านหลังข้างๆ
 
@@ -250,21 +250,21 @@ flowchart TD
 > - **Medial pterygoid m.** กั้น `Pterygomandibular` ↔ `Lateral pharyngeal space` (`DTMU54/56/57` ออก Lecture ด้วย!)  
 > - **Lateral pterygoid m.** กั้น `Deep temporal` ↔ `Pterygomandibular space`
 
-![ภาพแสดง Ludwig's angina ที่มีการติดเชื้อลุกลามเข้าสู่ Submandibular, Sublingual และ Submental spaces พร้อมกัน](../images/ch05_ludwigs_angina_submandibular_sublingual.png)
+![ภาพแสดง Ludwig's angina ที่มีการติดเชื้อลุกลามเข้าสู่ Submandibular, Sublingual และ Submental spaces พร้อมกัน](../images/ch05_ludwigs_angina_submandibular_sublingual.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch05_ludwigs_angina_submandibular_sublingual.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch05_ludwigs_angina_submandibular_sublingual.webp`):**
 - **ภาพ ก) (Coronal section):** สีเหลืองแสดงหนองที่แผ่ข้ามแนวกึ่งกลางเชื่อมทั้ง **Sublingual spaces** (เหนือต่อ Mylohyoid), **Submandibular spaces** ทั้ง 2 ข้าง (ใต้ต่อ Mylohyoid), และ **Submental space** (ใต้คางระหว่าง Anterior bellies of digastric)
 - **ภาพ ข) (Clinical photo):** เห็นการบวมตึงเป็นแผ่นแข็งใต้คางและลำคอจน **ไม่เห็น Fold ใดๆ**, อ้าปากค้าง, และลิ้นถูกยกสูงดันไปด้านหลัง เสี่ยงต่อการอุดกั้น **Airway** ถึงเสียชีวิตได้!
 
-![ภาพแสดง Pterygomandibular space กับ Infratemporal space การฉีดยาชา และอาการอ้าปากไม่ได้โดยไม่บวมภายนอก](../images/ch05_pterygomandibular_infratemporal_space.png)
+![ภาพแสดง Pterygomandibular space กับ Infratemporal space การฉีดยาชา และอาการอ้าปากไม่ได้โดยไม่บวมภายนอก](../images/ch05_pterygomandibular_infratemporal_space.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch05_pterygomandibular_infratemporal_space.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch05_pterygomandibular_infratemporal_space.webp`):**
 - **ภาพ ก) (Transverse section):** พื้นที่สีเหลืองคือ **Pterygomandibular space** อยู่ระหว่างด้านในของ Ramus of mandible และด้านนอกของ **Medial pterygoid muscle** โดยมี **Medial pterygoid** กั้นไม่ให้เชื้อข้ามเข้าสู่ Lateral pharyngeal space ด้านใน
 - **ภาพ ข) (Intraoral photo & โน้ตลายมือ):** แสดงการบวมที่ **Anterior tonsillar pillar** และโน้ตสำคัญ: **"อ้าปากไม่ได้ (Trismus) + ไม่มีการบวมของใบหน้า (No extraoral swelling)"** และถ้าลุกลามเข้า Lateral pharyngeal space จะดัน **Uvula เอียงไปฝั่งตรงข้าม** (เช่น ติดเชื้อขวา → Uvula เอียงซ้าย)
 
-![ภาพแสดง Lateral pharyngeal space และ Retropharyngeal space พร้อม Carotid sheath และความเสี่ยงต่อ Airway และ Mediastinum](../images/ch05_lateral_retropharyngeal_spread.png)
+![ภาพแสดง Lateral pharyngeal space และ Retropharyngeal space พร้อม Carotid sheath และความเสี่ยงต่อ Airway และ Mediastinum](../images/ch05_lateral_retropharyngeal_spread.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch05_lateral_retropharyngeal_spread.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch05_lateral_retropharyngeal_spread.webp`):**
 - **ภาพ ก) (Transverse section):** พื้นที่สีเหลืองคือ **Lateral pharyngeal space** (ด้านในต่อ Medial pterygoid m.) ต่อเชื่อมไปด้านหลังสู่กรอบสีแดง (**Retropharyngeal space**) โดยมีวงกลมสีส้ม (**Carotid sheath**) ขนาบอยู่สองข้างของ Retropharyngeal space
 - **ภาพ ข) (Intraoral photo & อาการวิกฤติ):** ผนังคอหอยด้านข้างบวมดันเข้ามาตรงกลาง **Pharynx แคบลง**, **Uvula ถูกเบียดเอียง**, ผู้ป่วย **"กลืนไม่ได้ + นอนราบไม่ได้ (เพราะนอนแล้วหายใจไม่ออก!)"** และเชื้อสามารถลุกลามทำลาย **Sympathetic trunk, CN IX–XII** และลงสู่ **Mediastinum** ได้ (ต้อง Admit ทันที!)
 - **ข้อควรระวังเสริมทางคลินิก (Subcutaneous Emphysema — สไลด์ 46):** หากใช้หัวกรอฟันหรือเป่าลมแรงดันสูงเข้าไปในแผลระหว่างทำฟัน อากาศสามารถแทรกจาก Buccal space → Retropharyngeal space ทำให้เกิด **Subcutaneous emphysema** ใบหน้า-คอบวมและกดมีเสียงกรอบแกรบ และอาจเห็นกระดูกสันหลังคอโค้งผิดรูป (**Kyphotic curve**) จากการเกร็ง

@@ -277,7 +277,7 @@ flowchart TD
 
 ### 3.2 ภาพสไลด์ทฤษฎีและ Hemocytoblast (`ch03_hemocytoblast_lineage_tree.png`)
 
-![Hemocytoblast and Theories](../assets/images/dtan212/ch03_hemocytoblast_lineage_tree.png)
+![Hemocytoblast and Theories](images/dtan212/ch03_hemocytoblast_lineage_tree.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพวาดเซลล์ทางซ้าย (Hemocytoblast):** สังเกตนิวเคลียสทรงกลมขนาดใหญ่ กินพื้นที่เกือบเต็มเซลล์ โครมาตินละเอียดสม่ำเสมอ มีจุดจางทรงกลมภายในนิวเคลียส **2–3 จุด คือ Nucleoli** ล้อมรอบด้วยขอบไซโตพลาสซึมบางๆ ติดสีน้ำเงินอมม่วง (**Basophilic**) จากไรโบโซมอิสระจำนวนมาก (คล้าย Lymphocyte แต่มี Nucleoli ชัดและโครมาตินโปร่งกว่า)
@@ -289,7 +289,7 @@ flowchart TD
 
 ### 3.3 ภาพสไลด์ Polychromatophilic Erythroblast (`ch03_erythropoiesis_stages.png`)
 
-![Polychromatophilic Erythroblast](../assets/images/dtan212/ch03_erythropoiesis_stages.png)
+![Polychromatophilic Erythroblast](images/dtan212/ch03_erythropoiesis_stages.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพกล้องจุลทรรศน์ทางซ้ายบน:** เซลล์ขนาด **9–15 µm** (กลางๆ ของสาย RBC) สังเกตนิวเคลียสตรงกลางที่มีโครมาตินจับกันเป็นปื้นหนาเข้มสลับช่องสีจางชัดเจน คล้ายลาย **ตารางหมากรุก (Checkerboard pattern)** และ **ไม่มี Nucleolus ให้เห็นแล้ว (Nucleolus absent)**
@@ -300,7 +300,7 @@ flowchart TD
 
 ### 3.4 ภาพสไลด์ Erythroblast Enucleation (`ch03_erythroblast_enucleation.png`)
 
-![Erythroblast Enucleation](../assets/images/dtan212/ch03_erythroblast_enucleation.png)
+![Erythroblast Enucleation](images/dtan212/ch03_erythroblast_enucleation.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **เซลล์ตรงกลางภาพ (กำลัง Enucleation):** สังเกตก้อนนิวเคลียสสีม่วงดำกลมแน่นจัด (**Pyknotic nucleus**) กำลังถูกบีบดันหลุดออกจากตัวเซลล์เม็ดเลือดแดงสีชมพูอมม่วงจาง (ที่กำลังจะกลายเป็น **Reticulocyte**) ก้อนนิวเคลียสที่ถูกขับออกมาพร้อมเยื่อหุ้มและไซโตพลาสซึมบางๆ นี้เรียกว่า **Pyrenocyte**
@@ -330,7 +330,7 @@ flowchart LR
 
 ### 3.6 ภาพสไลด์การพัฒนาสาย Granulocyte (`ch03_granulopoiesis_stages.png`)
 
-![Granulopoiesis Promyelocyte](../assets/images/dtan212/ch03_granulopoiesis_stages.png)
+![Granulopoiesis Promyelocyte](images/dtan212/ch03_granulopoiesis_stages.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **เซลล์ซ้าย (Hemocytoblast / Myeloblast-like precursor):** ไซโตพลาสซึมสีน้ำเงิน (**Basophilic**) เรียบเนียน **ไม่มีแกรนูล**, นิวเคลียสกลม โครมาตินละเอียดและมี Nucleoli
@@ -341,7 +341,7 @@ flowchart LR
 
 ### 3.7 ภาพสไลด์ Megakaryocyte และ Demarcation Membrane (`ch03_megakaryocyte_demarcation.png`)
 
-![Megakaryocyte Demarcation Membrane](../assets/images/dtan212/ch03_megakaryocyte_demarcation.png)
+![Megakaryocyte Demarcation Membrane](images/dtan212/ch03_megakaryocyte_demarcation.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **นิวเคลียสด้านบนซ้าย (อักษร N สีดำ):** แสดง **Single giant multilobed polyploid nucleus** ที่หยักคอดเป็นหลายพูเชื่อมกัน เกิดจากกระบวนการ **Endomitosis** (จำลอง DNA จนถึง 16N–64N โดยไม่แบ่งไซโตพลาสซึม)

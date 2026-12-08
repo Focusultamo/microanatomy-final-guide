@@ -1,4 +1,16 @@
-const CACHE_NAME = 'highyield-hub-v5';
+const CACHE_NAME = 'highyield-hub-v6';
+const MAX_MEDIA_CACHE_ITEMS = 120;
+
+async function trimCache(cacheName, maxItems = MAX_MEDIA_CACHE_ITEMS) {
+  const cache = await caches.open(cacheName);
+  const keys = await cache.keys();
+  if (keys.length <= maxItems) return;
+  const excess = keys.length - maxItems;
+  for (let i = 0; i < excess; i += 1) {
+    await cache.delete(keys[i]);
+  }
+}
+
 const PRECACHE_URLS = [
   './',
   './index.html',
@@ -68,7 +80,7 @@ self.addEventListener('fetch', (event) => {
         return fetch(request).then((resp) => {
           if (resp && resp.ok) {
             const copy = resp.clone();
-            caches.open(CACHE_NAME).then((c) => c.put(request, copy));
+            caches.open(CACHE_NAME).then((c) => c.put(request, copy).then(() => trimCache(CACHE_NAME, MAX_MEDIA_CACHE_ITEMS)));
           }
           return resp;
         });

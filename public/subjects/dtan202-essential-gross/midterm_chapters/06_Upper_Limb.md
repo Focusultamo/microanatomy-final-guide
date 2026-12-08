@@ -57,17 +57,17 @@
 | **Hand Joints** | **4. Metacarpophalangeal (MCP) joints** | **Condyloid / Ellipsoidal / Biaxial joint** | **Flexion & Extension**, **Abduction & Adduction** |
 | **Hand Joints** | **5. Interphalangeal (IP: PIP & DIP) joints** | **Hinge / Uniaxial joint** | **Flexion & Extension** เท่านั้น |
 
-![แผนภาพแสดงข้อต่อของ Shoulder girdle ทั้ง 4 ตำแหน่ง รวมถึง Scapulothoracic false joint](../images/ch06_shoulder_girdle_joints.png)
+![แผนภาพแสดงข้อต่อของ Shoulder girdle ทั้ง 4 ตำแหน่ง รวมถึง Scapulothoracic false joint](../images/ch06_shoulder_girdle_joints.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_shoulder_girdle_joints.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_shoulder_girdle_joints.webp`):**
 - **กรอบสีม่วง:** **Sternoclavicular joint** เชื่อมกระดูกอก (Sternum) กับปลายในของ Clavicle
 - **กรอบสีน้ำเงิน:** **Acromioclavicular joint** เชื่อมปลายนอกของ Clavicle กับ Acromion process
 - **กรอบสีแดง:** **Glenohumeral joint** เชื่อม Glenoid cavity กับ Head of humerus (หุ้มด้วย Joint capsule ชัดเจน)
 - **ฉลาก Rib / Scapula ตรงกลาง:** แสดงตำแหน่ง **Scapulothoracic (Scapulocostal) joint** ที่กระดูกสะบักทาบอยู่บนซี่โครงในลักษณะ **"Physiological joint / False joint"**
 
-![แผนภาพแสดงข้อต่อของมือทั้ง 5 กลุ่ม พร้อมดาวสีเขียวเน้น 1st Carpometacarpal saddle joint ของนิ้วหัวแม่มือ](../images/ch06_hand_joints_cmc_mcp_ip.png)
+![แผนภาพแสดงข้อต่อของมือทั้ง 5 กลุ่ม พร้อมดาวสีเขียวเน้น 1st Carpometacarpal saddle joint ของนิ้วหัวแม่มือ](../images/ch06_hand_joints_cmc_mcp_ip.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_hand_joints_cmc_mcp_ip.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_hand_joints_cmc_mcp_ip.webp`):**
 - สังเกต **ดาวสีเขียว** ที่ฐานของนิ้วหัวแม่มือ (`a`): ชี้ **1st Carpo-metacarpal joint** (Trapezium + 1st Metacarpal) ซึ่งเป็น **Saddle joint** ต่างจาก CMC 2–5 (ลูกศรเลข 3) ที่เป็น Plane/Gliding
 - **ลูกศรเลข 2:** Midcarpal joint (ระหว่าง Proximal row และ Distal row ของกระดูกข้อมือ) | **ลูกศรเลข 4:** MCP joint (Condyloid/Ellipsoidal) | **ลูกศรเลข 5:** IP joints (PIP และ DIP เป็น Hinge/Uniaxial)
 
@@ -101,16 +101,16 @@ Deep fascia หุ้มล้อมโครงสร้างลึกกว�
 | **2. Cubital Fossa** | แอ่งสามเหลี่ยมหน้าข้อศอก:<br>• **Base:** เส้นเชื่อม Medial & Lateral epicondyles<br>• **Medial border:** **Pronator teres**<br>• **Lateral border:** **Brachioradialis**<br>• **Roof:** Deep fascia + **Bicipital aponeurosis**<br>• **Floor:** **Brachialis & Supinator** | เรียงจาก **Lateral → Medial** (`TAN` / `T-B-M`):<br>1. **Tendon of biceps brachii**<br>2. **Brachial artery** (แตกเป็น Radial & Ulnar a.)<br>3. **Median nerve**<br>*(หมายเหตุ Lab: Radial n. ทอดลึกใต้ Brachioradialis ที่ขอบนอก)* |
 | **3. Anatomical Snuffbox** | แอ่งหลังมือโคนนิ้วโป้งเมื่อเหยียดนิ้วโป้ง:<br>• **Medial (Ulnar) border:** **Extensor pollicis longus (EPL)**<br>• **Lateral (Radial) border:** **Extensor pollicis brevis (EPB)** + **Abductor pollicis longus (APL)** | • **Floor:** กระดูกข้อมือ **Scaphoid** & **Trapezium**<br>• **Content สำคัญ:** **Radial artery** (จุดคลำชีพจรหลังมือ! ออกสอบ `DTMU54, 56, 57`!) |
 
-![ภาพแสดง Superficial veins ของแขนและตำแหน่งของ Median cubital vein ใน Cubital fossa](../images/ch06_superficial_veins_cubital_fossa.png)
+![ภาพแสดง Superficial veins ของแขนและตำแหน่งของ Median cubital vein ใน Cubital fossa](../images/ch06_superficial_veins_cubital_fossa.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_superficial_veins_cubital_fossa.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_superficial_veins_cubital_fossa.webp`):**
 - กรอบสีแดงด้านนอก (**Cephalic vein**) ทอดตามขอบ **Lateral** ของแขนท่อนล่างและ Biceps brachii ก่อนเข้า Deltopectoral groove
 - กรอบสีน้ำเงินด้านใน (**Basilic vein**) ทอดตามขอบ **Medial** หน้าต่อ Medial epicondyle
 - กรอบสีดำตรงกลางสามเหลี่ยม Cubital fossa (**Median cubital vein**) เชื่อมระหว่าง Cephalic กับ Basilic veins พาดข้าม Bicipital aponeurosis (เป็นเส้นเลือดหลักสำหรับ IV injection และการบริจาคเลือด)
 
-![แผนภาพและภาพถ่ายแสดงขอบเขตและพื้นของ Anatomical snuffbox พร้อม Radial artery บนกระดูก Scaphoid และ Trapezium](../images/ch06_anatomical_snuffbox_boundaries.png)
+![แผนภาพและภาพถ่ายแสดงขอบเขตและพื้นของ Anatomical snuffbox พร้อม Radial artery บนกระดูก Scaphoid และ Trapezium](../images/ch06_anatomical_snuffbox_boundaries.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_anatomical_snuffbox_boundaries.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_anatomical_snuffbox_boundaries.webp`):**
 - **ด้าน Lateral (ฝั่งนิ้วหัวแม่มือ):** เห็นเอ็น 2 เส้นวิ่งคู่กัน (**Abductor pollicis longus** และ **Extensor pollicis brevis**) ซึ่งถูกหุ้มด้วยปลอกเดียวกัน (อักเสบได้ใน **De Quervain's syndrome**)
 - **ด้าน Medial (ฝั่งหลังมือ):** เอ็นเดี่ยว **Extensor pollicis longus (EPL)**
 - **พื้นแอ่ง (Floor):** เห็นหลอดเลือดสีแดง **Radial artery** วิ่งพาดเหนือกระดูก **Scaphoid** และ **Trapezium** (จุดคลำชีพจรเมื่อจับที่ข้อมือด้านหลัง)
@@ -137,9 +137,9 @@ Deep fascia หุ้มล้อมโครงสร้างลึกกว�
 | **Rotator Cuff ("SITS")** | **3. Teres minor** | Lateral border of scapula → Greater tubercle | **Lateral rotation of humerus** | **Axillary nerve** (`Lab 56` Q21 หลอกว่า Suprascapular!) |
 | **Rotator Cuff ("SITS")** | **4. Subscapularis** | Subscapular fossa → Lesser tubercle | **Medial rotation of humerus** | **Subscapular nerve** |
 
-![แผนภาพแสดง Rotator cuff muscles ทั้ง 4 มัด (SITS) พร้อมหน้าที่และเส้นประสาทเลี้ยงแต่ละมัด](../images/ch06_rotator_cuff_muscles_sits.png)
+![แผนภาพแสดง Rotator cuff muscles ทั้ง 4 มัด (SITS) พร้อมหน้าที่และเส้นประสาทเลี้ยงแต่ละมัด](../images/ch06_rotator_cuff_muscles_sits.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_rotator_cuff_muscles_sits.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_rotator_cuff_muscles_sits.webp`):**
 - **มุมซ้ายล่าง (Posterior view):** เห็น **Supraspinatus** และ **Infraspinatus** ได้รับ **Suprascapular nerve** ส่วน **Teres minor** (เหนือ Teres major) ได้รับ **Axillary nerve** คู่กับกล้ามเนื้อ Deltoid!
 - **ตรงกลาง (Anterior view):** เห็น **Subscapularis** ในแอ่งหน้า Scapula ทำหน้าที่ **Medial rotate** และรับ **Subscapular nerve** ส่วนด้านขวาแสดง **Infraspinatus** และ **Teres minor** ทำหน้าที่ **Lateral rotate** และด้านบนแสดง **Supraspinatus** ทำ **Abduction of humerus**
 
@@ -160,9 +160,9 @@ Deep fascia หุ้มล้อมโครงสร้างลึกกว�
 | **Anterior Compartment (Flexors & Pronators)** | **Origin:** **Medial epicondyle of humerus** (*Common flexor origin*)<br>**Innervation:** **Median nerve**, ***EXCEPT FCU & Ulnar half of FDP (Ulnar nerve)*** | **Layer 1 (Superficial):** Pronator teres, Flexor carpi radialis (FCR), Palmaris longus (`DTMU57` Q40!), **Flexor carpi ulnaris (FCU)**<br>**Layer 2:** Flexor digitorum superficialis (FDS)<br>**Layer 3:** Flexor pollicis longus (FPL), **Flexor digitorum profundus (FDP)**<br>**Layer 4 (Deepest):** Pronator quadratus | • **FCU** และ **ด้าน Ulnar ของ FDP (นิ้ว 4–5)** เลี้ยงด้วย **Ulnar nerve**<br>• **Pronation:** **Pronator teres + Pronator quadratus** |
 | **Posterior Compartment (Extensors & Supinator)** | **Origin:** **Lateral epicondyle of humerus** (*Common extensor origin*)<br>**Innervation:** **Radial nerve** (ทั้งหมด!) | **Superficial layer:** **Brachioradialis**, Extensor carpi radialis longus (ECRL), ECRB, Extensor digitorum, Extensor digiti minimi, Extensor carpi ulnaris (ECU), **Anconeus**<br>**Deep layer:** **Supinator**, Abductor pollicis longus (APL), Extensor pollicis brevis (EPB), Extensor pollicis longus (EPL), Extensor indicis | • **Brachioradialis:** อยู่ใน Posterior/Radial group & เลี้ยงด้วย **Radial nerve** แต่ทำหน้าที่ **FLEX forearm!**<br>• **Anconeus:** ช่วย **Extend elbow** (`DTMU56` Q20!)<br>• **Supination:** **Supinator + Biceps brachii** |
 
-![แผนภาพแสดงการเรียงตัวทั้ง 4 ชั้นของ Flexors และ Pronators ของปลายแขน พร้อมเอ็นสำคัญบริเวณข้อมือด้านหน้า](../images/ch06_forearm_flexors_pronators.png)
+![แผนภาพแสดงการเรียงตัวทั้ง 4 ชั้นของ Flexors และ Pronators ของปลายแขน พร้อมเอ็นสำคัญบริเวณข้อมือด้านหน้า](../images/ch06_forearm_flexors_pronators.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_forearm_flexors_pronators.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_forearm_flexors_pronators.webp`):**
 - **ภาพถ่ายข้อมือด้านขวา:** แสดงเอ็น 3 เส้นที่คลำได้ชัดเมื่อกำมือและงอข้อมือ (จาก Lateral → Medial): **Flexor carpi radialis (FCR) tendon** → **Palmaris longus tendon** (ตรงกลาง) → **Flexor carpi ulnaris (FCU) tendon** (ขอบใน) โดยจำว่า **Median nerve** วิ่งอยู่ลึก/ข้างใต้ FCR และ Palmaris longus ส่วน **Radial artery** คลำชีพจรด้าน **Lateral ต่อ FCR tendon**!
 - **ข้อความสีแดงในลิสต์:** เน้น **Flexor carpi ulnaris** (และอ้อมเชื่อมถึงส่วนในของ FDP) ที่เลี้ยงด้วย Ulnar nerve (ตัวอักษรเน้นย้ำบน FDS ในชั้นที่ 2)
 
@@ -176,9 +176,9 @@ Deep fascia หุ้มล้อมโครงสร้างลึกกว�
 | **4. Dorsal interossei (4 มัด)** | ด้านหลังมือ (Metacarpal → Extensor hood) | **`DAB` = Dorsal ABduct** (กางนิ้วออกจากแนวกึ่งกลางนิ้วกลาง) + ช่วย Flex MCP/Extend IP | **Ulnar nerve** ทั้งหมด |
 | **5. Palmar interossei (3 มัด)** | ด้านฝ่ามือ (จาก **2, 4, 5 Metacarpals** → Extensor hood) | **`PAD` = Palmar ADduct** (หุบนิ้ว 2, 4, 5 เข้าหานิ้วกลาง — ตรวจโดยให้หนีบกระดาษ!) | **Ulnar nerve** ทั้งหมด (`DTMU54` Q1, Q4!) |
 
-![แผนภาพเปรียบเทียบการเลี้ยงกล้ามเนื้อมือชั้นในระหว่าง Median nerve (3 Thenar + 2 Lateral lumbricals) และ Ulnar nerve (ส่วนที่เหลือทั้งหมดรวม Adductor pollicis)](../images/ch06_hand_intrinsic_ulnar_vs_median.png)
+![แผนภาพเปรียบเทียบการเลี้ยงกล้ามเนื้อมือชั้นในระหว่าง Median nerve (3 Thenar + 2 Lateral lumbricals) และ Ulnar nerve (ส่วนที่เหลือทั้งหมดรวม Adductor pollicis)](../images/ch06_hand_intrinsic_ulnar_vs_median.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_hand_intrinsic_ulnar_vs_median.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_hand_intrinsic_ulnar_vs_median.webp`):**
 - **ภาพซ้าย (`Median nerve`):** ลูกศรสีม่วงชี้เข้าเลี้ยง **2 Lateral lumbrical muscles** (ที่นิ้วชี้และนิ้วกลาง) + **3 Thenar muscles** (FPB, APB, Opponens pollicis) จำย่อว่า **`LOAF`** (*Lumbricals 1–2, Opponens pollicis, Abductor pollicis brevis, Flexor pollicis brevis*)
 - **ภาพขวา (`Ulnar nerve`):** ลูกศรสีน้ำเงินชี้ **Ulnar nerve** เลี้ยงกล้ามเนื้อ Intrinsic ทั้งหมดที่เหลือ รวมทั้ง **Adductor pollicis** (ลูกศรสีน้ำเงินเข้มทางขวาที่มักออกเป็นข้อสอบหลอก!)
 
@@ -240,9 +240,9 @@ flowchart LR
     C2 --> N5["Radial n. (C5-T1) -> Post. Arm & Forearm Extensors"]
 ```
 
-![แผนภาพแสดงโครงสร้างของ Brachial plexus ตั้งแต่รากประสาท C5 ถึง T1 จนถึงแขนงปลายประสาททั้ง 5 เส้นและกล้ามเนื้อเป้าหมาย](../images/ch06_brachial_plexus_diagram.png)
+![แผนภาพแสดงโครงสร้างของ Brachial plexus ตั้งแต่รากประสาท C5 ถึง T1 จนถึงแขนงปลายประสาททั้ง 5 เส้นและกล้ามเนื้อเป้าหมาย](../images/ch06_brachial_plexus_diagram.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_brachial_plexus_diagram.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_brachial_plexus_diagram.webp`):**
 - **สีฟ้าเข้ม (Trunks):** Upper (C5–C6), Middle (C7), Lower (C8–T1); สังเกตแขนง **Dorsal scapular n.** และ **Long thoracic n. (C5–C7 → Serratus anterior)** แตกตั้งแต่ระดับ Roots และ **Suprascapular n.** แตกจาก Upper trunk
 - **สีเขียว (`Lateral cord`):** แตก Lateral pectoral n. (→ Pectoralis major), **Musculocutaneous n.** (→ Ant. arm muscles), และรากนอกของ Median n.
 - **สีเหลือง (`Medial cord`):** แตก Medial pectoral n. (→ Pectoralis major & minor), Medial brachial/antebrachial cutaneous n., รากในของ Median n., และ **Ulnar n.**
@@ -258,16 +258,16 @@ flowchart LR
 | **4. Median nerve (C6–T1)** | กดทับที่ข้อมือใต้ Flexor retinaculum (**Carpal tunnel syndrome**) หรือบาดเจ็บที่ข้อศอก/ต้นแขน | • **Carpal tunnel / ปลาย:** กล้ามเนื้อ Thenar ลีบ → **Ape hand** (กางนิ้วโป้งไม่ได้ในท่าพัก)<br>• **ต้นแขน/ศอก:** งอนิ้ว 1–3 ไม่ได้เมื่อกำมือ → **Hand of benediction (Pope's hand)** | ฝ่ามือด้าน **Lateral (Radial) 3.5 นิ้ว** (นิ้ว 1, 2, 3 และซีกนอกนิ้ว 4) |
 | **5. Ulnar nerve (C7–T1)** | กดทับหลัง Medial epicondyle (**Cubital tunnel syndrome**) หรือที่ข้อมือ (**Ulnar tunnel syndrome**) | Intrinsic hand muscles เกือบทั้งหมดเสีย (ยกเว้น LOAF) → **Claw hand** (**MCP hyperextended + IP flexed** เด่นที่นิ้ว 4–5!) และ **Abduct/Adduct นิ้วไม่ได้** | ผิวหนังด้านหน้าและหลังมือ **ด้าน Ulnar 1.5 นิ้ว** (นิ้ว 5 และซีกในนิ้ว 4) |
 
-![ภาพแสดงทางเดินของ Radial nerve ในแขนและปลายแขน รวมถึงอาการ Wrist drop จาก Saturday night palsy](../images/ch06_radial_nerve_wrist_drop.png)
+![ภาพแสดงทางเดินของ Radial nerve ในแขนและปลายแขน รวมถึงอาการ Wrist drop จาก Saturday night palsy](../images/ch06_radial_nerve_wrist_drop.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_radial_nerve_wrist_drop.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_radial_nerve_wrist_drop.webp`):**
 - **ภาพซ้าย (`Arm`):** ลูกศรน้ำเงินชี้ **Radial nerve** ทอดอ้อมหลังกระดูก Humerus ใน Spiral groove เลี้ยง Triceps brachii และแตก **Posterior cutaneous nerve of forearm**
 - **ภาพกลาง (`Forearm`):** เลี้ยง **Anconeus** และกลุ่ม **Extensors of forearm** ลอดใต้/ข้าง **Extensor retinaculum** ที่ข้อมือ (ลูกศรน้ำเงินล่าง)
 - **ภาพขวา (`Wrist drop` & `Saturday night palsy`):** พื้นที่สีแดงแสดงอาณาเขตรับความรู้สึกด้านหลังแขน-ปลายแขน-หลังมือ (แยกกับสีเทาด้านบนของ **Axillary nerve**) และภาพมือห้อยตกไม่สามารถกระดกข้อมือขึ้นได้ (**Wrist drop**)
 
-![ภาพแสดงทางเดินของ Ulnar nerve การเลี้ยงกล้ามเนื้อ FCU และ FDP รวมถึงอาการ Claw hand](../images/ch06_ulnar_nerve_claw_hand.png)
+![ภาพแสดงทางเดินของ Ulnar nerve การเลี้ยงกล้ามเนื้อ FCU และ FDP รวมถึงอาการ Claw hand](../images/ch06_ulnar_nerve_claw_hand.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_ulnar_nerve_claw_hand.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch06_ulnar_nerve_claw_hand.webp`):**
 - **ลูกศรเขียวบน:** ชี้ **Ulnar nerve** ขณะอ้อมหลัง **Medial epicondyle** (ตำแหน่งเกิด **Cubital tunnel syndrome**)
 - **กลางปลายแขน:** วิ่งคู่กับ **FCU** และ **Flexor digitorum profundus (FDP)** ด้านในก่อนลอดเข้าข้อมือ (ลูกศรเขียวล่าง — **Ulnar tunnel**)
 - **ภาพมือล่างขวา (`Claw hand`):** แสดงข้อ **MCP hyperextended** และข้อ **IP flexed** เพราะสูญเสียแรงดึงจาก Interossei และ Medial 2 lumbricals ส่วนพื้นที่สีม่วงซ้ายบนคือ Sensory ของ Ulnar nerve ทั้งด้านฝ่ามือและหลังมือฝั่งนิ้วก้อย

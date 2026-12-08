@@ -24,7 +24,7 @@ const MIME_MAP = {
 
 function directPublicStaticPlugin() {
   return {
-    name: 'direct-public-static-with-log',
+    name: 'direct-public-static',
     configureServer(server) {
       server.middlewares.use((req, res, next) => {
         const cleanPath = decodeURIComponent((req.url || '/').split('?')[0]);
@@ -35,7 +35,11 @@ function directPublicStaticPlugin() {
           cleanPath === '/sw.js'
         ) {
           const target = path.resolve(publicDir, '.' + cleanPath);
-          if (target.startsWith(publicDir + path.sep) && fs.existsSync(target) && fs.statSync(target).isFile()) {
+          if (
+            target.startsWith(publicDir + path.sep) &&
+            fs.existsSync(target) &&
+            fs.statSync(target).isFile()
+          ) {
             const ext = path.extname(target).toLowerCase();
             res.statusCode = 200;
             res.setHeader('Content-Type', MIME_MAP[ext] || 'application/octet-stream');
@@ -50,9 +54,31 @@ function directPublicStaticPlugin() {
   };
 }
 
+function katexWoff2OnlyPlugin() {
+  return {
+    name: 'katex-woff2-only',
+    enforce: 'pre',
+    transform(code, id) {
+      const cleanId = id.split('?')[0];
+      if (cleanId.includes('katex') && cleanId.endsWith('.css')) {
+        const trimmed = code
+          .replace(/,url\([^)]+\.woff\)\s*format\("woff"\),url\([^)]+\.ttf\)\s*format\("truetype"\)/g, '')
+          .replace(/font-display:\s*block/g, 'font-display:swap');
+        return { code: trimmed, map: null };
+      }
+      return null;
+    },
+  };
+}
+
 export default defineConfig({
   base: './',
-  plugins: [directPublicStaticPlugin()],
+  plugins: [directPublicStaticPlugin(), katexWoff2OnlyPlugin()],
+  build: {
+    target: 'es2022',
+    cssCodeSplit: true,
+    chunkSizeWarningLimit: 1600,
+  },
   server: {
     host: '0.0.0.0',
     port: 5173,

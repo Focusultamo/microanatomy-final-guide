@@ -9,6 +9,15 @@ const subjectsRoot = path.join(webRoot, 'public', 'subjects');
 
 const IMAGE_EXTS = new Set(['.png', '.jpg', '.jpeg', '.webp', '.svg', '.gif']);
 
+function slugifyHeading(text) {
+  return String(text || '')
+    .toLowerCase()
+    .replace(/[^\w\u0E00-\u0E7F\s-]/g, '')
+    .trim()
+    .replace(/\s+/g, '-')
+    .slice(0, 64);
+}
+
 function walkFiles(dir, baseDir = dir) {
   if (!fs.existsSync(dir)) return [];
   const results = [];
@@ -68,6 +77,62 @@ function makeDocId(relPath, idx) {
     .replace(/-+/g, '-')
     .replace(/^-|-$/g, '');
   return clean || `doc-${idx + 1}`;
+}
+
+function resolveDocIdFromSourceFile(docs, defaultDoc, sourceFile) {
+  const norm = String(sourceFile || '').replace(/\\/g, '/').toLowerCase();
+  if (!norm) return defaultDoc;
+  const hit = docs.find((d) => {
+    const rel = String(d.relPath || '').toLowerCase();
+    return rel && (norm.endsWith(rel) || norm.includes(rel));
+  });
+  return hit ? hit.id : defaultDoc;
+}
+
+function buildSlimGraphSearchNodes(subjDir, docs, defaultDoc) {
+  const graphJsonPath = path.join(subjDir, 'graphify', 'graph.json');
+  if (!fs.existsSync(graphJsonPath)) return null;
+
+  let parsed;
+  try {
+    parsed = JSON.parse(fs.readFileSync(graphJsonPath, 'utf-8'));
+  } catch {
+    return null;
+  }
+
+  const rawNodes = Array.isArray(parsed?.nodes) ? parsed.nodes : [];
+  if (!rawNodes.length) return null;
+
+  const existingLabels = new Set();
+  for (const d of docs) {
+    if (d.title) existingLabels.add(d.title.trim().toLowerCase());
+    if (d.shortTitle) existingLabels.add(d.shortTitle.trim().toLowerCase());
+    for (const h of d.headings || []) {
+      if (h.text) existingLabels.add(h.text.trim().toLowerCase());
+    }
+  }
+
+  const seenNodeLabels = new Set();
+  const slim = [];
+
+  for (const n of rawNodes) {
+    const label = String(n?.label || n?.id || '').trim();
+    if (!label) continue;
+    const norm = label.toLowerCase();
+    if (existingLabels.has(norm) || seenNodeLabels.has(norm)) continue;
+    seenNodeLabels.add(norm);
+
+    const docId = resolveDocIdFromSourceFile(docs, defaultDoc, n.source_file);
+    slim.push({
+      l: label,
+      d: docId,
+      h: n.type === 'document_section' ? slugifyHeading(label) : '',
+    });
+  }
+
+  const outPath = path.join(subjDir, 'graphify', 'search-nodes.json');
+  fs.writeFileSync(outPath, JSON.stringify(slim), 'utf-8');
+  return slim.length;
 }
 
 export function buildRegistry() {
@@ -166,6 +231,8 @@ export function buildRegistry() {
       docs[0]?.id ||
       null;
 
+    const slimNodeCount = hasGraphJson ? buildSlimGraphSearchNodes(subjDir, docs, defaultDoc || '') : null;
+
     const subjectObj = {
       slug,
       code,
@@ -181,6 +248,7 @@ export function buildRegistry() {
       hasGraph,
       graphHtmlPath: hasGraph ? `./subjects/${slug}/graphify/graph.html` : null,
       graphJsonPath: hasGraphJson ? `./subjects/${slug}/graphify/graph.json` : null,
+      searchNodesPath: slimNodeCount !== null ? `./subjects/${slug}/graphify/search-nodes.json` : null,
       quickLinks: Array.isArray(meta.quickLinks) ? meta.quickLinks : [],
       youtubeTitles: meta.youtubeTitles || {},
       stats: {
@@ -211,7 +279,7 @@ export function buildRegistry() {
   };
 
   const outPath = path.join(subjectsRoot, 'registry.json');
-  fs.writeFileSync(outPath, JSON.stringify(registry, null, 2), 'utf-8');
+  fs.writeFileSync(outPath, JSON.stringify(registry), 'utf-8');
   console.log(
     `[build-registry] Indexed ${subjects.length} subject(s), ${totalDocs} doc(s), ${totalImages} image(s) -> public/subjects/registry.json`
   );

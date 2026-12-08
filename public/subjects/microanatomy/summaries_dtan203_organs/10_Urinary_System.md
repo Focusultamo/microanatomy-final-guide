@@ -239,7 +239,7 @@ flowchart TD
 
 ### ภาพที่ 1: ความสัมพันธ์ระหว่าง Uriniferous Tubule, Nephron และ Collecting Tubule (`ch10_uriniferous_tubule_nephron.png`)
 
-![Uriniferous Tubule vs Nephron](../assets/images/dtan203/ch10_uriniferous_tubule_nephron.png)
+![Uriniferous Tubule vs Nephron](images/dtan203/ch10_uriniferous_tubule_nephron.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **กล่องสมการซ้ายบน:** `"Uriniferous tubule" = Nephron + Collecting tubule`
@@ -251,7 +251,7 @@ flowchart TD
 
 ### ภาพที่ 2: Podocytes, Pedicels และ Filtration Slit Diaphragm (`ch10_podocyte_pedicels.png`)
 
-![Podocytes and Pedicels](../assets/images/dtan203/ch10_podocyte_pedicels.png)
+![Podocytes and Pedicels](images/dtan203/ch10_podocyte_pedicels.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพ SEM มุมบนซ้าย:** แสดง **Podocyte cell body** แผ่กิ่งหลัก (`1°` Primary processes) โอบรอบ Capillary loops แล้วแตกแขนงเล็ก (`2°` Secondary processes = **Pedicels**) สานประสานกันอย่างเป็นระเบียบ โดยร่องแคบระหว่าง Pedicels คือ **Filtration slits**
@@ -262,7 +262,7 @@ flowchart TD
 
 ### ภาพที่ 3: กลไกการกรอง 3 ชั้นของ Glomerular Filtration Barrier (`ch10_glomerular_filtration_barrier.png`)
 
-![Glomerular Filtration Barrier](../assets/images/dtan203/ch10_glomerular_filtration_barrier.png)
+![Glomerular Filtration Barrier](images/dtan203/ch10_glomerular_filtration_barrier.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ฝั่งซ้าย ("Not filtered" — Capillary lumen):** ประกอบด้วย Erythrocyte, Leukocyte, Platelet, และ Large proteins (สีฟ้า) ซึ่งไม่สามารถผ่านออกจากหลอดเลือดได้
@@ -276,7 +276,7 @@ flowchart TD
 
 ### ภาพที่ 4: การแยก PCT vs DCT และ Cortical Labyrinth vs Medullary Ray (`ch10_pct_vs_dct_cortical_labyrinth.png`)
 
-![PCT vs DCT in Cortical Labyrinth and Medullary Ray](../assets/images/dtan203/ch10_pct_vs_dct_cortical_labyrinth.png)
+![PCT vs DCT in Cortical Labyrinth and Medullary Ray](images/dtan203/ch10_pct_vs_dct_cortical_labyrinth.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพซ้าย (Cortical labyrinth — `Quiz 10 Q1 & Q2`):**
@@ -291,7 +291,7 @@ flowchart TD
 
 ### ภาพที่ 5: Juxtaglomerular Apparatus (JGA) และการควบคุมความดันเลือด (`ch10_juxtaglomerular_apparatus.png`)
 
-![Juxtaglomerular Apparatus](../assets/images/dtan203/ch10_juxtaglomerular_apparatus.png)
+![Juxtaglomerular Apparatus](images/dtan203/ch10_juxtaglomerular_apparatus.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **องค์ประกอบที่ 1 — Macula densa cells (ของ DCT):** เซลล์ทรงสูงเรียงเบียดชิดกันแน่น (**Tightly packed tall columnar cells**) บน Thin basement membrane $\to$ **ตรวจวัดความเข้มข้นเกลือ ($\text{NaCl}$) และ Flow rate** แล้วส่งสัญญาณกระตุ้น JG cells
@@ -325,7 +325,7 @@ flowchart TD
 
 ### ภาพที่ 6: Urinary Bladder และ Urothelium (Transitional Epithelium) (`ch10_urinary_bladder_urothelium.png`)
 
-![Urinary Bladder and Urothelium](../assets/images/dtan203/ch10_urinary_bladder_urothelium.png)
+![Urinary Bladder and Urothelium](images/dtan203/ch10_urinary_bladder_urothelium.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพบนขวา (Transitional epithelium in contracted vs distended state):**

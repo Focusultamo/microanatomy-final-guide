@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Microanatomy Final — Editorial Medical Atlas & iPad PWA Reader Styles
+   High-Yield Summary — Multi-Subject Study Atlas & iPad PWA Styles
    Vanilla CSS with curated HSL Warm Paper (Light) & Warm Graphite (Dark)
    ========================================================================== */
 
@@ -334,15 +334,11 @@ html[data-theme='dark'] .brand-monogram {
 
 .sidebar-tabs {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 5px;
   padding: 10px 10px;
   border-bottom: 1px solid var(--border);
   background: var(--surface-elevated);
-}
-
-.sidebar-tabs.sidebar-tabs-3 {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .sidebar-tab {
@@ -1898,8 +1894,7 @@ html[data-theme='dark'] .subject-monogram {
   box-shadow: var(--shadow-sm);
 }
 
-.hub-manage-guide > summary,
-.hub-manage-summary {
+.hub-manage-guide > summary {
   padding: 15px 20px;
   font-size: 14.5px;
   font-weight: 600;
@@ -1916,21 +1911,18 @@ html[data-theme='dark'] .subject-monogram {
   display: none;
 }
 
-.hub-manage-guide > summary::after,
-.hub-manage-summary::after {
+.hub-manage-guide > summary::after {
   content: '▾';
   font-size: 13px;
   color: var(--text-muted);
   transition: transform 150ms ease;
 }
 
-.hub-manage-guide[open] > summary,
-.hub-manage-guide[open] .hub-manage-summary {
+.hub-manage-guide[open] > summary {
   border-bottom: 1px solid var(--border);
 }
 
-.hub-manage-guide[open] > summary::after,
-.hub-manage-guide[open] .hub-manage-summary::after {
+.hub-manage-guide[open] > summary::after {
   transform: rotate(180deg);
 }
 
@@ -1966,17 +1958,6 @@ html[data-theme='dark'] .subject-monogram {
   line-height: 1.5;
   word-break: break-word;
   overflow-wrap: anywhere;
-}
-
-.hub-cmd-block {
-  margin: 8px 0 14px;
-  padding: 12px 14px;
-  border-radius: 9px;
-  background: hsl(208, 22%, 14%);
-  color: hsl(210, 20%, 92%);
-  font-family: var(--font-mono);
-  font-size: 12.5px;
-  overflow-x: auto;
 }
 
 .search-hit-subject {
@@ -2065,5 +2046,88 @@ html[data-theme='dark'] .subject-monogram {
 
   .pager-btn {
     max-width: 100%;
+  }
+}
+
+/* ==========================================================================
+   Utility States, Notifications & Accessibility
+   ========================================================================== */
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.empty-hint {
+  padding: 20px 14px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.doc-error-box {
+  margin: 24px auto;
+  max-width: 460px;
+  padding: 26px 22px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface-elevated);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+
+.doc-error-box p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--text);
+}
+
+.mermaid-error-note {
+  margin: 8px 0 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: hsl(6, 72%, 50%);
+}
+
+[data-theme='dark'] .mermaid-error-note {
+  color: hsl(8, 82%, 68%);
+}
+
+.toast-notice {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 120;
+  max-width: min(420px, calc(100vw - 32px));
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface-elevated);
+  color: var(--text);
+  font-size: 13.5px;
+  line-height: 1.45;
+  box-shadow: var(--shadow-lg);
+}
+
+.toast-notice[hidden] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

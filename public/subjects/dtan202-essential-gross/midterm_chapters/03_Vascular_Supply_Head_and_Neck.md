@@ -13,7 +13,7 @@
 - **Left CCA:** แตกโดยตรงจาก **Arch of aorta** ในช่องอก
 - **จุดสิ้นสุด (CCA Termination):** แตกแขนงเป็น **External carotid artery (ECA)** และ **Internal carotid artery (ICA)** ที่ระดับ **กระดูกคอ C4** หรือ **Upper border of thyroid cartilage** (ต่ำกว่า Lower border of mandible ประมาณ **3 cm**)
 
-![จุดแตกแขนงของ Common carotid artery ที่ระดับกระดูกคอ C4 และขอบบน Thyroid cartilage](../images/ch03_cca_termination_carotid_triangle.png)
+![จุดแตกแขนงของ Common carotid artery ที่ระดับกระดูกคอ C4 และขอบบน Thyroid cartilage](../images/ch03_cca_termination_carotid_triangle.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (CCA Termination):**
 - ภาพแสดง CCA พุ่งขึ้นตามแนวด้านข้างของคอและแยกเป็นสองง่ามตรงระดับลูกศรน้ำเงิน (**C4 vertebra**) และลูกศรเขียว (**Upper border of thyroid cartilage**, ห่างใต้ขอบล่าง Mandible ประมาณ **3 cm**)
@@ -40,7 +40,7 @@
 
 ### 2.2 สรุปแขนงทั้ง 8 ของ ECA แบ่งตามทิศทาง (3 Ant, 2 Post, 1 Med, 2 Term)
 
-![ภาพรวมแขนงทั้ง 8 ของ External carotid artery แบ่งตามทิศทาง Anterior, Posterior, Medial และ Termination](../images/ch03_eca_branches_overview.png)
+![ภาพรวมแขนงทั้ง 8 ของ External carotid artery แบ่งตามทิศทาง Anterior, Posterior, Medial และ Termination](../images/ch03_eca_branches_overview.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (8 Branches of ECA):**
 - **Anterior (3 สีชมพู):** ไล่จากล่างขึ้นบนคือ **Superior thyroid a.** → **Lingual a.** → **Facial a.** (สังเกตกล้ามเนื้อ **Omohyoid** ด้านหน้าและ **Posterior belly of digastric** พาดเฉียงเหนือหลอดเลือด)
@@ -81,7 +81,7 @@ flowchart LR
 | **2nd Part** | **ลึกต่อ Hyoglossus**, วิ่งเลียบ **ขอบบน Hyoid bone** (วางบน Middle constrictor) | **Dorsal lingual branches (2–3 เส้น)** *(เลี้ยงโคนลิ้น & Palatine tonsil)* |
 | **3rd Part** | **หน้าต่อ Hyoglossus** (อยู่ระหว่าง **Genioglossus** กับ **Mylohyoid** / Inf. longitudinal m.) | 1. **Sublingual artery** *(เลี้ยง Sublingual gland & พื้นช่องปาก)*<br>2. **Deep lingual artery (Arteria profunda linguae)** *(ปลายสุด วิ่งสู่ **Tip of tongue** — `Exam 54 Q8`)* |
 
-![การแบ่ง Lingual artery ออกเป็น 3 ส่วนโดยกล้ามเนื้อ Hyoglossus และแขนงในแต่ละส่วน](../images/ch03_lingual_artery_3_parts.png)
+![การแบ่ง Lingual artery ออกเป็น 3 ส่วนโดยกล้ามเนื้อ Hyoglossus และแขนงในแต่ละส่วน](../images/ch03_lingual_artery_3_parts.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Lingual Artery 3 Parts):**
 - เส้นแนวตั้งสีน้ำเงิน 2 เส้นแทน **ขอบหลังและขอบหน้าของ Hyoglossus muscle** แบ่งเป็น **1st, 2nd, และ 3rd part**:
@@ -102,7 +102,7 @@ flowchart LR
   3. **Lateral nasal br.** (ปีกและสันจมูก)
   4. **Angular a.** (ปลายสุดที่หัวตา — **เชื่อมกับ Dorsal nasal br. ของ Ophthalmic a. จาก ICA!**)
 
-![แขนงส่วนใบหน้าของ Facial artery และการเชื่อมระหว่าง Angular artery กับ Dorsal nasal branch ที่สันจมูก](../images/ch03_facial_artery_branches.png)
+![แขนงส่วนใบหน้าของ Facial artery และการเชื่อมระหว่าง Angular artery กับ Dorsal nasal branch ที่สันจมูก](../images/ch03_facial_artery_branches.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Facial Part of Facial Artery):**
 - **ภาพขวา:** ไล่จากล่างขึ้นบนตามลำดับการแตกแขนงบนใบหน้า: **Inferior labial a. → Superior labial a. → Lateral nasal br. → Angular a.** ที่หัวตา
@@ -124,7 +124,7 @@ flowchart LR
 | **2nd: Pterygoid Part** *(กล้ามเนื้อ)* | วิ่งชิดผิวของ Lateral pterygoid m.<br>เลี้ยง: **Muscles of mastication & Buccinator m.** | 1. **Anterior deep temporal a.** & **Posterior deep temporal a.** *(Temporalis)*<br>2. **Pterygoid branches** *(Medial & Lateral pterygoids)*<br>3. **Masseteric branch** *(Masseter)*<br>4. **Buccal branch** *(Buccinator m.)* |
 | **3rd: Pterygopalatine Part** *(6 แขนง — เข้า Pterygopalatine fossa)* | ผ่าน Pterygomaxillary fissure เข้า Pterygopalatine fossa<br>เลี้ยง: Orbit, Face, **Upper teeth**, Palate, Nasal cavity, Paranasal sinuses, Nasopharynx | 1. **Posterior superior alveolar a. (PSAA)** *(ฟันกรามบน & Maxillary sinus)*<br>2. **Infraorbital a.** *(ให้ Ant./Mid. superior alveolar aa. → **ผูกหยุดเลือดจากเบ้าฟัน Upper canine!** `Exam 57 Q19`)*<br>3. **Descending palatine a.** *(แยกเป็น Greater & Lesser palatine aa. → เพดานแข็ง/อ่อน)*<br>4. **Artery of pterygoid canal**<br>5. **Pharyngeal branch** *(Nasopharynx)*<br>6. **Sphenopalatine a.** *(ปลายสุด ผ่าน Sphenopalatine foramen → Nasal cavity)* |
 
-![การแบ่ง Maxillary artery ออกเป็น 3 ส่วนโดยกล้ามเนื้อ Lateral pterygoid พร้อมแขนงทั้ง 3 ส่วน](../images/ch03_maxillary_artery_3_parts.png)
+![การแบ่ง Maxillary artery ออกเป็น 3 ส่วนโดยกล้ามเนื้อ Lateral pterygoid พร้อมแขนงทั้ง 3 ส่วน](../images/ch03_maxillary_artery_3_parts.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Maxillary Artery 3 Parts):**
 - **ภาพกลาง:** กล้ามเนื้อ **Lateral pterygoid m.** (ลายขวางสีเทา) แบ่ง Maxillary artery จากหลังมาหน้า:
@@ -176,7 +176,7 @@ flowchart LR
   6. **Middle thyroid vein**
   - *(หมายเหตุในภาพ: **Occipital vein** อาจระบายเข้า IJV ด้านบนหรือ Suboccipital plexus; ส่วน **Inferior thyroid veins** เทเข้า **Brachiocephalic veins** ไม่ใช่ IJV และ **External jugular vein** เทเข้า **Subclavian vein**!)*
 
-![แขนงหลอดเลือดดำสาขาของ Internal jugular vein เรียงลำดับจาก Jugular foramen ลงสู่ Brachiocephalic vein](../images/ch03_internal_jugular_vein_tributaries.png)
+![แขนงหลอดเลือดดำสาขาของ Internal jugular vein เรียงลำดับจาก Jugular foramen ลงสู่ Brachiocephalic vein](../images/ch03_internal_jugular_vein_tributaries.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (IJV Tributaries):**
 - บนสุดคือ **Superior bulb** ต่อจาก **Sigmoid sinus** และรับ **Inferior petrosal sinus** เป็น **Tributary แรกสุดที่ Jugular foramen**
@@ -193,7 +193,7 @@ flowchart LR
   3. **Facial vein → Angular vein → Superior ophthalmic vein → Cavernous sinus**
 - **ผลแทรกซ้อนอันตราย:** เนื่องจากหลอดเลือดดำบริเวณใบหน้าและ Emissary veins **ไม่มีลิ้น (Valveless)** การบีบสิว/ฝีที่ใบหน้า ("Danger triangle") หรือการติดเชื้อจากฟันบนจึงย้อนกลับเข้า **Cavernous sinus** ทำให้เกิด **Cavernous sinus thrombosis, Intracranial abscess, และ Meningitis** ได้!
 
-![การเชื่อมต่อของ Pterygoid venous plexus และ Facial vein เข้าสู่ Cavernous sinus ซึ่งเป็นเส้นทางแพร่เชื้อเข้ากะโหลกศีรษะ](../images/ch03_pterygoid_venous_plexus_danger.png)
+![การเชื่อมต่อของ Pterygoid venous plexus และ Facial vein เข้าสู่ Cavernous sinus ซึ่งเป็นเส้นทางแพร่เชื้อเข้ากะโหลกศีรษะ](../images/ch03_pterygoid_venous_plexus_danger.webp)
 
 **คำอธิบายจุดสังเกตในภาพด้านบน (Pterygoid Venous Plexus & Cavernous Sinus):**
 - **ภาพบน:** ชี้ให้เห็นร่างแห **Pterygoid venous plexus** หลัง Maxillary sinus เชื่อมขึ้นบนผ่าน **Inferior ophthalmic v.** และทะลุฐานกะโหลก (Sphenoidal emissary v. / Foramen ovale) เข้าสู่ **Cavernous sinus** (ลูกศรม่วง)

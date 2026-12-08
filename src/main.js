@@ -1,15 +1,26 @@
 import './styles.css';
 import {
-  renderMarkdownDocument,
-  hydrateRenderedArticle,
-  renderMermaidCards,
+  escapeHtml,
+  slugifyHeading,
   formatSeconds,
-} from './markdownRenderer.js';
+  debounce,
+  createLruMap,
+} from './utils.js';
 
 const STORAGE_THEME = 'highyield_theme';
 const STORAGE_FONT = 'highyield_font_size';
 const LEGACY_STORAGE_THEME = 'microanat_theme';
 const LEGACY_STORAGE_FONT = 'microanat_font_size';
+
+let rendererPromise = null;
+function loadRenderer() {
+  rendererPromise ??= import('./markdownRenderer.js');
+  return rendererPromise;
+}
+
+const docCache = createLruMap(12);
+let activeFetchController = null;
+let toastTimer = null;
 
 const state = {
   registry: null,
@@ -28,7 +39,6 @@ const state = {
   sidebarOpen: window.innerWidth > 1024,
   ytVideoId: null,
   ytStartSec: 0,
-  ytOriginalHref: '',
   tocObserver: null,
 };
 
@@ -113,27 +123,27 @@ const el = {
   displayModeText: document.getElementById('display-mode-text'),
 };
 
-function escapeHtml(str) {
-  return String(str ?? '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
-}
-
-function slugifyHeading(text) {
-  return String(text || '')
-    .toLowerCase()
-    .replace(/[^\w\u0E00-\u0E7F\s-]/g, '')
-    .trim()
-    .replace(/\s+/g, '-')
-    .slice(0, 64);
-}
-
 function resolvePublicPath(relPath) {
   const cleaned = String(relPath || '').replace(/^\.?\//, '');
   return `./${cleaned}`;
+}
+
+function showToast(message) {
+  let toast = document.getElementById('toast-notice');
+  if (!toast) {
+    toast = document.createElement('div');
+    toast.id = 'toast-notice';
+    toast.className = 'toast-notice';
+    toast.setAttribute('role', 'status');
+    toast.setAttribute('aria-live', 'polite');
+    document.body.appendChild(toast);
+  }
+  toast.textContent = message;
+  toast.hidden = false;
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => {
+    toast.hidden = true;
+  }, 3600);
 }
 
 function setHeaderBrand({ monogram, course, title }) {
@@ -151,8 +161,10 @@ function applyTheme(nextTheme, rerender = true) {
   if (el.metaTheme) {
     el.metaTheme.setAttribute('content', nextTheme === 'dark' ? '#161a1e' : '#0F5C6E');
   }
-  if (rerender && state.viewMode === 'reader') {
-    renderMermaidCards(el.markdownContent, nextTheme);
+  if (rerender && state.viewMode === 'reader' && el.markdownContent?.querySelector('.mermaid-card')) {
+    loadRenderer()
+      .then((mod) => mod.renderMermaidCards(el.markdownContent, nextTheme))
+      .catch(() => {});
   }
 }
 
@@ -184,16 +196,42 @@ function switchSidebarTab(tabName) {
 }
 
 function getFocusedSubject() {
-  return (
-    state.subjectBySlug.get(state.currentSubjectSlug) ||
-    state.subjects[0] ||
-    null
-  );
+  return state.subjectBySlug.get(state.currentSubjectSlug) || state.subjects[0] || null;
 }
 
 function getSubjectTermLabel(subject) {
   const parts = [subject.year, subject.term].filter(Boolean);
   return parts.join(' · ') || 'General';
+}
+
+function preindexRegistry(registry) {
+  const subjects = Array.isArray(registry?.subjects) ? registry.subjects : [];
+  for (const subj of subjects) {
+    subj._termLabel = getSubjectTermLabel(subj);
+    const docTitles = (subj.docs || []).map((d) => `${d.title || ''} ${d.shortTitle || ''}`).join(' ');
+    subj._searchHay = [
+      subj.code,
+      subj.title,
+      subj.subtitle,
+      subj.description,
+      subj.year,
+      subj.term,
+      ...(subj.tags || []),
+      docTitles,
+    ]
+      .join(' ')
+      .toLowerCase();
+
+    for (const doc of subj.docs || []) {
+      doc._searchHay = `${doc.title || ''} ${doc.shortTitle || ''} ${doc.group || ''} ${doc.badge || ''}`.toLowerCase();
+      for (const heading of doc.headings || []) {
+        const text = String(heading.text || '');
+        heading._textLower = text.toLowerCase();
+        heading._slug = slugifyHeading(text);
+      }
+    }
+  }
+  return subjects;
 }
 
 function findSubjectAndDocForLegacyDoc(docId) {
@@ -280,31 +318,19 @@ function renderSidebarSubjects() {
   if (!el.subjectsNavList) return;
 
   const q = state.sidebarSubjectQuery.trim().toLowerCase();
-  const filtered = state.subjects.filter((s) => {
-    if (!q) return true;
-    const hay = [
-      s.code,
-      s.title,
-      s.subtitle,
-      s.year,
-      s.term,
-      ...(s.tags || []),
-    ]
-      .join(' ')
-      .toLowerCase();
-    return hay.includes(q);
-  });
+  const filtered = q
+    ? state.subjects.filter((s) => s._searchHay.includes(q))
+    : state.subjects;
 
   el.subjectsNavList.innerHTML = '';
   if (!filtered.length) {
-    el.subjectsNavList.innerHTML =
-      '<div style="padding:14px 10px;color:var(--text-muted);font-size:13px;">ไม่พบรายวิชาที่ตรงกับคำค้น</div>';
+    el.subjectsNavList.innerHTML = '<div class="empty-hint">ไม่พบรายวิชาที่ตรงกับคำค้น</div>';
     return;
   }
 
+  const frag = document.createDocumentFragment();
   for (const subj of filtered) {
-    const isActive =
-      state.viewMode !== 'home' && state.currentSubjectSlug === subj.slug;
+    const isActive = state.viewMode !== 'home' && state.currentSubjectSlug === subj.slug;
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = `subject-nav-item ${isActive ? 'is-active' : ''}`;
@@ -320,8 +346,9 @@ function renderSidebarSubjects() {
       openSubject(subj.slug);
       if (window.innerWidth <= 1024) setSidebarOpen(false);
     });
-    el.subjectsNavList.appendChild(btn);
+    frag.appendChild(btn);
   }
+  el.subjectsNavList.appendChild(frag);
 }
 
 function buildLibrarySidebar() {
@@ -331,8 +358,7 @@ function buildLibrarySidebar() {
   if (!subject) {
     if (el.subjectPanelBadge) el.subjectPanelBadge.textContent = 'HY';
     if (el.subjectPanelName) el.subjectPanelName.textContent = 'ยังไม่มีรายวิชา';
-    el.libraryList.innerHTML =
-      '<div style="padding:14px;color:var(--text-muted);font-size:13px;">ยังไม่มีบทเรียนในคลัง</div>';
+    el.libraryList.innerHTML = '<div class="empty-hint">ยังไม่มีบทเรียนในคลัง</div>';
     return;
   }
 
@@ -351,6 +377,7 @@ function buildLibrarySidebar() {
       shortTitle: 'เปิด Knowledge Graph (graph.html)',
       group: 'Knowledge Graph',
       badge: 'VIZ',
+      _searchHay: 'interactive knowledge graph graph.html viz',
     });
   }
 
@@ -359,13 +386,7 @@ function buildLibrarySidebar() {
   const byGroup = new Map();
 
   for (const doc of docs) {
-    if (
-      q &&
-      !doc.shortTitle?.toLowerCase().includes(q) &&
-      !doc.title?.toLowerCase().includes(q) &&
-      !doc.group?.toLowerCase().includes(q) &&
-      !doc.badge?.toLowerCase().includes(q)
-    ) {
+    if (q && !(doc._searchHay || '').includes(q)) {
       continue;
     }
     const g = doc.group || 'บทเรียน';
@@ -378,16 +399,16 @@ function buildLibrarySidebar() {
 
   el.libraryList.innerHTML = '';
   if (!groups.length) {
-    el.libraryList.innerHTML =
-      '<div style="padding:14px;color:var(--text-muted);font-size:13px;">ไม่พบบทเรียนที่ตรงกับคำค้น</div>';
+    el.libraryList.innerHTML = '<div class="empty-hint">ไม่พบบทเรียนที่ตรงกับคำค้น</div>';
     return;
   }
 
+  const frag = document.createDocumentFragment();
   for (const groupName of groups) {
     const gTitle = document.createElement('div');
     gTitle.className = 'library-group-title';
     gTitle.textContent = groupName;
-    el.libraryList.appendChild(gTitle);
+    frag.appendChild(gTitle);
 
     for (const doc of byGroup.get(groupName)) {
       const isCurrentSubject = state.currentSubjectSlug === subject.slug;
@@ -408,9 +429,10 @@ function buildLibrarySidebar() {
         }
         if (window.innerWidth <= 1024) setSidebarOpen(false);
       });
-      el.libraryList.appendChild(btn);
+      frag.appendChild(btn);
     }
   }
+  el.libraryList.appendChild(frag);
 }
 
 function buildTocSidebar(tocItems) {
@@ -422,10 +444,11 @@ function buildTocSidebar(tocItems) {
 
   if (!tocItems.length) {
     el.tocList.innerHTML =
-      '<div style="padding:12px;color:var(--text-muted);font-size:13px;">เลือกเปิดบทเรียนเพื่อแสดงสารบัญหัวข้อภายในหน้านี้</div>';
+      '<div class="empty-hint">เลือกเปิดบทเรียนเพื่อแสดงสารบัญหัวข้อภายในหน้านี้</div>';
     return;
   }
 
+  const frag = document.createDocumentFragment();
   const btnByHeadingId = new Map();
   for (const item of tocItems) {
     const btn = document.createElement('button');
@@ -449,8 +472,9 @@ function buildTocSidebar(tocItems) {
       }
     });
     btnByHeadingId.set(item.id, btn);
-    el.tocList.appendChild(btn);
+    frag.appendChild(btn);
   }
+  el.tocList.appendChild(frag);
 
   const headingEls = tocItems.map((t) => document.getElementById(t.id)).filter(Boolean);
   if (headingEls.length && 'IntersectionObserver' in window) {
@@ -498,14 +522,13 @@ function renderHomeStatsBar() {
 
 function renderHomeTermChips() {
   if (!el.homeTermChips) return;
-  const labels = Array.from(
-    new Set(state.subjects.map((s) => getSubjectTermLabel(s)))
-  );
+  const labels = Array.from(new Set(state.subjects.map((s) => s._termLabel)));
   const options = [{ value: 'ALL', label: 'ทั้งหมด' }].concat(
     labels.map((label) => ({ value: label, label }))
   );
 
   el.homeTermChips.innerHTML = '';
+  const frag = document.createDocumentFragment();
   for (const opt of options) {
     const btn = document.createElement('button');
     btn.type = 'button';
@@ -516,8 +539,9 @@ function renderHomeTermChips() {
       renderHomeTermChips();
       renderHomeGrid();
     });
-    el.homeTermChips.appendChild(btn);
+    frag.appendChild(btn);
   }
+  el.homeTermChips.appendChild(frag);
 }
 
 function renderHomeGrid() {
@@ -525,26 +549,10 @@ function renderHomeGrid() {
 
   const q = state.homeSearchQuery.trim().toLowerCase();
   const filtered = state.subjects.filter((s) => {
-    if (
-      state.activeTermFilter !== 'ALL' &&
-      getSubjectTermLabel(s) !== state.activeTermFilter
-    ) {
+    if (state.activeTermFilter !== 'ALL' && s._termLabel !== state.activeTermFilter) {
       return false;
     }
-    if (!q) return true;
-    const hay = [
-      s.code,
-      s.title,
-      s.subtitle,
-      s.description,
-      s.year,
-      s.term,
-      ...(s.tags || []),
-      ...(s.docs || []).map((d) => `${d.title} ${d.shortTitle}`),
-    ]
-      .join(' ')
-      .toLowerCase();
-    return hay.includes(q);
+    return !q || s._searchHay.includes(q);
   });
 
   el.subjectGrid.innerHTML = '';
@@ -552,7 +560,7 @@ function renderHomeGrid() {
     const empty = document.createElement('div');
     empty.className = 'hub-empty-state';
     empty.innerHTML = `
-      <p style="margin:0 0 12px;">ไม่พบรายวิชาที่ตรงกับเงื่อนไขการค้นหา</p>
+      <p>ไม่พบรายวิชาที่ตรงกับเงื่อนไขการค้นหา</p>
       <button type="button" class="btn-secondary" id="btn-reset-hub-filter">ล้างตัวกรองทั้งหมด</button>
     `;
     empty.querySelector('#btn-reset-hub-filter')?.addEventListener('click', () => {
@@ -566,6 +574,7 @@ function renderHomeGrid() {
     return;
   }
 
+  const frag = document.createDocumentFragment();
   for (const subj of filtered) {
     const card = document.createElement('article');
     card.className = 'subject-card';
@@ -581,7 +590,7 @@ function renderHomeGrid() {
         <div class="subject-monogram">${escapeHtml(subj.monogram || subj.code?.slice(0, 4) || 'SUB')}</div>
         <div class="subject-meta-tags">
           <span class="subject-code-tag">${escapeHtml(subj.code || subj.slug)}</span>
-          <span class="subject-term-tag">${escapeHtml(getSubjectTermLabel(subj))}</span>
+          <span class="subject-term-tag">${escapeHtml(subj._termLabel)}</span>
         </div>
       </div>
       <h2 class="subject-title">${escapeHtml(subj.title)}</h2>
@@ -611,21 +620,24 @@ function renderHomeGrid() {
         chip.className = 'quick-link-chip';
         chip.textContent = link.label;
         chip.addEventListener('click', () => {
-          openDocument(subj.slug, link.docId, '', { preferredTab: 'library' });
+          if (link.docId === 'graph-viewer') {
+            openSubjectGraph(subj.slug);
+          } else {
+            openDocument(subj.slug, link.docId, '', { preferredTab: 'library' });
+          }
         });
         quickWrap.appendChild(chip);
       }
     }
 
-    card.querySelector('.btn-open-subject')?.addEventListener('click', () => {
-      openSubject(subj.slug);
-    });
-    card.querySelector('.btn-subject-graph-sm')?.addEventListener('click', () => {
-      openSubjectGraph(subj.slug);
-    });
+    card.querySelector('.btn-open-subject')?.addEventListener('click', () => openSubject(subj.slug));
+    card.querySelector('.btn-subject-graph-sm')?.addEventListener('click', () =>
+      openSubjectGraph(subj.slug)
+    );
 
-    el.subjectGrid.appendChild(card);
+    frag.appendChild(card);
   }
+  el.subjectGrid.appendChild(frag);
 }
 
 function openHomeView({ updateRoute = true, replaceRoute = false } = {}) {
@@ -674,9 +686,7 @@ function openSubject(subjectSlug) {
   }
   const targetDoc = subj.defaultDoc || subj.docs?.[0]?.id;
   if (!targetDoc) {
-    if (subj.hasGraph) {
-      openSubjectGraph(subj.slug);
-    }
+    if (subj.hasGraph) openSubjectGraph(subj.slug);
     return;
   }
   openDocument(subj.slug, targetDoc, '', { preferredTab: 'library' });
@@ -710,12 +720,18 @@ function findHeadingTarget(headingQueryOrId) {
   const direct = document.getElementById(headingQueryOrId);
   if (direct) return direct;
 
-  const decoded = decodeURIComponent(headingQueryOrId).trim().toLowerCase();
-  const slugCandidate = slugifyHeading(decoded);
+  let decoded = headingQueryOrId;
+  try {
+    decoded = decodeURIComponent(headingQueryOrId);
+  } catch {
+    // keep raw string
+  }
+  const normalized = decoded.trim().toLowerCase();
+  const slugCandidate = slugifyHeading(normalized);
   const headings = Array.from(el.markdownContent.querySelectorAll('h1, h2, h3'));
   return (
     headings.find((h) => h.id === slugCandidate) ||
-    headings.find((h) => h.textContent.trim().toLowerCase().includes(decoded)) ||
+    headings.find((h) => h.textContent.trim().toLowerCase().includes(normalized)) ||
     null
   );
 }
@@ -747,6 +763,11 @@ async function openDocument(
     return;
   }
 
+  if (activeFetchController) {
+    activeFetchController.abort();
+    activeFetchController = null;
+  }
+
   const switchedSubject = state.currentSubjectSlug !== subject.slug;
   state.viewMode = 'reader';
   state.currentSubjectSlug = subject.slug;
@@ -755,10 +776,6 @@ async function openDocument(
   if (el.homeView) el.homeView.hidden = true;
   if (el.graphViewContainer) el.graphViewContainer.hidden = true;
   if (el.readerContainer) el.readerContainer.hidden = false;
-
-  el.docLoading.hidden = false;
-  el.docLoading.textContent = 'กำลังโหลดบทเรียนและวาดสมการ/แผนภาพ...';
-  el.markdownContent.innerHTML = '';
 
   setHeaderBrand({
     monogram: subject.monogram || subject.code?.slice(0, 4) || 'HY',
@@ -797,13 +814,46 @@ async function openDocument(
     );
   }
 
-  try {
-    const res = await fetch(resolvePublicPath(doc.path));
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const rawMd = await res.text();
+  const cacheKey = `${subject.slug}::${doc.id}`;
+  const cachedHtml = docCache.get(cacheKey);
+  if (!cachedHtml) {
+    el.docLoading.hidden = false;
+    el.docLoading.textContent = 'กำลังโหลดบทเรียนและวาดสมการ/แผนภาพ...';
+    el.markdownContent.innerHTML = '';
+  }
 
-    // Guard against race conditions if user clicked another doc while fetching
+  const controller = new AbortController();
+  activeFetchController = controller;
+
+  try {
+    const renderer = await loadRenderer();
+    let html = cachedHtml;
+
+    if (!html) {
+      const res = await fetch(resolvePublicPath(doc.path), { signal: controller.signal });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const rawMd = await res.text();
+
+      if (
+        controller.signal.aborted ||
+        state.viewMode !== 'reader' ||
+        state.currentSubjectSlug !== subject.slug ||
+        state.currentDocId !== doc.id
+      ) {
+        return;
+      }
+
+      const rendered = await renderer.renderMarkdownDocument(rawMd, {
+        subjectSlug: subject.slug,
+        subjectDocs: subject.docs || [],
+        youtubeTitles: subject.youtubeTitles || {},
+      });
+      html = rendered.html;
+      docCache.set(cacheKey, html);
+    }
+
     if (
+      controller.signal.aborted ||
       state.viewMode !== 'reader' ||
       state.currentSubjectSlug !== subject.slug ||
       state.currentDocId !== doc.id
@@ -811,40 +861,56 @@ async function openDocument(
       return;
     }
 
-    const { html } = renderMarkdownDocument(rawMd, {
-      subjectSlug: subject.slug,
-      subjectDocs: subject.docs || [],
-      youtubeTitles: subject.youtubeTitles || {},
-    });
-
     el.markdownContent.innerHTML = html;
     el.docLoading.hidden = true;
 
-    const tocItems = await hydrateRenderedArticle(el.markdownContent, state.theme, {
+    await renderer.hydrateRenderedArticle(el.markdownContent, state.theme, {
       youtubeTitles: subject.youtubeTitles || {},
-      onNavigateRoute: ({ subjectSlug: targetSubj, docId: targetDocId, headingId: targetHeading }) =>
-        openDocument(targetSubj || subject.slug, targetDocId, targetHeading || ''),
+      subjectTitle: subject.title,
+      onTocReady: (tocItems) => {
+        buildTocSidebar(tocItems);
+        updateChapterPager(subject, doc.id);
+        if (headingId) {
+          const targetEl = findHeadingTarget(headingId);
+          if (targetEl) {
+            setTimeout(() => targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
+          } else {
+            el.readerMain.scrollTop = 0;
+          }
+        } else {
+          el.readerMain.scrollTop = 0;
+        }
+      },
+      onNavigateRoute: ({
+        subjectSlug: targetSubj,
+        docId: targetDocId,
+        headingId: targetHeading,
+        view,
+      }) => {
+        const nextSubj = targetSubj || subject.slug;
+        if (view === 'graph') openSubjectGraph(nextSubj);
+        else openDocument(nextSubj, targetDocId, targetHeading || '');
+      },
+      onNotify: showToast,
       onPlayYouTube: openYouTubeModal,
       onZoomImage: openImageLightbox,
       onZoomSvg: openSvgLightbox,
     });
-
-    buildTocSidebar(tocItems);
-    updateChapterPager(subject, doc.id);
-
-    if (headingId) {
-      const targetEl = findHeadingTarget(headingId);
-      if (targetEl) {
-        setTimeout(() => targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' }), 90);
-      } else {
-        el.readerMain.scrollTop = 0;
-      }
-    } else {
-      el.readerMain.scrollTop = 0;
-    }
   } catch (err) {
+    if (err?.name === 'AbortError') return;
     el.docLoading.hidden = false;
-    el.docLoading.innerHTML = `ไม่สามารถโหลดบทเรียนได้ (${escapeHtml(err.message)}) <br><br><button type="button" class="btn-secondary" onclick="location.hash='#home'">กลับหน้าหลักรวมวิชา</button>`;
+    el.docLoading.innerHTML = '';
+    const errWrap = document.createElement('div');
+    errWrap.className = 'doc-error-box';
+    const msgP = document.createElement('p');
+    msgP.textContent = `ไม่สามารถโหลดบทเรียนได้ (${err.message})`;
+    const backBtn = document.createElement('button');
+    backBtn.type = 'button';
+    backBtn.className = 'btn-secondary';
+    backBtn.textContent = 'กลับหน้าหลักรวมวิชา';
+    backBtn.addEventListener('click', () => openHomeView());
+    errWrap.append(msgP, backBtn);
+    el.docLoading.appendChild(errWrap);
   }
 }
 
@@ -905,13 +971,12 @@ function openSubjectGraph(
   }
 }
 
-function openYouTubeModal({ videoId, startSec, title, href }) {
+function openYouTubeModal({ videoId, startSec, title }) {
   state.ytVideoId = videoId;
   state.ytStartSec = startSec;
-  state.ytOriginalHref = href;
 
   el.ytModal.hidden = false;
-  el.ytModalTitle.textContent = title || 'DTMU58 Lecture Recording';
+  el.ytModalTitle.textContent = title || 'Lecture Recording';
   updateYouTubePlayerFrame();
 }
 
@@ -945,12 +1010,26 @@ function closeLightbox() {
   el.lightboxStage.innerHTML = '';
 }
 
-async function getSubjectGraphNodes(subject) {
-  if (!subject?.hasGraph || !subject.graphJsonPath) return [];
+async function getSubjectSearchNodes(subject) {
+  const indexRel = subject?.searchNodesPath || (subject?.hasGraph ? subject.graphJsonPath : null);
+  if (!indexRel) return [];
+
   if (!state.graphIndexPromises.has(subject.slug)) {
-    const p = fetch(resolvePublicPath(subject.graphJsonPath))
-      .then((r) => (r.ok ? r.json() : { nodes: [] }))
-      .then((data) => (Array.isArray(data.nodes) ? data.nodes : []))
+    const isFullGraph = !subject.searchNodesPath;
+    const p = fetch(resolvePublicPath(indexRel))
+      .then((r) => (r.ok ? r.json() : []))
+      .then((data) => {
+        const rawList = isFullGraph ? (Array.isArray(data?.nodes) ? data.nodes : []) : Array.isArray(data) ? data : [];
+        return rawList.map((n) => {
+          const label = String(n.l ?? n.label ?? n.id ?? '');
+          return {
+            label,
+            labelLower: label.toLowerCase(),
+            docId: n.d || (isFullGraph ? resolveDocIdFromSourceFile(subject, n.source_file) : ''),
+            headingId: n.h ?? (n.type === 'document_section' ? slugifyHeading(label) : ''),
+          };
+        });
+      })
       .catch(() => []);
     state.graphIndexPromises.set(subject.slug, p);
   }
@@ -972,17 +1051,14 @@ async function runGlobalSearch(query) {
   el.globalSearchResults.innerHTML = '';
 
   if (!q) {
-    el.globalSearchResults.innerHTML =
-      `<div style="padding:14px;color:var(--text-muted);font-size:13.5px;">พิมพ์คำค้นเพื่อค้นหาข้ามทั้ง ${state.subjects.length} รายวิชา (เช่น Endochondral ossification, Vagina, Zone 3 หรือชื่อวิชา)</div>`;
+    el.globalSearchResults.innerHTML = `<div class="empty-hint">พิมพ์คำค้นเพื่อค้นหาข้ามทั้ง ${state.subjects.length} รายวิชา (เช่น Endochondral ossification, Vagina, Brachial, Zone 3)</div>`;
     return;
   }
 
   const hits = [];
 
   for (const subj of state.subjects) {
-    // 1. Subject card match
-    const subjHay = `${subj.code} ${subj.title} ${subj.subtitle} ${subj.description || ''} ${(subj.tags || []).join(' ')}`.toLowerCase();
-    if (subjHay.includes(q)) {
+    if (subj._searchHay.includes(q)) {
       hits.push({
         subjectSlug: subj.slug,
         subjectCode: subj.code,
@@ -994,10 +1070,8 @@ async function runGlobalSearch(query) {
       });
     }
 
-    // 2. Document titles & indexed headings inside each subject
     for (const doc of subj.docs || []) {
-      const docHay = `${doc.title} ${doc.shortTitle} ${doc.group} ${doc.badge}`.toLowerCase();
-      if (docHay.includes(q)) {
+      if (doc._searchHay.includes(q)) {
         hits.push({
           subjectSlug: subj.slug,
           subjectCode: subj.code,
@@ -1010,7 +1084,7 @@ async function runGlobalSearch(query) {
       }
 
       for (const heading of doc.headings || []) {
-        if (String(heading.text || '').toLowerCase().includes(q)) {
+        if (heading._textLower.includes(q)) {
           hits.push({
             subjectSlug: subj.slug,
             subjectCode: subj.code,
@@ -1018,37 +1092,38 @@ async function runGlobalSearch(query) {
             meta: `${doc.shortTitle} (${doc.badge})`,
             kind: `H${heading.level || 2}`,
             docId: doc.id,
-            headingId: slugifyHeading(heading.text),
+            headingId: heading._slug,
           });
         }
       }
     }
   }
 
-  // 3. Lazy-loaded Graphify nodes across subjects (fill remaining slots up to 24)
   if (hits.length < 24) {
     const graphNodeArrays = await Promise.all(
       state.subjects.map(async (subj) => ({
         subj,
-        nodes: await getSubjectGraphNodes(subj),
+        nodes: await getSubjectSearchNodes(subj),
       }))
     );
+
+    if (el.globalSearchInput.value.trim().toLowerCase() !== q) {
+      return;
+    }
 
     for (const { subj, nodes } of graphNodeArrays) {
       for (const n of nodes) {
         if (hits.length >= 26) break;
-        const label = String(n.label || n.id || '');
-        if (!label.toLowerCase().includes(q)) continue;
-        const docId = resolveDocIdFromSourceFile(subj, n.source_file);
-        const targetDoc = (subj.docs || []).find((d) => d.id === docId);
+        if (!n.labelLower.includes(q)) continue;
+        const targetDoc = (subj.docs || []).find((d) => d.id === n.docId);
         hits.push({
           subjectSlug: subj.slug,
           subjectCode: subj.code,
-          title: label,
+          title: n.label,
           meta: `Concept (${targetDoc?.shortTitle || subj.title})`,
           kind: 'CONCEPT',
-          docId,
-          headingId: n.type === 'document_section' ? slugifyHeading(label) : '',
+          docId: n.docId || subj.defaultDoc || '',
+          headingId: n.headingId || '',
         });
       }
     }
@@ -1057,10 +1132,11 @@ async function runGlobalSearch(query) {
   const sliced = hits.slice(0, 24);
   if (!sliced.length) {
     el.globalSearchResults.innerHTML =
-      '<div style="padding:14px;color:var(--text-muted);font-size:13.5px;">ไม่พบหัวข้อที่ตรงกับคำค้น ลองใช้คำภาษาอังกฤษสั้นๆ เช่น Zone 3, Sertoli, Purkinje</div>';
+      '<div class="empty-hint">ไม่พบหัวข้อที่ตรงกับคำค้น ลองใช้คำภาษาอังกฤษสั้นๆ เช่น Zone 3, Brachial, Vagina</div>';
     return;
   }
 
+  const frag = document.createDocumentFragment();
   for (const hit of sliced) {
     const btn = document.createElement('button');
     btn.type = 'button';
@@ -1078,8 +1154,9 @@ async function runGlobalSearch(query) {
         preferredTab: 'library',
       });
     });
-    el.globalSearchResults.appendChild(btn);
+    frag.appendChild(btn);
   }
+  el.globalSearchResults.appendChild(frag);
 }
 
 function registerServiceWorker() {
@@ -1090,22 +1167,36 @@ function registerServiceWorker() {
     el.displayModeText.textContent = isStandalone ? 'Standalone App' : 'Browser Tab';
   }
 
-  if ('serviceWorker' in navigator) {
-    navigator.serviceWorker
-      .register('./sw.js')
-      .then((reg) => {
-        if (el.swStatusText) {
-          el.swStatusText.textContent = reg.active
-            ? 'พร้อมใช้งาน Offline (Active)'
-            : 'ติดตั้ง Offline Cache สำเร็จ';
-        }
-      })
-      .catch(() => {
-        if (el.swStatusText) el.swStatusText.textContent = 'Offline Cache ปิดอยู่';
-      });
-  } else if (el.swStatusText) {
-    el.swStatusText.textContent = 'เบราว์เซอร์นี้ไม่รองรับ Service Worker';
+  const setSwStatus = (msg) => {
+    if (el.swStatusText) el.swStatusText.textContent = msg;
+  };
+
+  if (!('serviceWorker' in navigator)) {
+    setSwStatus('เบราว์เซอร์นี้ไม่รองรับ Service Worker');
+    return;
   }
+
+  navigator.serviceWorker
+    .register('./sw.js')
+    .then((reg) => {
+      if (reg.active) {
+        setSwStatus('พร้อมใช้งาน Offline (Active)');
+      } else if (reg.installing) {
+        setSwStatus('กำลังติดตั้ง Offline Cache...');
+        reg.installing.addEventListener('statechange', (e) => {
+          if (e.target.state === 'activated') {
+            setSwStatus('พร้อมใช้งาน Offline (Active)');
+          }
+        });
+      } else {
+        setSwStatus('ติดตั้ง Offline Cache สำเร็จ');
+      }
+    })
+    .catch(() => setSwStatus('Offline Cache ปิดอยู่'));
+
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    setSwStatus('พร้อมใช้งาน Offline (Updated)');
+  });
 }
 
 function bindEvents() {
@@ -1123,20 +1214,29 @@ function bindEvents() {
   el.tabLibrary?.addEventListener('click', () => switchSidebarTab('library'));
   el.tabToc?.addEventListener('click', () => switchSidebarTab('toc'));
 
-  el.subjectSidebarFilter?.addEventListener('input', (e) => {
-    state.sidebarSubjectQuery = e.target.value;
-    renderSidebarSubjects();
-  });
+  el.subjectSidebarFilter?.addEventListener(
+    'input',
+    debounce((e) => {
+      state.sidebarSubjectQuery = e.target.value;
+      renderSidebarSubjects();
+    }, 60)
+  );
 
-  el.libraryFilter?.addEventListener('input', (e) => {
-    state.libraryQuery = e.target.value;
-    buildLibrarySidebar();
-  });
+  el.libraryFilter?.addEventListener(
+    'input',
+    debounce((e) => {
+      state.libraryQuery = e.target.value;
+      buildLibrarySidebar();
+    }, 60)
+  );
 
-  el.homeSubjectFilter?.addEventListener('input', (e) => {
-    state.homeSearchQuery = e.target.value;
-    renderHomeGrid();
-  });
+  el.homeSubjectFilter?.addEventListener(
+    'input',
+    debounce((e) => {
+      state.homeSearchQuery = e.target.value;
+      renderHomeGrid();
+    }, 60)
+  );
 
   el.btnThemeToggle?.addEventListener('click', () => {
     applyTheme(state.theme === 'dark' ? 'light' : 'dark');
@@ -1171,9 +1271,12 @@ function bindEvents() {
   el.searchModal?.addEventListener('click', (e) => {
     if (e.target === el.searchModal) el.searchModal.hidden = true;
   });
-  el.globalSearchInput?.addEventListener('input', (e) => {
-    runGlobalSearch(e.target.value);
-  });
+  el.globalSearchInput?.addEventListener(
+    'input',
+    debounce((e) => {
+      runGlobalSearch(e.target.value);
+    }, 120)
+  );
 
   el.btnPwaHelp?.addEventListener('click', () => {
     el.pwaModal.hidden = false;
@@ -1191,6 +1294,9 @@ function bindEvents() {
       el.searchModal.hidden = false;
       el.globalSearchInput.focus();
       runGlobalSearch(el.globalSearchInput.value);
+    } else if ((e.metaKey || e.ctrlKey) && e.key === '\\') {
+      e.preventDefault();
+      setSidebarOpen(!state.sidebarOpen);
     } else if (e.key === 'Escape') {
       if (!el.lightbox.hidden) closeLightbox();
       else if (!el.searchModal.hidden) el.searchModal.hidden = true;
@@ -1257,13 +1363,18 @@ async function init() {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const registry = await res.json();
     state.registry = registry;
-    state.subjects = Array.isArray(registry.subjects) ? registry.subjects : [];
+    state.subjects = preindexRegistry(registry);
     state.subjectBySlug = new Map(state.subjects.map((s) => [s.slug, s]));
     if (state.subjects.length) {
       state.currentSubjectSlug = state.subjects[0].slug;
     }
 
     applyRouteFromLocation({ replaceRoute: true });
+
+    const scheduleWarmup = window.requestIdleCallback || ((fn) => setTimeout(fn, 1200));
+    scheduleWarmup(() => {
+      loadRenderer().catch(() => {});
+    });
   } catch (err) {
     if (el.subjectGrid) {
       el.subjectGrid.innerHTML = `<div class="hub-empty-state">ไม่สามารถโหลดคลังรายวิชาจาก <code>./subjects/registry.json</code> ได้ (${escapeHtml(err.message)})</div>`;

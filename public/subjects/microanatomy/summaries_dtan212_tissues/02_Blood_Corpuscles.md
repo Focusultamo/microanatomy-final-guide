@@ -223,7 +223,7 @@
 ## 3. Visual & Diagram Walkthrough (อธิบายภาพสไลด์จริงและแผนภาพทีละจุด)
 
 ### ภาพที่ 1: Neutrophils — โครงสร้างและลักษณะบนสไลด์ (`ch02_neutrophil_morphology.png`)
-![Neutrophil morphology](../assets/images/dtan212/ch02_neutrophil_morphology.png)
+![Neutrophil morphology](images/dtan212/ch02_neutrophil_morphology.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **เม็ดเลือดขาว 4 เซลล์ตรงกลางภาพ (Wright-Giemsa stain)**: เป็น **Segmented neutrophils** ที่มีขนาดใหญ่กว่า RBC รอบข้าง (~1.5–2 เท่าของ **Histologic ruler 7.5 µm** $\rightarrow$ ~10–14 µm)
@@ -234,7 +234,7 @@
 ---
 
 ### ภาพที่ 2: Eosinophils — LM & EM Ultrastructure (`ch02_eosinophil_morphology.png`)
-![Eosinophil morphology](../assets/images/dtan212/ch02_eosinophil_morphology.png)
+![Eosinophil morphology](images/dtan212/ch02_eosinophil_morphology.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพ `(a)` (Wright stain)**: เปรียบเทียบเซลล์ 3 ชนิดในกรอบเดียว — มุมซ้ายบน **`E` (Eosinophil)** มีนิวเคลียส 2 พูและแกรนูลหยาบสีแดงชมพูสด; ตรงกลาง **`N` (Neutrophil)** มีนิวเคลียส 4 พูและไซโตพลาสซึมสีจางกว่ามาก; มุมซ้ายล่าง **`L` (Small lymphocyte)** มีนิวเคลียสกลมทึบและไซโตพลาสซึมบางเฉียบ
@@ -247,7 +247,7 @@
 ---
 
 ### ภาพที่ 3: Basophils — LM & EM Ultrastructure (`ch02_basophil_morphology.png`)
-![Basophil morphology](../assets/images/dtan212/ch02_basophil_morphology.png)
+![Basophil morphology](images/dtan212/ch02_basophil_morphology.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพ `(a)`, `(b)` (Wright stain) และ `(c)` (Giemsa stain)**: แสดง **Basophil** ที่มี **Large basophilic specific granules** สีม่วงน้ำเงินเข้มกระจายทับจน **บดบังขอบเขตของนิวเคลียส 2 พู (Bi-lobed / S-shaped)** ทำให้แยกพูนิวเคลียสใน LM ได้ยาก
@@ -259,7 +259,7 @@
 ---
 
 ### ภาพที่ 4: Small vs Large Lymphocytes (`ch02_lymphocyte_morphology.png`)
-![Lymphocyte morphology](../assets/images/dtan212/ch02_lymphocyte_morphology.png)
+![Lymphocyte morphology](images/dtan212/ch02_lymphocyte_morphology.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **แถบบนภาพ `A.` (`Small lymphocytes`)**: เซลล์ 2 ตัวที่มีขนาดเกือบเท่ากับ **Erythrocyte** ข้างเคียง (6–8 µm), นิวเคลียสกลมทึบใหญ่เต็มเซลล์ (**High N:C ratio**) เห็น **Thin rim basophilic cytoplasm** เป็นขอบบางๆ สีฟ้าเข้ม
@@ -269,7 +269,7 @@
 ---
 
 ### ภาพที่ 5: Monocytes & Monocyte-to-Macrophage Progression (`ch02_monocyte_morphology.png`)
-![Monocyte morphology](../assets/images/dtan212/ch02_monocyte_morphology.png)
+![Monocyte morphology](images/dtan212/ch02_monocyte_morphology.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **แผนภาพบนสุด (`BONE MARROW -> BLOOD -> TISSUE`)**: แสดงสายการเจริญต่อเนื่องจาก `Stem cell` $\rightarrow$ `Monoblast` (ในไขกระดูก) $\rightarrow$ `Monocyte` (ในกระแสเลือด) $\rightarrow$ `Macrophage` $\rightarrow$ `Activated macrophage` (ในเนื้อเยื่อเกี่ยวพัน เต็มไปด้วย Phagosomes/Lysosomes)
@@ -280,7 +280,7 @@
 ---
 
 ### ภาพที่ 6: ความผิดปกติของรูปร่างเม็ดเลือดแดง — Poikilocytosis (`ch02_rbc_poikilocytosis_shapes.png`)
-![RBC poikilocytosis](../assets/images/dtan212/ch02_rbc_poikilocytosis_shapes.png)
+![RBC poikilocytosis](images/dtan212/ch02_rbc_poikilocytosis_shapes.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **วงกลมสีเขียว (`Poikilocytosis`)**: ล้อมรอบบริเวณของ Blood smear ที่มีเม็ดเลือดแดงรูปร่างผิดปกติปะปนอยู่หลายแบบ (ตรงกับนิยามในเลกเชอร์: *"Poikilocytosis: area refers to the presence of poikilocytes in the blood"*)
@@ -290,7 +290,7 @@
 ---
 
 ### ภาพที่ 7: พฤติกรรมของ RBC ในสารละลาย Isotonic, Hypotonic และ Hypertonic (`ch02_rbc_osmotic_tonicity.png`)
-![RBC osmotic tonicity](../assets/images/dtan212/ch02_rbc_osmotic_tonicity.png)
+![RBC osmotic tonicity](images/dtan212/ch02_rbc_osmotic_tonicity.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **แผนภาพบนซ้าย (`A`, `B`, `C`)**:
@@ -303,7 +303,7 @@
 ---
 
 ### ภาพที่ 8: โครงสร้างเกล็ดเลือด — Hyalomere vs Granulomere (`ch02_platelets_granulomere_hyalomere.png`)
-![Platelets granulomere and hyalomere](../assets/images/dtan212/ch02_platelets_granulomere_hyalomere.png)
+![Platelets granulomere and hyalomere](images/dtan212/ch02_platelets_granulomere_hyalomere.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **แผนภาพบนขวา (โครงสร้าง Ultrastructure ของ 1 Platelet)**:
@@ -316,7 +316,7 @@
 ---
 
 ### ภาพที่ 9: โซนทั้ง 3 บน Blood Smear และตัวอย่างเม็ดเลือด (`ch02_wbc_smear_comparison.png`)
-![Blood smear zones A B C](../assets/images/dtan212/ch02_wbc_smear_comparison.png)
+![Blood smear zones A B C](images/dtan212/ch02_wbc_smear_comparison.webp)
 
 **Landmark-by-Landmark Walkthrough:**
 1. **ภาพบนขวา (ภาพรวมแผ่นสไลด์ Glass slide)**: แสดงตำแหน่ง `A` (Head ฝั่งหยดเลือด), `B` (Body / Zone of Best Morphology) และ `C` (Feather edge ปลายสุด)

@@ -22,28 +22,28 @@
 ## 2. High-Yield Anatomical Atlas Carousel (ภาพจำสำคัญ 8 สไลด์)
 
 ````carousel
-![Four Gaps of Pharyngeal Constrictors](images/ch01_pharyngeal_four_gaps.png)
+![Four Gaps of Pharyngeal Constrictors](images/ch01_pharyngeal_four_gaps.webp)
 **Ch 01 Pharynx — 4 Gaps ระหว่างกล้ามเนื้อ Constrictor:** Gap 1 = Levator veli palatini + Auditory tube; Gap 2 = Stylopharyngeus + CN IX; Gap 3 = Internal laryngeal n. + Sup. laryngeal a.; Gap 4 = Recurrent laryngeal n. + Inf. laryngeal a.
 <!-- slide -->
-![Larynx Cricoid Muscles and Safety Muscle](images/ch02_larynx_intrinsic_muscles_cricoid.png)
+![Larynx Cricoid Muscles and Safety Muscle](images/ch02_larynx_intrinsic_muscles_cricoid.webp)
 **Ch 02 Larynx — กล้ามเนื้อหลักจาก Cricoid Cartilage:** Posterior cricoarytenoid เป็นกล้ามเนื้อเดียวที่ Abduct (เปิด Rima glottidis = Safety muscle) ส่วน Cricothyroid เลี้ยงด้วย External laryngeal n. เพียงมัดเดียว
 <!-- slide -->
-![External Carotid Artery 8 Branches](images/ch03_eca_branches_overview.png)
+![External Carotid Artery 8 Branches](images/ch03_eca_branches_overview.webp)
 **Ch 03 Vascular H&N — 8 แขนงของ External Carotid Artery:** Anterior 3 (Sup. thyroid, Lingual, Facial), Posterior 2 (Occipital, Post. auricular), Medial 1 (Ascending pharyngeal), Terminal 2 (Maxillary, Superficial temporal)
 <!-- slide -->
-![Maxillary Artery 3 Parts by Lateral Pterygoid](images/ch03_maxillary_artery_3_parts.png)
+![Maxillary Artery 3 Parts by Lateral Pterygoid](images/ch03_maxillary_artery_3_parts.webp)
 **Ch 03 Vascular H&N — Maxillary Artery แบ่ง 3 ส่วนตาม Lateral Pterygoid m.:** ส่วนที่ 1 ผ่าน Foramen spinosum (Middle meningeal) & Mandible (Inf. alveolar), ส่วนที่ 2 กล้ามเนื้อบดเคี้ยว, ส่วนที่ 3 ให้ Infraorbital & PSA & Descending palatine
 <!-- slide -->
-![Oral Cavity and Tongue Lymphatic Drainage](images/ch04_oral_teeth_tongue_drainage.png)
+![Oral Cavity and Tongue Lymphatic Drainage](images/ch04_oral_teeth_tongue_drainage.webp)
 **Ch 04 Lymphatics — Oral Teeth & Tongue Drainage:** Mandibular incisors และปลายลิ้นไป **Submental nodes**; ฟันซี่อื่นทั้งหมดและข้างลิ้นไป Submandibular; **กลางลิ้น (Anterior 2/3)** ข้ามฝั่ง (bilateral) ไป **Inferior deep cervical**; ฐานลิ้น (Post 1/3) ไป **Superior deep cervical**
 <!-- slide -->
-![Cervical Fascia Cross Section and Sagittal Planes](images/ch05_neck_fascia_cross_section.png)
+![Cervical Fascia Cross Section and Sagittal Planes](images/ch05_neck_fascia_cross_section.webp)
 **Ch 05 Fascial Planes — ชั้น Cervical Fascia & Danger Space:** SLDCF (Investing) หุ้ม SCM/Trapezius, MLDCF (Pretracheal + Buccopharyngeal) และ Alar fascia เชื่อมถึง C7 แยก Retropharyngeal space ออกจาก Danger space ที่ทะลุสู่ Posterior mediastinum
 <!-- slide -->
-![Ludwig Angina Bilateral Spaces](images/ch05_ludwigs_angina_submandibular_sublingual.png)
+![Ludwig Angina Bilateral Spaces](images/ch05_ludwigs_angina_submandibular_sublingual.webp)
 **Ch 05 Odontogenic Spaces — Ludwig's Angina:** การติดเชื้อลามพร้อมกันทั้ง Submandibular + Sublingual + Submental 2 ข้าง (Mylohyoid เป็นตัวกั้น Sublingual ด้านบน กับ Submandibular ด้านล่าง) เสี่ยงดันลิ้นอุดกั้นทางเดินหายใจ
 <!-- slide -->
-![Brachial Plexus Complete Map](images/ch06_brachial_plexus_diagram.png)
+![Brachial Plexus Complete Map](images/ch06_brachial_plexus_diagram.webp)
 **Ch 06 Upper Limb — Brachial Plexus (C5–T1):** Roots (Long thoracic = Serratus ant. -> Winged scapula), Trunks (Suprascapular), Cords -> 5 Terminal branches (Musculocutaneous, Axillary, Radial, Median, Ulnar)
 ````
 

@@ -67,9 +67,9 @@ flowchart LR
 | **Right lymphatic duct** | เฉพาะ **ร่างกายซีกขวาเหนือกระบังลม** (Right head & neck + Right upper limb + Right thorax) | **Right venous angle** (จุดบรรจบของ Right IJV และ Right subclavian vein) | หาบริเวณ Root of neck ด้านขวา ตรงมุมบรรจบระหว่าง Subclavian v. กับ IJV |
 | **Thoracic duct (Left lymphatic duct)** | **ส่วนที่เหลือทั้งหมดของร่างกาย** (ทั้งร่างกายใต้กระบังลม + Left head & neck + Left upper limb + Left thorax) | **Left venous angle** (จุดบรรจบของ Left IJV และ Left subclavian vein หรือต้น Brachiocephalic vein) | โค้งขึ้นที่ Root of neck ด้านซ้าย **หลังต่อ Left CCA** (ระดับขอบล่าง Thyroid gland), **หลังต่อ Vagus n.** และ **หน้าต่อ 1st part of Left subclavian artery** |
 
-![แผนภาพแสดง Lymphatic trunks, Thoracic duct, Right lymphatic duct และพื้นที่รับน้ำเหลืองแบ่งตามแนวกระบังลม](../images/ch04_lymph_trunks_thoracic_duct.png)
+![แผนภาพแสดง Lymphatic trunks, Thoracic duct, Right lymphatic duct และพื้นที่รับน้ำเหลืองแบ่งตามแนวกระบังลม](../images/ch04_lymph_trunks_thoracic_duct.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch04_lymph_trunks_thoracic_duct.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch04_lymph_trunks_thoracic_duct.webp`):**
 - **กรอบสีเขียว (`Right jugular trunk` / `Left jugular trunk`):** เป็นท่อน้ำเหลืองหลักที่รวบรวม Efferent vessels จาก Deep cervical lymph nodes ของศีรษะและคอแต่ละข้าง
 - **กรอบสีแดงด้านซ้าย (`Right lymphatic duct`):** สังเกตว่ารับน้ำเหลืองจาก Right jugular, Right subclavian, และ Right bronchomediastinal trunks แล้วเทเข้ามุมระหว่าง Right IJV และ Right subclavian vein (ดูภาพร่างมนุษย์ทางขวา: ระบายสีเฉพาะแขนขวา อกขวา และศีรษะ/คอซีกขวาเหนือแนว **diaphragm**)
 - **กรอบสีแดงด้านขวา (`Entrance of thoracic duct`):** ท่อใหญ่กว่ามาก เดินขึ้นมาจากช่องอกด้านหลัง Esophagus/Trachea แล้วโค้งเทเข้ามุมระหว่าง Left IJV และ Left subclavian vein
@@ -80,9 +80,9 @@ flowchart LR
 
 ต่อมน้ำเหลืองชั้นตื้น (อยู่ในชั้น Subcutaneous tissue) เรียงตัวคล้ายวงแหวนบริเวณรอยต่อศีรษะกับคอ (**Pericraniocervical line / ring**) และแนวหลอดเลือดดำชั้นตื้นของคอ โดยกฎพื้นฐานคือ **`*Superficial lymph nodes → Deep cervical lymph nodes`** เสมอ
 
-![ภาพรวมตำแหน่งต่อมน้ำเหลืองชั้นตื้นและชั้นลึกบริเวณศีรษะและคอตามแนว External และ Internal jugular veins](../images/ch04_superficial_nodes_overview.png)
+![ภาพรวมตำแหน่งต่อมน้ำเหลืองชั้นตื้นและชั้นลึกบริเวณศีรษะและคอตามแนว External และ Internal jugular veins](../images/ch04_superficial_nodes_overview.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch04_superficial_nodes_overview.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch04_superficial_nodes_overview.webp`):**
 - **ภาพซ้าย (Superficial view):** สังเกตวงแหวนต่อมน้ำเหลืองรอบรอยต่อศีรษะ-คอ ไล่จากหลังมาหน้า ได้แก่ Occipital (ส้ม), Mastoid (ม่วง), Parotid (แดง), Buccal (เขียวอ่อน), Submandibular (ชมพู), Submental (แดงเข้ม) และกลุ่มที่เรียงตาม **External jugular vein** (สีเขียวเหลือง) บนกล้ามเนื้อ SCM
 - **ภาพขวา (Deep view):** แสดงโซ่ของ Deep cervical nodes (สีเขียวเข้ม) เรียงยาวตาม **Internal jugular vein** โดยมี **Jugulodigastric node** อยู่ด้านบน (ใต้ P) และ **Jugulo-omohyoid node** (สีเหลือง) อยู่ด้านล่าง รวมถึง **A (Pharyngeal tonsil/Adenoid)** และ **P (Palatine tonsil)** ที่ระบายเข้าสู่กลุ่มบน
 
@@ -97,15 +97,15 @@ flowchart LR
 | **7. Superficial cervical (External jugular) nodes** | เรียงตาม **External jugular vein (EJV)** ตื้นต่อกล้ามเนื้อ **SCM** | **External ear**, **Angle of mandible** | Deep cervical lymph nodes | จำคู่กับ **Angle of mandible** (ต่างจาก Submandibular!) |
 | **8. Anterior cervical (Anterior jugular) nodes** | เรียงตาม **Anterior jugular vein (AJV)** ด้านหน้าคอ | **Infrahyoid region** | Deep cervical lymph nodes | อยู่ตามแนวด้านหน้าคอต่ำกว่ากระดูก Hyoid |
 
-![ตำแหน่งและขอบเขตการรับน้ำเหลืองของ Submental lymph nodes ใน Submental triangle](../images/ch04_submental_nodes.png)
+![ตำแหน่งและขอบเขตการรับน้ำเหลืองของ Submental lymph nodes ใน Submental triangle](../images/ch04_submental_nodes.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch04_submental_nodes.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch04_submental_nodes.webp`):**
 - **ลูกศรสีชมพู:** ชี้กลุ่มต่อมน้ำเหลืองใต้คาง (จุดแดงเล็กๆ หน้าสุด) ซึ่งวางตัวตื้นต่อ **Mylohyoid muscle** ระหว่าง Anterior bellies of digastric ทั้งสองข้าง
 - สังเกต Efferents สามารถระบายเข้า Submandibular nodes หรือข้ามลงสู่ Deep cervical และ **Jugulo-omohyoid nodes** ได้โดยตรง (สำคัญมากต่อการแพร่กระจายของมะเร็งปลายลิ้นและฟันหน้าล่าง!)
 
-![ตำแหน่งและขอบเขตการรับน้ำเหลืองของ Submandibular lymph nodes ตื้นต่อ Submandibular gland](../images/ch04_submandibular_nodes.png)
+![ตำแหน่งและขอบเขตการรับน้ำเหลืองของ Submandibular lymph nodes ตื้นต่อ Submandibular gland](../images/ch04_submandibular_nodes.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch04_submandibular_nodes.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch04_submandibular_nodes.webp`):**
 - **ลูกศรสีชมพู:** ชี้กลุ่มต่อมสีชมพูใต้ขอบขากรรไกรล่าง ตื้นต่อต่อมน้ำลาย Submandibular (วางอยู่ใน Submandibular triangle ระหว่าง Ant & Post bellies of digastric)
 - คำจดสำคัญในกรอบสี่เหลี่ยม: **"Can be easily palpated"** เพราะอยู่ตื้นและขนาดใหญ่ จึงเป็นต่อมแรกที่ทันตแพทย์คลำตรวจเมื่อผู้ป่วยมีแผลหรือติดเชื้อจากฟัน
 
@@ -125,9 +125,9 @@ flowchart LR
 | **4. Prelaryngeal nodes** | ด้านหน้า **Cricothyroid (cricovocal) ligament** | **Thyroid gland**, **Larynx**, **Trachea** | Deep cervical lymph nodes |
 | **5. Infrahyoid nodes** | บน **Thyrohyoid membrane** | **Epiglottis** | Deep cervical lymph nodes |
 
-![ตำแหน่งและการรับน้ำเหลืองของ Retropharyngeal nodes ใน Retropharyngeal space](../images/ch04_retropharyngeal_nodes.png)
+![ตำแหน่งและการรับน้ำเหลืองของ Retropharyngeal nodes ใน Retropharyngeal space](../images/ch04_retropharyngeal_nodes.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch04_retropharyngeal_nodes.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch04_retropharyngeal_nodes.webp`):**
 - **ลูกศรสีเขียว:** ชี้กลุ่มต่อมสีเหลืองด้านบนสุดหลัง Pharyngobasilar fascia (ใน Retropharyngeal space) เหนือแนว **Jugulodigastric node**
 - สังเกตความเชื่อมโยงทางกายวิภาค: เพราะอยู่หลัง Nasopharynx และเพดานอ่อน การติดเชื้อที่ **Soft palate**, **Posterior hard palate**, **Pharyngeal tonsil**, หรือ **Middle ear** จะกระตุ้นให้ Retropharyngeal nodes บวมโตได้ (ข้อสอบ `DTMU55–57` ออกทุกปี!)
 - สังเกตสายต่อมน้ำเหลืองที่เรียงลงตาม **Internal jugular vein** สีน้ำเงิน ด้านล่างมี **Jugulo-omohyoid node** ชี้ให้เห็นชัด
@@ -141,9 +141,9 @@ Deep cervical lymph nodes เรียงตัวเป็นโซ่ยาว
 | **Superior deep cervical nodes** | ตามแนว IJV ส่วนบน ใต้ต่อ Mastoid process (เหนือ Omohyoid m.) | Nasal cavity (post), **Hard palate (post)**, **Soft palate**, **Post 1/3 of tongue**, **Tonsils**, Pharynx & Esophagus, Thyroid, Trachea & Larynx | **Superficial nodes** (ยกเว้น Occipital ที่ลง Inferior โดยตรง) | **Jugulodigastric (Tonsillar) node:** อยู่ **ใต้ต่อ Posterior belly of digastric muscle** (ตรงจุดตัดกับ IJV); รับ **Palatine tonsils** & **Post 1/3 of tongue** → **คลำได้ชัดเวลาเป็น Tonsillitis!** |
 | **Inferior deep cervical nodes** | ตามแนว IJV ส่วนล่าง (ใต้ระดับ Omohyoid m.) | **Body of tongue (central)**, Thyroid gland, Larynx & Trachea | **Occipital nodes**, **Superior deep cervical nodes** | **Jugulo-omohyoid node:** อยู่ **ใกล้ Intermediate tendon of omohyoid muscle**; รับต่อจาก **Submental nodes** (และเส้นทางจากลิ้นส่วนหน้า) |
 
-![ตำแหน่งความสัมพันธ์ระหว่าง Superior deep cervical nodes, Jugulodigastric node และ Omohyoid muscle](../images/ch04_deep_cervical_jugulodigastric.png)
+![ตำแหน่งความสัมพันธ์ระหว่าง Superior deep cervical nodes, Jugulodigastric node และ Omohyoid muscle](../images/ch04_deep_cervical_jugulodigastric.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch04_deep_cervical_jugulodigastric.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch04_deep_cervical_jugulodigastric.webp`):**
 - **ภาพบน:** แสดงแถบสีชมพูครอบคลุม **Sup. deep cervical nodes** ตามแนว IJV (สีน้ำเงิน) โดยมี **Jugulodigastric node** (แถบเหลือง) เด่นอยู่ด้านบนใต้กล้ามเนื้อ Digastric และมี **Omohyoid m.** (แถบเขียว) พาดขวางแบ่งขอบเขตระหว่าง Superior และ Inferior deep cervical nodes
 - **ภาพล่าง:** ลูกศรสีชมพูชี้จุดเฉพาะของ **Jugulodigastric (tonsillar) node** ใต้ Posterior belly of digastric ซึ่งเป็นต่อมที่ทันตแพทย์คลำตรวจเมื่อผู้ป่วยเจ็บคอจาก Tonsillitis
 
@@ -186,9 +186,9 @@ flowchart TD
 | **7. Salivary glands** | **Parotid gland** | **Parotid nodes** (Notes: Deep parotid nodes) | ฝังในเนื้อต่อม/ผิวต่อม → Deep cervical |
 | **7. Salivary glands** | **Submandibular** & **Sublingual glands** | **Submandibular nodes** | **ทั้งคู่**ระบายเข้า Submandibular nodes (`Lab 57` Q14/15) |
 
-![แผนภาพแสดงการระบายน้ำเหลืองของฟัน เหงือก และลิ้นทั้ง 4 โซน พร้อมทิศทางการระบายแบบ Bilateral](../images/ch04_oral_teeth_tongue_drainage.png)
+![แผนภาพแสดงการระบายน้ำเหลืองของฟัน เหงือก และลิ้นทั้ง 4 โซน พร้อมทิศทางการระบายแบบ Bilateral](../images/ch04_oral_teeth_tongue_drainage.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch04_oral_teeth_tongue_drainage.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch04_oral_teeth_tongue_drainage.webp`):**
 - **ภาพบน (Teeth & Gingiva):** กรอบสีน้ำเงินครอบเฉพาะ **Mandibular incisors 4 ซี่หน้า** ชี้ลง **Submental nodes**; ส่วนฟันล่างด้านหลังและฟันบนทั้งหมดเข้า Submandibular nodes
 - **ภาพล่าง (Tongue 4 zones):** สังเกตลูกศรไขว้กากบาทข้ามแนวกึ่งกลาง (Cross-midline / Bilateral drainage) ที่โซนสีเขียวตรงกลาง (**Body central** → Inferior deep cervical 2 ข้าง) และโซนสีเทาโคนลิ้น (**Base post 1/3** → Superior deep cervical 2 ข้าง) ส่วนปลายลิ้นสีชมพูเข้า Submental และขอบข้างสีเขียวอ่อนเข้า Submandibular
 
@@ -199,9 +199,9 @@ flowchart TD
 - **Lingual tonsils:** → **Superior deep cervical nodes**
 - **Pharyngeal tonsil (Adenoid) & Tubal tonsils:** → **Retropharyngeal nodes** และ **Superior deep cervical nodes**
 
-![ตำแหน่งต่อมทอนซิลใน Waldeyer's ring และการระบายน้ำเหลืองของต่อมทอนซิลแต่ละชนิด](../images/ch04_tonsils_waldeyer_drainage.png)
+![ตำแหน่งต่อมทอนซิลใน Waldeyer's ring และการระบายน้ำเหลืองของต่อมทอนซิลแต่ละชนิด](../images/ch04_tonsils_waldeyer_drainage.webp)
 
-**จุดสังเกตสำคัญจากภาพด้านบน (`ch04_tonsils_waldeyer_drainage.png`):**
+**จุดสังเกตสำคัญจากภาพด้านบน (`ch04_tonsils_waldeyer_drainage.webp`):**
 - **ภาพบน (Sagittal view):** เรียงตำแหน่งจากบนลงล่างใน Pharynx: Pharyngeal tonsil (หลังโพรงจมูกใน Nasopharynx), Opening of auditory tube ล้อมด้วย Tubal tonsil, Uvula, Palatine tonsil (ใน Oropharynx), และ Lingual tonsil (ที่โคนลิ้น)
 - **ภาพล่าง (Oral view):** มองผ่าน Oropharynx เห็น Palatine tonsils สองข้างระหว่าง Palatoglossal/Palatopharyngeal arches และ Lingual tonsil บนฐานลิ้น
 
