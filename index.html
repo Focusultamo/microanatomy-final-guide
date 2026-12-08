@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="th" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>High-Yield Summary — Multi-Subject Study Atlas</title>
+    <meta
+      name="description"
+      content="Multi-subject High-Yield Exam Summary platform optimized for iPad reading with KaTeX, Mermaid diagrams, Slide Carousels, YouTube Timestamp Player, and Graphify Knowledge Graphs."
+    />
+
+    <!-- PWA & iPadOS Standalone Support -->
+    <link rel="manifest" href="./manifest.json" />
+    <meta name="theme-color" content="#0F5C6E" id="meta-theme-color" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="HighYield" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+
+    <!-- Editorial Thai + Code Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-CMMuU_bi.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-dwjhb04c.css">
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <!-- Reading Progress Bar -->
+      <div class="progress-track" aria-hidden="true">
+        <div id="reading-progress" class="progress-fill"></div>
+      </div>
+
+      <!-- Sticky Top Navigation Bar -->
+      <header id="top-header" class="top-header">
+        <div class="header-left">
+          <button
+            id="btn-toggle-sidebar"
+            class="icon-btn"
+            type="button"
+            aria-label="Toggle navigation sidebar"
+            aria-expanded="true"
+            title="พับ/เปิดเมนูนำทาง (⌘\)"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <path d="M9 3v18" />
+            </svg>
+          </button>
+
+          <button id="btn-home-hub" class="brand-chip" type="button" title="กลับหน้าหลัก — ศูนย์รวมทุกวิชา">
+            <span class="brand-monogram">HY</span>
+            <span class="brand-meta">
+              <span class="brand-course">High-Yield Summary</span>
+              <span id="active-doc-title" class="active-doc-title">ศูนย์รวมทุกวิชา</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="header-actions">
+          <button
+            id="btn-open-search"
+            class="action-pill"
+            type="button"
+            aria-label="Search across all subjects"
+            title="ค้นหาทุกวิชา หัวข้อ และ Knowledge Graph (⌘K)"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <span class="action-label">ค้นหาทุกวิชา</span>
+            <kbd class="kbd-hint">⌘K</kbd>
+          </button>
+
+          <div class="font-controls" role="group" aria-label="Adjust reading font size">
+            <button id="btn-font-dec" class="icon-btn compact" type="button" aria-label="Decrease font size" title="ลดขนาดตัวอักษร">A-</button>
+            <button id="btn-font-inc" class="icon-btn compact" type="button" aria-label="Increase font size" title="เพิ่มขนาดตัวอักษร">A+</button>
+          </div>
+
+          <button
+            id="btn-theme-toggle"
+            class="icon-btn"
+            type="button"
+            aria-label="Toggle Light or Dark mode"
+            title="สลับ Light / Dark Mode"
+          >
+            <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+
+          <button
+            id="btn-pwa-help"
+            class="icon-btn"
+            type="button"
+            aria-label="iPad PWA install guide"
+            title="วิธีเพิ่มลงหน้าจอโฮมบน iPad"
+          >
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="2" width="16" height="20" rx="2" />
+              <path d="M12 18h.01" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Workspace Body: 3-Tab Collapsible Sidebar + Main Area -->
+      <div class="workspace-body">
+        <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+        <aside id="sidebar" class="sidebar" aria-label="Platform Navigation">
+          <div class="sidebar-tabs sidebar-tabs-3" role="tablist">
+            <button id="tab-subjects" class="sidebar-tab is-active" type="button" role="tab" aria-selected="true" data-tab="subjects">
+              รายวิชา
+            </button>
+            <button id="tab-library" class="sidebar-tab" type="button" role="tab" aria-selected="false" data-tab="library">
+              บทเรียน
+            </button>
+            <button id="tab-toc" class="sidebar-tab" type="button" role="tab" aria-selected="false" data-tab="toc">
+              สารบัญ
+            </button>
+          </div>
+
+          <!-- Panel 1: All Subjects Menu -->
+          <div id="panel-subjects" class="sidebar-panel is-active" role="tabpanel" aria-labelledby="tab-subjects">
+            <div class="subjects-sidebar-top">
+              <button id="btn-sidebar-home" class="sidebar-home-btn is-active" type="button">
+                <span class="sidebar-home-icon">⌂</span>
+                <span>หน้าหลัก — ศูนย์รวมทุกวิชา</span>
+              </button>
+            </div>
+            <div class="library-filter-wrap">
+              <input
+                id="subject-sidebar-filter"
+                class="library-filter"
+                type="search"
+                placeholder="กรองรายวิชา..."
+                aria-label="Filter subjects"
+              />
+            </div>
+            <nav id="subjects-nav-list" class="library-list" aria-label="Subjects menu"></nav>
+          </div>
+
+          <!-- Panel 2: Chapters inside Active Subject -->
+          <div id="panel-library" class="sidebar-panel" role="tabpanel" aria-labelledby="tab-library">
+            <div class="toc-doc-banner">
+              <span id="subject-panel-badge" class="doc-badge">HY</span>
+              <span id="subject-panel-name" class="toc-doc-name">เลือกวิชาก่อน</span>
+            </div>
+            <div class="library-filter-wrap">
+              <input
+                id="library-filter"
+                class="library-filter"
+                type="search"
+                placeholder="กรองชื่อบทหรือหัวข้อ..."
+                aria-label="Filter chapters in active subject"
+              />
+            </div>
+            <nav id="library-list" class="library-list" aria-label="Chapters in active subject"></nav>
+          </div>
+
+          <!-- Panel 3: On-page Headings TOC -->
+          <div id="panel-toc" class="sidebar-panel" role="tabpanel" aria-labelledby="tab-toc">
+            <div class="toc-doc-banner">
+              <span id="toc-doc-badge" class="doc-badge">MAIN</span>
+              <span id="toc-doc-name" class="toc-doc-name">สารบัญหน้านี้</span>
+            </div>
+            <nav id="toc-list" class="toc-list" aria-label="On-page headings"></nav>
+          </div>
+        </aside>
+
+        <main id="reader-main" class="reader-main" tabindex="-1">
+          <!-- View 1: Multi-Subject Platform Home Hub -->
+          <section id="home-view" class="home-view">
+            <header class="home-hero">
+              <div class="home-hero-eyebrow">HIGH-YIELD STUDY ATLAS PLATFORM</div>
+              <h1 class="home-title">High-Yield Summary</h1>
+              <p id="home-subtitle" class="home-subtitle">
+                ศูนย์รวมสรุปเตรียมสอบเชิงลึกทุกวิชา — แยกจัดเก็บเป็นหมวดหมู่รายวิชา อ่านสบายตาบน iPad พร้อมตาราง, สมการ KaTeX, แผนภาพ Mermaid, สไลด์จริง และ Knowledge Graph
+              </p>
+              <div id="home-stats-bar" class="home-stats-bar"></div>
+            </header>
+
+            <div class="home-controls">
+              <div class="home-search-wrap">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+                <input
+                  id="home-subject-filter"
+                  class="home-subject-filter"
+                  type="search"
+                  placeholder="ค้นหารายวิชา รหัสวิชา หรือคำสำคัญ..."
+                  aria-label="Search subjects on home hub"
+                />
+              </div>
+              <div id="home-term-chips" class="home-term-chips" role="group" aria-label="Filter subjects by term"></div>
+            </div>
+
+            <div id="subject-grid" class="subject-grid"></div>
+
+            <details class="hub-manage-guide">
+              <summary>วิธีเพิ่ม / ลบรายวิชาในอนาคต (Modular Subject System)</summary>
+              <div class="hub-manage-body">
+                <p>
+                  ทุกรายวิชาถูกจัดเก็บแยกโฟลเดอร์ไว้ใน <code>public/subjects/&lt;slug&gt;/</code> โดยอัตโนมัติ (เช่น <code>public/subjects/dtan202-essential-gross/</code>):
+                </p>
+                <ul>
+                  <li><strong>วิธีที่ง่ายที่สุด (สั่งผ่าน AI):</strong> พิมพ์สั่งในแชทได้เลย เช่น <em>"สรุปวิชา Pharmacology แล้วเพิ่มเข้าเว็บ High-Yield Summary"</em> หรือ <em>"ลบวิชา ... ออกจากเว็บ"</em></li>
+                  <li><strong>วิธีรันผ่านคำสั่ง CLI:</strong><br />
+                    <code>npm run subject:add -- --slug pharma --code "DTPH201" --title "Pharmacology Final" --from "/path/to/notes"</code><br />
+                    <code>npm run subject:remove -- pharma</code>
+                  </li>
+                  <li>ระบบจะสแกนไฟล์ <code>.md</code> และรูปภาพในโฟลเดอร์วิชานั้น สร้าง <code>public/subjects/registry.json</code> และขึ้นเป็นการ์ด + เมนูบนหน้าเว็บให้อัตโนมัติทันที</li>
+                </ul>
+              </div>
+            </details>
+          </section>
+
+          <!-- View 2: Subject Markdown Document Reader -->
+          <div id="reader-container" class="reader-container" hidden>
+            <div class="reader-subject-bar">
+              <button id="btn-back-to-hub" class="subject-back-btn" type="button">
+                ← กลับศูนย์รวมทุกวิชา
+              </button>
+              <div class="reader-subject-crumbs">
+                <span id="reader-subject-code" class="crumb-code">DTAN202</span>
+                <span id="reader-subject-name" class="crumb-title">Essential Gross Anatomy (Midterm)</span>
+              </div>
+              <button id="btn-open-subject-quiz" class="subject-quiz-btn" type="button" hidden>
+                Flashcard Quiz
+              </button>
+              <button id="btn-open-subject-graph" class="subject-graph-btn" type="button" hidden>
+                Knowledge Graph
+              </button>
+            </div>
+
+            <div id="doc-loading" class="doc-loading" hidden>กำลังโหลดเนื้อหาสรุป...</div>
+            <article id="markdown-content" class="prose"></article>
+
+            <nav id="chapter-pager" class="chapter-pager" aria-label="Chapter navigation">
+              <button id="btn-prev-doc" class="pager-btn" type="button" hidden></button>
+              <button id="btn-next-doc" class="pager-btn pager-next" type="button" hidden></button>
+            </nav>
+          </div>
+
+          <!-- View 3: Embedded Graphify Interactive Graph View -->
+          <div id="graph-view-container" class="graph-view-container" hidden>
+            <div class="graph-view-toolbar">
+              <div class="graph-view-info">
+                <strong id="graph-view-heading">Knowledge Graph</strong>
+                <span>คลิกที่โหนด ค้นหาคำสำคัญ หรือซูมดูจุดเชื่อมข้ามบท</span>
+              </div>
+              <div class="graph-view-actions">
+                <a id="graph-external-link" class="btn-secondary" href="#" target="_blank" rel="noopener">เปิดเต็มหน้าต่าง ↗</a>
+                <button id="btn-back-from-graph" class="btn-primary" type="button">กลับหน้าบทความ</button>
+              </div>
+            </div>
+            <iframe
+              id="graph-iframe"
+              class="graph-iframe"
+              title="Subject Graphify Knowledge Graph"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </main>
+      </div>
+
+      <!-- Floating YouTube Timestamp Player Drawer -->
+      <section
+        id="yt-player-modal"
+        class="yt-modal"
+        role="dialog"
+        aria-modal="false"
+        aria-labelledby="yt-modal-title"
+        hidden
+      >
+        <div class="yt-modal-header">
+          <div class="yt-modal-title-wrap">
+            <span class="yt-live-tag">@DTMU58 Lecture</span>
+            <h2 id="yt-modal-title" class="yt-modal-title">Video Clip</h2>
+            <span id="yt-modal-time" class="yt-modal-time">00:00</span>
+          </div>
+          <div class="yt-modal-controls">
+            <button id="btn-yt-rewind" class="yt-ctrl-btn" type="button" title="ย้อนหลัง 10 วินาที">-10s</button>
+            <button id="btn-yt-forward" class="yt-ctrl-btn" type="button" title="เดินหน้า 10 วินาที">+10s</button>
+            <a id="yt-external-link" class="yt-ext-link" href="#" target="_blank" rel="noopener">เปิดใน YouTube ↗</a>
+            <button id="btn-yt-close" class="icon-btn compact" type="button" aria-label="Close video player">✕</button>
+          </div>
+        </div>
+        <div class="yt-aspect">
+          <iframe
+            id="yt-iframe"
+            src=""
+            title="YouTube Lecture Timestamp Player"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
+
+      <!-- Image & Mermaid Zoom Lightbox -->
+      <div id="image-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Zoomed diagram viewer" hidden>
+        <div class="lightbox-bar">
+          <span id="lightbox-caption" class="lightbox-caption"></span>
+          <button id="btn-lightbox-close" class="lightbox-close" type="button" aria-label="Close zoom view">✕ ปิด</button>
+        </div>
+        <div id="lightbox-stage" class="lightbox-stage"></div>
+      </div>
+
+      <!-- Quick Global Cross-Subject Search Modal -->
+      <div id="search-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="search-modal-title" hidden>
+        <div class="modal-card search-card">
+          <div class="search-input-row">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <h2 id="search-modal-title" class="sr-only">Search across all subjects, headings, and knowledge graphs</h2>
+            <input
+              id="global-search-input"
+              class="global-search-input"
+              type="search"
+              placeholder="ค้นหาข้ามทุกวิชา เช่น Stylopharyngeus, Cricothyroid, SCALP, Brachial plexus..."
+              autocomplete="off"
+            />
+            <button id="btn-search-close" class="icon-btn compact" type="button" aria-label="Close search">ESC</button>
+          </div>
+          <div id="global-search-results" class="global-search-results"></div>
+        </div>
+      </div>
+
+      <!-- iPad PWA Install Help Modal -->
+      <div id="pwa-help-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="pwa-modal-title" hidden>
+        <div class="modal-card pwa-card">
+          <div class="modal-head">
+            <h2 id="pwa-modal-title">ติดตั้งเป็นแอปอ่านบน iPad (PWA Standalone)</h2>
+            <button id="btn-pwa-close" class="icon-btn compact" type="button" aria-label="Close guide">✕</button>
+          </div>
+          <div class="pwa-body">
+            <p>
+              แพลตฟอร์ม <strong>High-Yield Summary</strong> รองรับ <code>manifest.json</code> (<code>"display": "standalone"</code>), iPadOS meta tags และ Service Worker (<code>sw.js</code>) พร้อมใช้งานเป็นแอปเต็มหน้าจอบน iPad แล้วครับ
+            </p>
+            <ol>
+              <li>เปิดเว็บนี้ด้วย <strong>Safari</strong> บน iPad</li>
+              <li>แตะปุ่ม <strong>Share</strong> (ไอคอนสี่เหลี่ยมมีลูกศรชี้ขึ้นด้านบนขวา)</li>
+              <li>เลือก <strong>Add to Home Screen (เพิ่มไปยังหน้าจอโฮม)</strong> แล้วกด <strong>Add</strong></li>
+              <li>เปิดจากไอคอน <strong>HighYield</strong> บนหน้าจอโฮมเพื่อเข้าดูศูนย์รวมทุกวิชาแบบเต็มจอและอ่านออฟไลน์ได้</li>
+            </ol>
+            <div class="pwa-status-box">
+              <span><strong>Service Worker:</strong> <span id="sw-status-text">กำลังตรวจสอบ...</span></span>
+              <span><strong>Display Mode:</strong> <span id="display-mode-text">Browser Tab</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>
