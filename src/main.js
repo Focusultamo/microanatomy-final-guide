@@ -18,6 +18,12 @@ function loadRenderer() {
   return rendererPromise;
 }
 
+let calendarPromise = null;
+function loadStudyCalendar() {
+  calendarPromise ??= import('./studyCalendar.js');
+  return calendarPromise;
+}
+
 const docCache = createLruMap(12);
 let activeFetchController = null;
 let toastTimer = null;
@@ -27,7 +33,7 @@ const state = {
   subjects: [],
   subjectBySlug: new Map(),
   graphIndexPromises: new Map(),
-  viewMode: 'home', // 'home' | 'reader' | 'graph'
+  viewMode: 'home', // 'home' | 'reader' | 'graph' | 'calendar'
   currentSubjectSlug: '',
   currentDocId: '',
   activeTermFilter: 'ALL',
@@ -50,6 +56,7 @@ const el = {
   sidebarBackdrop: document.getElementById('sidebar-backdrop'),
   btnHomeHub: document.getElementById('btn-home-hub'),
   activeDocTitle: document.getElementById('active-doc-title'),
+  btnOpenCalendar: document.getElementById('btn-open-calendar'),
   btnOpenSearch: document.getElementById('btn-open-search'),
   btnFontDec: document.getElementById('btn-font-dec'),
   btnFontInc: document.getElementById('btn-font-inc'),
@@ -64,6 +71,7 @@ const el = {
   panelToc: document.getElementById('panel-toc'),
 
   btnSidebarHome: document.getElementById('btn-sidebar-home'),
+  btnSidebarCalendar: document.getElementById('btn-sidebar-calendar'),
   subjectSidebarFilter: document.getElementById('subject-sidebar-filter'),
   subjectsNavList: document.getElementById('subjects-nav-list'),
   subjectPanelBadge: document.getElementById('subject-panel-badge'),
@@ -76,6 +84,7 @@ const el = {
 
   readerMain: document.getElementById('reader-main'),
   homeView: document.getElementById('home-view'),
+  btnHomeOpenCalendar: document.getElementById('btn-home-open-calendar'),
   homeSubtitle: document.getElementById('home-subtitle'),
   homeStatsBar: document.getElementById('home-stats-bar'),
   homeSubjectFilter: document.getElementById('home-subject-filter'),
@@ -98,6 +107,7 @@ const el = {
   graphExternalLink: document.getElementById('graph-external-link'),
   btnBackFromGraph: document.getElementById('btn-back-from-graph'),
   graphIframe: document.getElementById('graph-iframe'),
+  calendarView: document.getElementById('calendar-view'),
 
   ytModal: document.getElementById('yt-player-modal'),
   ytModalTitle: document.getElementById('yt-modal-title'),
@@ -252,11 +262,17 @@ function parseHashRoute() {
   if (!rawHash || rawHash === 'home' || rawHash === 'subjects') {
     return { mode: 'home' };
   }
+  if (rawHash === 'calendar' || rawHash === 'schedule') {
+    return { mode: 'calendar', date: '' };
+  }
 
   const params = new URLSearchParams(rawHash);
   const viewParam = params.get('view');
   if (viewParam === 'home') {
     return { mode: 'home' };
+  }
+  if (viewParam === 'calendar' || rawHash.startsWith('calendar&')) {
+    return { mode: 'calendar', date: params.get('date') || '' };
   }
 
   const subjectParam = params.get('subject');
@@ -291,6 +307,9 @@ function parseHashRoute() {
 
 function buildHashString(route) {
   if (!route || route.mode === 'home') return '#home';
+  if (route.mode === 'calendar') {
+    return route.date ? `#view=calendar&date=${encodeURIComponent(route.date)}` : '#calendar';
+  }
   const params = new URLSearchParams();
   params.set('subject', route.subjectSlug);
   if (route.mode === 'graph') {
@@ -312,10 +331,14 @@ function syncHashUrl(route, { replace = false } = {}) {
   }
 }
 
+function syncNavActiveStates() {
+  el.btnSidebarHome?.classList.toggle('is-active', state.viewMode === 'home');
+  el.btnSidebarCalendar?.classList.toggle('is-active', state.viewMode === 'calendar');
+  el.btnOpenCalendar?.classList.toggle('is-active', state.viewMode === 'calendar');
+}
+
 function renderSidebarSubjects() {
-  if (el.btnSidebarHome) {
-    el.btnSidebarHome.classList.toggle('is-active', state.viewMode === 'home');
-  }
+  syncNavActiveStates();
   if (!el.subjectsNavList) return;
 
   const q = state.sidebarSubjectQuery.trim().toLowerCase();
@@ -331,7 +354,9 @@ function renderSidebarSubjects() {
 
   const frag = document.createDocumentFragment();
   for (const subj of filtered) {
-    const isActive = state.viewMode !== 'home' && state.currentSubjectSlug === subj.slug;
+    const isActive =
+      (state.viewMode === 'reader' || state.viewMode === 'graph') &&
+      state.currentSubjectSlug === subj.slug;
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = `subject-nav-item ${isActive ? 'is-active' : ''}`;
@@ -664,6 +689,7 @@ function openHomeView({ updateRoute = true, replaceRoute = false } = {}) {
   if (el.homeView) el.homeView.hidden = false;
   if (el.readerContainer) el.readerContainer.hidden = true;
   if (el.graphViewContainer) el.graphViewContainer.hidden = true;
+  if (el.calendarView) el.calendarView.hidden = true;
   if (el.progressFill) el.progressFill.style.width = '0%';
   if (el.readerMain) el.readerMain.scrollTop = 0;
 
@@ -793,6 +819,7 @@ async function openDocument(
 
   if (el.homeView) el.homeView.hidden = true;
   if (el.graphViewContainer) el.graphViewContainer.hidden = true;
+  if (el.calendarView) el.calendarView.hidden = true;
   if (el.readerContainer) el.readerContainer.hidden = false;
 
   setHeaderBrand({
@@ -960,6 +987,7 @@ function openSubjectGraph(
 
   if (el.homeView) el.homeView.hidden = true;
   if (el.readerContainer) el.readerContainer.hidden = true;
+  if (el.calendarView) el.calendarView.hidden = true;
   if (el.graphViewContainer) el.graphViewContainer.hidden = false;
   if (el.progressFill) el.progressFill.style.width = '0%';
 
@@ -997,6 +1025,62 @@ function openSubjectGraph(
       { mode: 'graph', subjectSlug: subject.slug },
       { replace: replaceRoute }
     );
+  }
+}
+
+async function openCalendarView({
+  date = '',
+  updateRoute = true,
+  replaceRoute = false,
+} = {}) {
+  if (activeFetchController) {
+    activeFetchController.abort();
+    activeFetchController = null;
+  }
+
+  state.viewMode = 'calendar';
+
+  if (el.homeView) el.homeView.hidden = true;
+  if (el.readerContainer) el.readerContainer.hidden = true;
+  if (el.graphViewContainer) el.graphViewContainer.hidden = true;
+  if (el.calendarView) el.calendarView.hidden = false;
+  if (el.progressFill) el.progressFill.style.width = '0%';
+  if (el.readerMain) el.readerMain.scrollTop = 0;
+
+  setHeaderBrand({
+    monogram: 'CAL',
+    course: 'STUDY PLANNER',
+    title: 'ตารางอ่านหนังสือ',
+  });
+  document.title = 'ตารางอ่านหนังสือ — High-Yield Summary';
+
+  if (el.tocDocBadge) el.tocDocBadge.textContent = 'CAL';
+  if (el.tocDocName) el.tocDocName.textContent = 'ตารางอ่านหนังสือ (ปฏิทิน)';
+  buildTocSidebar([]);
+  renderSidebarSubjects();
+  switchSidebarTab('subjects');
+
+  if (updateRoute) {
+    syncHashUrl({ mode: 'calendar', date }, { replace: replaceRoute });
+  }
+
+  try {
+    const calMod = await loadStudyCalendar();
+    if (state.viewMode !== 'calendar') return;
+    calMod.mountStudyCalendar(el.calendarView, {
+      subjects: state.subjects,
+      initialDate: date,
+      onOpenDocument: (slug, docId) =>
+        openDocument(slug, docId, '', { preferredTab: 'library' }),
+      onBackHome: () => openHomeView(),
+      onNotify: showToast,
+      onDateChange: (nextDate) =>
+        syncHashUrl({ mode: 'calendar', date: nextDate }, { replace: true }),
+    });
+  } catch (err) {
+    if (el.calendarView) {
+      el.calendarView.innerHTML = `<div class="doc-error-box"><p>ไม่สามารถเปิดหน้าตารางอ่านหนังสือได้ (${escapeHtml(err.message)})</p></div>`;
+    }
   }
 }
 
@@ -1239,6 +1323,13 @@ function bindEvents() {
   });
   el.btnBackToHub?.addEventListener('click', () => openHomeView());
 
+  el.btnOpenCalendar?.addEventListener('click', () => openCalendarView());
+  el.btnHomeOpenCalendar?.addEventListener('click', () => openCalendarView());
+  el.btnSidebarCalendar?.addEventListener('click', () => {
+    openCalendarView();
+    if (window.innerWidth <= 1024) setSidebarOpen(false);
+  });
+
   el.tabSubjects?.addEventListener('click', () => switchSidebarTab('subjects'));
   el.tabLibrary?.addEventListener('click', () => switchSidebarTab('library'));
   el.tabToc?.addEventListener('click', () => switchSidebarTab('toc'));
@@ -1356,7 +1447,9 @@ function bindEvents() {
 
 function applyRouteFromLocation({ replaceRoute = false } = {}) {
   const route = parseHashRoute();
-  if (route.mode === 'graph') {
+  if (route.mode === 'calendar') {
+    openCalendarView({ date: route.date, updateRoute: false });
+  } else if (route.mode === 'graph') {
     openSubjectGraph(route.subjectSlug, { updateRoute: false });
   } else if (route.mode === 'reader') {
     openDocument(route.subjectSlug, route.docId, route.headingId, {

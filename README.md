@@ -1,6 +1,6 @@
 # High-Yield Summary — Multi-Subject Study Atlas
 
-Modular Progressive Web App (PWA) reader and subject hub for organizing high-yield exam summaries (Markdown, lazy Interactive Flashcard Quiz, lazy KaTeX math, lazy Mermaid diagrams, WebP slide carousels, YouTube timestamp pop-out player, and Graphify Knowledge Graphs).
+Modular Progressive Web App (PWA) reader and subject hub for organizing high-yield exam summaries (Markdown, lazy Interactive Flashcard Quiz, Study Schedule Calendar planner, lazy KaTeX math, lazy Mermaid diagrams, WebP slide carousels, YouTube timestamp pop-out player, and Graphify Knowledge Graphs).
 
 Live site: https://focusultamo.github.io/microanatomy-final-guide/
 
@@ -19,10 +19,11 @@ public/subjects/
 
 ## Architecture & Performance Pipeline
 
+- **Study Schedule Calendar (`#calendar` + `src/studyCalendar.js`)**: Lazy-loaded interactive monthly planner allowing students to add, edit, mark completed, and delete study sessions (subject from platform or custom, date, topic/chapter deep link, and hours) persisted offline in `localStorage`.
 - **Interactive Flashcard Quiz (`flashcards.json` + `src/flashcardWidget.js`)**: Embedded ` ```flashcards ` fences at the bottom of chapters and dedicated subject quiz docs lazy-load `flashcardWidget.js` with 3D flip cards, Quiz MCQ mode, chapter/source/starred/unmastered filters, diagram lightbox preview, swipe/keyboard shortcuts, and `localStorage` mastery tracking.
 - **WebP Image Pipeline (`npm run optimize:images`)**: Resizes oversized diagrams (`>1600 px`), composites alpha onto white, converts PNG/JPG assets to WebP (`quality=85, method=6`), removes redundant raster copies, and rewrites `.md` image links to `.webp`.
-- **Lazy Code Splitting & WOFF2-Only KaTeX**: `markdownRenderer.js`, `flashcardWidget.js`, `katex`, and `mermaid` load dynamically on demand (keeping the entry JS bundle minimal). Build configuration strips legacy `.woff`/`.ttf` KaTeX font rules in favor of `.woff2` with `font-display: swap`.
-- **Runtime Caching & Responsiveness**: `main.js` and `markdownRenderer.js` use LRU caches (12 rendered documents, 80 Mermaid SVGs), `AbortController` fetch cancellation, pre-indexed search haystacks, debounced filtering, and `sw.js` (`highyield-hub-v7`) with bounded media cache trimming (`120` items max).
+- **Lazy Code Splitting & WOFF2-Only KaTeX**: `markdownRenderer.js`, `flashcardWidget.js`, `studyCalendar.js`, `katex`, and `mermaid` load dynamically on demand (keeping the entry JS bundle minimal). Build configuration strips legacy `.woff`/`.ttf` KaTeX font rules in favor of `.woff2` with `font-display: swap`.
+- **Runtime Caching & Responsiveness**: `main.js` and `markdownRenderer.js` use LRU caches (12 rendered documents, 80 Mermaid SVGs), `AbortController` fetch cancellation, pre-indexed search haystacks, debounced filtering, and `sw.js` (`highyield-hub-v8`) with bounded media cache trimming (`120` items max).
 
 ## Managing Subjects
 
