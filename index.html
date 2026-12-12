@@ -65,6 +65,20 @@
 
         <div class="header-actions">
           <button
+            id="btn-open-calendar"
+            class="action-pill"
+            type="button"
+            aria-label="Open study schedule calendar"
+            title="ตารางอ่านหนังสือ — วางแผนวิชา หัวข้อ และชั่วโมงอ่านรายวัน"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <path d="M16 2v4M8 2v4M3 10h18" />
+            </svg>
+            <span class="action-label">ตารางอ่าน</span>
+          </button>
+
+          <button
             id="btn-open-search"
             class="action-pill"
             type="button"
@@ -139,6 +153,10 @@
                 <span class="sidebar-home-icon">⌂</span>
                 <span>หน้าหลัก — ศูนย์รวมทุกวิชา</span>
               </button>
+              <button id="btn-sidebar-calendar" class="sidebar-home-btn" type="button">
+                <span class="sidebar-home-icon">📅</span>
+                <span>ตารางอ่านหนังสือ (ปฏิทิน)</span>
+              </button>
             </div>
             <div class="library-filter-wrap">
               <input
@@ -184,11 +202,18 @@
           <!-- View 1: Multi-Subject Platform Home Hub -->
           <section id="home-view" class="home-view">
             <header class="home-hero">
-              <div class="home-hero-eyebrow">HIGH-YIELD STUDY ATLAS PLATFORM</div>
-              <h1 class="home-title">High-Yield Summary</h1>
-              <p id="home-subtitle" class="home-subtitle">
-                ศูนย์รวมสรุปเตรียมสอบเชิงลึกทุกวิชา — แยกจัดเก็บเป็นหมวดหมู่รายวิชา อ่านสบายตาบน iPad พร้อมตาราง, สมการ KaTeX, แผนภาพ Mermaid, สไลด์จริง และ Knowledge Graph
-              </p>
+              <div class="home-hero-top">
+                <div>
+                  <div class="home-hero-eyebrow">HIGH-YIELD STUDY ATLAS PLATFORM</div>
+                  <h1 class="home-title">High-Yield Summary</h1>
+                  <p id="home-subtitle" class="home-subtitle">
+                    ศูนย์รวมสรุปเตรียมสอบเชิงลึกทุกวิชา — แยกจัดเก็บเป็นหมวดหมู่รายวิชา อ่านสบายตาบน iPad พร้อมตาราง, สมการ KaTeX, แผนภาพ Mermaid, สไลด์จริง และ Knowledge Graph
+                  </p>
+                </div>
+                <button id="btn-home-open-calendar" class="btn-secondary home-calendar-cta" type="button">
+                  📅 ตารางอ่านหนังสือ (ปฏิทิน)
+                </button>
+              </div>
               <div id="home-stats-bar" class="home-stats-bar"></div>
             </header>
 
@@ -275,6 +300,9 @@
               loading="lazy"
             ></iframe>
           </div>
+
+          <!-- View 4: Study Schedule Calendar Planner -->
+          <section id="calendar-view" class="calendar-view" aria-label="Study Schedule Calendar" hidden></section>
         </main>
       </div>
 
