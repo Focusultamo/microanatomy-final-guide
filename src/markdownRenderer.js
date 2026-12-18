@@ -564,11 +564,15 @@ export async function hydrateRenderedArticle(container, theme, callbacks = {}) {
   }
 
   // 8. Lazy-load Interactive Flashcard Quiz decks
-  if (container.querySelector('.flashcard-deck-slot') && callbacks.flashcardsPath) {
+  if (
+    container.querySelector('.flashcard-deck-slot') &&
+    (callbacks.flashcardsPath || callbacks.localFlashcardsData)
+  ) {
     const { mountFlashcardDecks } = await import('./flashcardWidget.js');
     await mountFlashcardDecks(container, {
       subjectSlug: callbacks.subjectSlug,
       flashcardsPath: callbacks.flashcardsPath,
+      localFlashcardsData: callbacks.localFlashcardsData || null,
       onZoomImage: callbacks.onZoomImage,
       onNotify: callbacks.onNotify,
     });

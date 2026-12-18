@@ -24,6 +24,44 @@ async function loadFlashcardDeckData(flashcardsPath) {
   return promise;
 }
 
+async function loadCombinedDeckData(flashcardsPath, localFlashcardsData) {
+  let staticDeck = null;
+  if (flashcardsPath) {
+    try {
+      staticDeck = await loadFlashcardDeckData(flashcardsPath);
+    } catch (err) {
+      if (!localFlashcardsData) throw err;
+    }
+  }
+
+  if (!localFlashcardsData) return staticDeck;
+  if (!staticDeck) return localFlashcardsData;
+
+  const chMap = new Map();
+  for (const ch of staticDeck.chapters || []) {
+    if (ch?.id) chMap.set(ch.id, ch);
+  }
+  for (const ch of localFlashcardsData.chapters || []) {
+    if (ch?.id) chMap.set(ch.id, ch);
+  }
+
+  const cardMap = new Map();
+  for (const card of staticDeck.cards || []) {
+    if (card?.id) cardMap.set(card.id, card);
+  }
+  for (const card of localFlashcardsData.cards || []) {
+    if (card?.id) cardMap.set(card.id, card);
+  }
+
+  return {
+    subjectSlug: staticDeck.subjectSlug || localFlashcardsData.subjectSlug,
+    title: staticDeck.title || localFlashcardsData.title,
+    subtitle: staticDeck.subtitle || localFlashcardsData.subtitle,
+    chapters: Array.from(chMap.values()),
+    cards: Array.from(cardMap.values()),
+  };
+}
+
 function readDeckProgress(subjectSlug) {
   try {
     const raw = localStorage.getItem(`${STORAGE_PREFIX}${subjectSlug}`);
@@ -673,10 +711,10 @@ function renderSingleFlashcardDeck(slotEl, deckData, cfg, options) {
 
 export async function mountFlashcardDecks(container, options = {}) {
   const slots = Array.from(container.querySelectorAll('.flashcard-deck-slot'));
-  if (!slots.length || !options.flashcardsPath) return;
+  if (!slots.length || (!options.flashcardsPath && !options.localFlashcardsData)) return;
 
   try {
-    const deckData = await loadFlashcardDeckData(options.flashcardsPath);
+    const deckData = await loadCombinedDeckData(options.flashcardsPath, options.localFlashcardsData);
     for (const slotEl of slots) {
       let cfg = {};
       try {

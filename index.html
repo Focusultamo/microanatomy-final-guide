@@ -65,6 +65,20 @@
 
         <div class="header-actions">
           <button
+            id="btn-open-studio"
+            class="action-pill action-pill-studio"
+            type="button"
+            aria-label="Open AI Summary Studio"
+            title="สร้างสรุป High-Yield ด้วย AI จากไฟล์ PDF / สไลด์"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3l1.9 5.5L19.5 10l-5.6 1.5L12 17l-1.9-5.5L4.5 10l5.6-1.5Z" />
+              <path d="M19 3v4M21 5h-4M5 17v4M7 19H3" />
+            </svg>
+            <span class="action-label">สร้างสรุป AI</span>
+          </button>
+
+          <button
             id="btn-open-calendar"
             class="action-pill"
             type="button"
@@ -157,6 +171,10 @@
                 <span class="sidebar-home-icon">📅</span>
                 <span>ตารางอ่านหนังสือ (ปฏิทิน)</span>
               </button>
+              <button id="btn-sidebar-studio" class="sidebar-home-btn" type="button">
+                <span class="sidebar-home-icon">✨</span>
+                <span>สร้างสรุปด้วย AI (Studio)</span>
+              </button>
             </div>
             <div class="library-filter-wrap">
               <input
@@ -210,9 +228,14 @@
                     ศูนย์รวมสรุปเตรียมสอบเชิงลึกทุกวิชา — แยกจัดเก็บเป็นหมวดหมู่รายวิชา อ่านสบายตาบน iPad พร้อมตาราง, สมการ KaTeX, แผนภาพ Mermaid, สไลด์จริง และ Knowledge Graph
                   </p>
                 </div>
-                <button id="btn-home-open-calendar" class="btn-secondary home-calendar-cta" type="button">
-                  📅 ตารางอ่านหนังสือ (ปฏิทิน)
-                </button>
+                <div class="home-hero-actions">
+                  <button id="btn-home-open-studio" class="btn-primary home-studio-cta" type="button">
+                    ✨ สร้างสรุปด้วย AI
+                  </button>
+                  <button id="btn-home-open-calendar" class="btn-secondary home-calendar-cta" type="button">
+                    📅 ตารางอ่านหนังสือ (ปฏิทิน)
+                  </button>
+                </div>
               </div>
               <div id="home-stats-bar" class="home-stats-bar"></div>
             </header>
@@ -237,18 +260,18 @@
             <div id="subject-grid" class="subject-grid"></div>
 
             <details class="hub-manage-guide">
-              <summary>วิธีเพิ่ม / ลบรายวิชาในอนาคต (Modular Subject System)</summary>
+              <summary>วิธีเพิ่ม / ลบรายวิชา และสร้างสรุปใหม่ผ่าน AI Studio (Hybrid System)</summary>
               <div class="hub-manage-body">
                 <p>
-                  ทุกรายวิชาถูกจัดเก็บแยกโฟลเดอร์ไว้ใน <code>public/subjects/&lt;slug&gt;/</code> โดยอัตโนมัติ (เช่น <code>public/subjects/dtan202-essential-gross/</code>):
+                  คุณสามารถเพิ่มบทสรุปหรือวิชาใหม่ได้ทันทีในเว็บผ่านปุ่ม <strong>"✨ สร้างสรุปด้วย AI"</strong> (อัปโหลด PDF / รูปสไลด์ / โน้ต → สรุปเป็น High-Yield + Flashcard → บันทึกลงเครื่องอ่านทันที และกด <strong>Publish ขึ้น GitHub</strong> เพื่อ Auto-Deploy ให้ทุกเครื่องเห็นตรงกัน):
                 </p>
                 <ul>
-                  <li><strong>วิธีที่ง่ายที่สุด (สั่งผ่าน AI):</strong> พิมพ์สั่งในแชทได้เลย เช่น <em>"สรุปวิชา Pharmacology แล้วเพิ่มเข้าเว็บ High-Yield Summary"</em> หรือ <em>"ลบวิชา ... ออกจากเว็บ"</em></li>
-                  <li><strong>วิธีรันผ่านคำสั่ง CLI:</strong><br />
+                  <li><strong>วิธีที่ 1 (กดสั่งในเว็บโดยตรง):</strong> เปิด <code>#studio</code> ใส่ Gemini API Key ของคุณเพื่อสร้างสรุปและแก้ไขสด แล้วบันทึกลง IndexedDB หรือ Publish ขึ้น <code>main</code> เพื่อ Trigger GitHub Actions Build</li>
+                  <li><strong>วิธีที่ 2 (สั่งผ่าน AI Chat / CLI):</strong> ทุกรายวิชาถูกจัดเก็บแยกโฟลเดอร์ไว้ใน <code>public/subjects/&lt;slug&gt;/</code> โดยใช้คำสั่ง:<br />
                     <code>npm run subject:add -- --slug pharma --code "DTPH201" --title "Pharmacology Final" --from "/path/to/notes"</code><br />
                     <code>npm run subject:remove -- pharma</code>
                   </li>
-                  <li>ระบบจะสแกนไฟล์ <code>.md</code> และรูปภาพในโฟลเดอร์วิชานั้น สร้าง <code>public/subjects/registry.json</code> และขึ้นเป็นการ์ด + เมนูบนหน้าเว็บให้อัตโนมัติทันที</li>
+                  <li>ระบบจะสแกนไฟล์ <code>.md</code> และ <code>flashcards.json</code> สร้าง <code>public/subjects/registry.json</code> ให้อัตโนมัติ</li>
                 </ul>
               </div>
             </details>
@@ -264,6 +287,9 @@
                 <span id="reader-subject-code" class="crumb-code">DTAN202</span>
                 <span id="reader-subject-name" class="crumb-title">Essential Gross Anatomy (Midterm)</span>
               </div>
+              <button id="btn-edit-local-doc" class="subject-studio-btn" type="button" hidden>
+                แก้ไข / Publish
+              </button>
               <button id="btn-open-subject-quiz" class="subject-quiz-btn" type="button" hidden>
                 Flashcard Quiz
               </button>
@@ -303,6 +329,9 @@
 
           <!-- View 4: Study Schedule Calendar Planner -->
           <section id="calendar-view" class="calendar-view" aria-label="Study Schedule Calendar" hidden></section>
+
+          <!-- View 5: Hybrid AI High-Yield Summary Studio -->
+          <section id="studio-view" class="studio-view" aria-label="AI High-Yield Summary Studio" hidden></section>
         </main>
       </div>
 
