@@ -6,6 +6,7 @@ import {
   debounce,
   createLruMap,
 } from './utils.js';
+import { loadLocalStudioData, mergeRegistryWithLocal } from './localSubjectsStore.js';
 
 const STORAGE_THEME = 'highyield_theme';
 const STORAGE_FONT = 'highyield_font_size';
@@ -24,16 +25,23 @@ function loadStudyCalendar() {
   return calendarPromise;
 }
 
+let studioPromise = null;
+function loadAiStudio() {
+  studioPromise ??= import('./aiStudio.js');
+  return studioPromise;
+}
+
 const docCache = createLruMap(12);
 let activeFetchController = null;
 let toastTimer = null;
 
 const state = {
+  staticRegistry: null,
   registry: null,
   subjects: [],
   subjectBySlug: new Map(),
   graphIndexPromises: new Map(),
-  viewMode: 'home', // 'home' | 'reader' | 'graph' | 'calendar'
+  viewMode: 'home', // 'home' | 'reader' | 'graph' | 'calendar' | 'studio'
   currentSubjectSlug: '',
   currentDocId: '',
   activeTermFilter: 'ALL',
@@ -56,6 +64,7 @@ const el = {
   sidebarBackdrop: document.getElementById('sidebar-backdrop'),
   btnHomeHub: document.getElementById('btn-home-hub'),
   activeDocTitle: document.getElementById('active-doc-title'),
+  btnOpenStudio: document.getElementById('btn-open-studio'),
   btnOpenCalendar: document.getElementById('btn-open-calendar'),
   btnOpenSearch: document.getElementById('btn-open-search'),
   btnFontDec: document.getElementById('btn-font-dec'),
@@ -72,6 +81,7 @@ const el = {
 
   btnSidebarHome: document.getElementById('btn-sidebar-home'),
   btnSidebarCalendar: document.getElementById('btn-sidebar-calendar'),
+  btnSidebarStudio: document.getElementById('btn-sidebar-studio'),
   subjectSidebarFilter: document.getElementById('subject-sidebar-filter'),
   subjectsNavList: document.getElementById('subjects-nav-list'),
   subjectPanelBadge: document.getElementById('subject-panel-badge'),
@@ -84,6 +94,7 @@ const el = {
 
   readerMain: document.getElementById('reader-main'),
   homeView: document.getElementById('home-view'),
+  btnHomeOpenStudio: document.getElementById('btn-home-open-studio'),
   btnHomeOpenCalendar: document.getElementById('btn-home-open-calendar'),
   homeSubtitle: document.getElementById('home-subtitle'),
   homeStatsBar: document.getElementById('home-stats-bar'),
@@ -95,6 +106,7 @@ const el = {
   btnBackToHub: document.getElementById('btn-back-to-hub'),
   readerSubjectCode: document.getElementById('reader-subject-code'),
   readerSubjectName: document.getElementById('reader-subject-name'),
+  btnEditLocalDoc: document.getElementById('btn-edit-local-doc'),
   btnOpenSubjectQuiz: document.getElementById('btn-open-subject-quiz'),
   btnOpenSubjectGraph: document.getElementById('btn-open-subject-graph'),
   docLoading: document.getElementById('doc-loading'),
@@ -108,6 +120,7 @@ const el = {
   btnBackFromGraph: document.getElementById('btn-back-from-graph'),
   graphIframe: document.getElementById('graph-iframe'),
   calendarView: document.getElementById('calendar-view'),
+  studioView: document.getElementById('studio-view'),
 
   ytModal: document.getElementById('yt-player-modal'),
   ytModalTitle: document.getElementById('yt-modal-title'),
@@ -172,9 +185,15 @@ function applyTheme(nextTheme, rerender = true) {
   if (el.metaTheme) {
     el.metaTheme.setAttribute('content', nextTheme === 'dark' ? '#161a1e' : '#0F5C6E');
   }
-  if (rerender && state.viewMode === 'reader' && el.markdownContent?.querySelector('.mermaid-card')) {
+  const mermaidTarget =
+    state.viewMode === 'reader'
+      ? el.markdownContent
+      : state.viewMode === 'studio'
+        ? el.studioView
+        : null;
+  if (rerender && mermaidTarget?.querySelector('.mermaid-card')) {
     loadRenderer()
-      .then((mod) => mod.renderMermaidCards(el.markdownContent, nextTheme))
+      .then((mod) => mod.renderMermaidCards(mermaidTarget, nextTheme))
       .catch(() => {});
   }
 }
@@ -245,6 +264,27 @@ function preindexRegistry(registry) {
   return subjects;
 }
 
+async function reloadMergedSubjects({ refreshViews = false } = {}) {
+  const localData = await loadLocalStudioData();
+  const merged = mergeRegistryWithLocal(state.staticRegistry, localData);
+  docCache.clear();
+  state.registry = merged;
+  state.subjects = preindexRegistry(merged);
+  state.subjectBySlug = new Map(state.subjects.map((s) => [s.slug, s]));
+  if (state.subjects.length && !state.subjectBySlug.has(state.currentSubjectSlug)) {
+    state.currentSubjectSlug = state.subjects[0].slug;
+  }
+
+  renderSidebarSubjects();
+  buildLibrarySidebar();
+  if (refreshViews || state.viewMode === 'home') {
+    renderHomeStatsBar();
+    renderHomeTermChips();
+    renderHomeGrid();
+  }
+  return state.subjects;
+}
+
 function findSubjectAndDocForLegacyDoc(docId) {
   for (const subj of state.subjects) {
     const found = (subj.docs || []).find((d) => d.id === docId);
@@ -265,6 +305,9 @@ function parseHashRoute() {
   if (rawHash === 'calendar' || rawHash === 'schedule') {
     return { mode: 'calendar', date: '' };
   }
+  if (rawHash === 'studio' || rawHash === 'ai-studio') {
+    return { mode: 'studio', subjectSlug: '', docId: '' };
+  }
 
   const params = new URLSearchParams(rawHash);
   const viewParam = params.get('view');
@@ -273,6 +316,13 @@ function parseHashRoute() {
   }
   if (viewParam === 'calendar' || rawHash.startsWith('calendar&')) {
     return { mode: 'calendar', date: params.get('date') || '' };
+  }
+  if (viewParam === 'studio' || rawHash.startsWith('studio&')) {
+    return {
+      mode: 'studio',
+      subjectSlug: params.get('subject') || '',
+      docId: params.get('doc') || '',
+    };
   }
 
   const subjectParam = params.get('subject');
@@ -310,6 +360,16 @@ function buildHashString(route) {
   if (route.mode === 'calendar') {
     return route.date ? `#view=calendar&date=${encodeURIComponent(route.date)}` : '#calendar';
   }
+  if (route.mode === 'studio') {
+    if (route.subjectSlug || route.docId) {
+      const sp = new URLSearchParams();
+      sp.set('view', 'studio');
+      if (route.subjectSlug) sp.set('subject', route.subjectSlug);
+      if (route.docId) sp.set('doc', route.docId);
+      return `#${sp.toString()}`;
+    }
+    return '#studio';
+  }
   const params = new URLSearchParams();
   params.set('subject', route.subjectSlug);
   if (route.mode === 'graph') {
@@ -335,6 +395,8 @@ function syncNavActiveStates() {
   el.btnSidebarHome?.classList.toggle('is-active', state.viewMode === 'home');
   el.btnSidebarCalendar?.classList.toggle('is-active', state.viewMode === 'calendar');
   el.btnOpenCalendar?.classList.toggle('is-active', state.viewMode === 'calendar');
+  el.btnSidebarStudio?.classList.toggle('is-active', state.viewMode === 'studio');
+  el.btnOpenStudio?.classList.toggle('is-active', state.viewMode === 'studio');
 }
 
 function renderSidebarSubjects() {
@@ -446,7 +508,9 @@ function buildLibrarySidebar() {
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = `library-item ${isActive ? 'is-active' : ''}`;
-      btn.innerHTML = `<span class="library-badge">${escapeHtml(doc.badge || 'DOC')}</span><span>${escapeHtml(doc.shortTitle || doc.title)}</span>`;
+      btn.innerHTML = `<span class="library-badge">${escapeHtml(doc.badge || 'DOC')}</span><span>${escapeHtml(doc.shortTitle || doc.title)}</span>${
+        doc.isLocal ? '<span class="local-badge-pill">AI</span>' : ''
+      }`;
       btn.addEventListener('click', () => {
         if (doc.id === 'graph-viewer') {
           openSubjectGraph(subject.slug);
@@ -560,6 +624,9 @@ function renderHomeStatsBar() {
 function renderHomeTermChips() {
   if (!el.homeTermChips) return;
   const labels = Array.from(new Set(state.subjects.map((s) => s._termLabel)));
+  if (state.activeTermFilter !== 'ALL' && !labels.includes(state.activeTermFilter)) {
+    state.activeTermFilter = 'ALL';
+  }
   const options = [{ value: 'ALL', label: 'ทั้งหมด' }].concat(
     labels.map((label) => ({ value: label, label }))
   );
@@ -629,6 +696,7 @@ function renderHomeGrid() {
         <div class="subject-meta-tags">
           <span class="subject-code-tag">${escapeHtml(subj.code || subj.slug)}</span>
           <span class="subject-term-tag">${escapeHtml(subj._termLabel)}</span>
+          ${subj.isLocalSubject || subj.hasLocalDrafts ? '<span class="local-badge-pill">AI Local</span>' : ''}
         </div>
       </div>
       <h2 class="subject-title">${escapeHtml(subj.title)}</h2>
@@ -690,6 +758,7 @@ function openHomeView({ updateRoute = true, replaceRoute = false } = {}) {
   if (el.readerContainer) el.readerContainer.hidden = true;
   if (el.graphViewContainer) el.graphViewContainer.hidden = true;
   if (el.calendarView) el.calendarView.hidden = true;
+  if (el.studioView) el.studioView.hidden = true;
   if (el.progressFill) el.progressFill.style.width = '0%';
   if (el.readerMain) el.readerMain.scrollTop = 0;
 
@@ -820,6 +889,7 @@ async function openDocument(
   if (el.homeView) el.homeView.hidden = true;
   if (el.graphViewContainer) el.graphViewContainer.hidden = true;
   if (el.calendarView) el.calendarView.hidden = true;
+  if (el.studioView) el.studioView.hidden = true;
   if (el.readerContainer) el.readerContainer.hidden = false;
 
   setHeaderBrand({
@@ -831,6 +901,13 @@ async function openDocument(
 
   if (el.readerSubjectCode) el.readerSubjectCode.textContent = subject.code || subject.slug;
   if (el.readerSubjectName) el.readerSubjectName.textContent = subject.title;
+  if (el.btnEditLocalDoc) {
+    const isLocalDoc = Boolean(doc.isLocal);
+    el.btnEditLocalDoc.hidden = !isLocalDoc;
+    el.btnEditLocalDoc.onclick = isLocalDoc
+      ? () => openStudioView({ subjectSlug: subject.slug, docId: doc.id })
+      : null;
+  }
   if (el.btnOpenSubjectQuiz) {
     const showQuizBtn = Boolean(
       subject.hasFlashcards && subject.flashcardDocId && doc.id !== subject.flashcardDocId
@@ -884,9 +961,14 @@ async function openDocument(
     let html = cachedHtml;
 
     if (!html) {
-      const res = await fetch(resolvePublicPath(doc.path), { signal: controller.signal });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const rawMd = await res.text();
+      let rawMd = '';
+      if (doc.isLocal && typeof doc.localMarkdown === 'string') {
+        rawMd = doc.localMarkdown;
+      } else {
+        const res = await fetch(resolvePublicPath(doc.path), { signal: controller.signal });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        rawMd = await res.text();
+      }
 
       if (
         controller.signal.aborted ||
@@ -921,6 +1003,7 @@ async function openDocument(
     await renderer.hydrateRenderedArticle(el.markdownContent, state.theme, {
       subjectSlug: subject.slug,
       flashcardsPath: subject.flashcardsPath ? resolvePublicPath(subject.flashcardsPath) : '',
+      localFlashcardsData: subject.localFlashcardsData || null,
       youtubeTitles: subject.youtubeTitles || {},
       subjectTitle: subject.title,
       onTocReady: (tocItems) => {
@@ -988,6 +1071,7 @@ function openSubjectGraph(
   if (el.homeView) el.homeView.hidden = true;
   if (el.readerContainer) el.readerContainer.hidden = true;
   if (el.calendarView) el.calendarView.hidden = true;
+  if (el.studioView) el.studioView.hidden = true;
   if (el.graphViewContainer) el.graphViewContainer.hidden = false;
   if (el.progressFill) el.progressFill.style.width = '0%';
 
@@ -1043,6 +1127,7 @@ async function openCalendarView({
   if (el.homeView) el.homeView.hidden = true;
   if (el.readerContainer) el.readerContainer.hidden = true;
   if (el.graphViewContainer) el.graphViewContainer.hidden = true;
+  if (el.studioView) el.studioView.hidden = true;
   if (el.calendarView) el.calendarView.hidden = false;
   if (el.progressFill) el.progressFill.style.width = '0%';
   if (el.readerMain) el.readerMain.scrollTop = 0;
@@ -1080,6 +1165,67 @@ async function openCalendarView({
   } catch (err) {
     if (el.calendarView) {
       el.calendarView.innerHTML = `<div class="doc-error-box"><p>ไม่สามารถเปิดหน้าตารางอ่านหนังสือได้ (${escapeHtml(err.message)})</p></div>`;
+    }
+  }
+}
+
+async function openStudioView({
+  subjectSlug = '',
+  docId = '',
+  updateRoute = true,
+  replaceRoute = false,
+} = {}) {
+  if (activeFetchController) {
+    activeFetchController.abort();
+    activeFetchController = null;
+  }
+
+  state.viewMode = 'studio';
+
+  if (el.homeView) el.homeView.hidden = true;
+  if (el.readerContainer) el.readerContainer.hidden = true;
+  if (el.graphViewContainer) el.graphViewContainer.hidden = true;
+  if (el.calendarView) el.calendarView.hidden = true;
+  if (el.studioView) el.studioView.hidden = false;
+  if (el.progressFill) el.progressFill.style.width = '0%';
+  if (el.readerMain) el.readerMain.scrollTop = 0;
+
+  setHeaderBrand({
+    monogram: 'AI',
+    course: 'SUMMARY STUDIO',
+    title: 'สร้างสรุปด้วย AI',
+  });
+  document.title = 'AI High-Yield Summary Studio — High-Yield Summary';
+
+  if (el.tocDocBadge) el.tocDocBadge.textContent = 'AI';
+  if (el.tocDocName) el.tocDocName.textContent = 'AI High-Yield Summary Studio';
+  buildTocSidebar([]);
+  renderSidebarSubjects();
+  switchSidebarTab('subjects');
+
+  if (updateRoute) {
+    syncHashUrl({ mode: 'studio', subjectSlug, docId }, { replace: replaceRoute });
+  }
+
+  try {
+    const studioMod = await loadAiStudio();
+    if (state.viewMode !== 'studio') return;
+    await studioMod.mountAiStudio(el.studioView, {
+      subjects: state.subjects,
+      initialSubjectSlug: subjectSlug,
+      initialDocId: docId,
+      theme: state.theme,
+      onLibraryChanged: () => reloadMergedSubjects({ refreshViews: false }),
+      onOpenDocument: (slug, targetDocId) =>
+        openDocument(slug, targetDocId, '', { preferredTab: 'library' }),
+      onBackHome: () => openHomeView(),
+      onNotify: showToast,
+      onZoomImage: openImageLightbox,
+      onZoomSvg: openSvgLightbox,
+    });
+  } catch (err) {
+    if (el.studioView) {
+      el.studioView.innerHTML = `<div class="doc-error-box"><p>ไม่สามารถเปิดหน้า AI Summary Studio ได้ (${escapeHtml(err.message)})</p></div>`;
     }
   }
 }
@@ -1323,6 +1469,13 @@ function bindEvents() {
   });
   el.btnBackToHub?.addEventListener('click', () => openHomeView());
 
+  el.btnOpenStudio?.addEventListener('click', () => openStudioView());
+  el.btnHomeOpenStudio?.addEventListener('click', () => openStudioView());
+  el.btnSidebarStudio?.addEventListener('click', () => {
+    openStudioView();
+    if (window.innerWidth <= 1024) setSidebarOpen(false);
+  });
+
   el.btnOpenCalendar?.addEventListener('click', () => openCalendarView());
   el.btnHomeOpenCalendar?.addEventListener('click', () => openCalendarView());
   el.btnSidebarCalendar?.addEventListener('click', () => {
@@ -1440,14 +1593,20 @@ function bindEvents() {
   );
 
   window.addEventListener('hashchange', () => {
-    if (!state.subjects.length) return;
+    if (!state.registry && !state.subjects.length) return;
     applyRouteFromLocation({ replaceRoute: true });
   });
 }
 
 function applyRouteFromLocation({ replaceRoute = false } = {}) {
   const route = parseHashRoute();
-  if (route.mode === 'calendar') {
+  if (route.mode === 'studio') {
+    openStudioView({
+      subjectSlug: route.subjectSlug,
+      docId: route.docId,
+      updateRoute: false,
+    });
+  } else if (route.mode === 'calendar') {
     openCalendarView({ date: route.date, updateRoute: false });
   } else if (route.mode === 'graph') {
     openSubjectGraph(route.subjectSlug, { updateRoute: false });
@@ -1484,12 +1643,8 @@ async function init() {
     const res = await fetch('./subjects/registry.json');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const registry = await res.json();
-    state.registry = registry;
-    state.subjects = preindexRegistry(registry);
-    state.subjectBySlug = new Map(state.subjects.map((s) => [s.slug, s]));
-    if (state.subjects.length) {
-      state.currentSubjectSlug = state.subjects[0].slug;
-    }
+    state.staticRegistry = registry;
+    await reloadMergedSubjects();
 
     applyRouteFromLocation({ replaceRoute: true });
 

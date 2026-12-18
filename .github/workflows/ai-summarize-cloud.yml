@@ -1,0 +1,124 @@
+name: Cloud AI High-Yield Summarizer
+
+on:
+  workflow_dispatch:
+    inputs:
+      subject_slug:
+        description: Subject folder slug (leave blank to derive from code & title)
+        required: false
+        default: ''
+      subject_code:
+        description: Course code (e.g. DTPH201)
+        required: true
+        default: 'COURSE'
+      subject_title:
+        description: Subject title (e.g. Dental Pharmacology)
+        required: true
+        default: 'High-Yield Subject'
+      chapter_title:
+        description: Chapter / Lecture title
+        required: true
+        default: 'High-Yield Lecture Summary'
+      chapter_group:
+        description: Sidebar group name
+        required: false
+        default: 'AI High-Yield Summaries'
+      depth:
+        description: Summary detail depth
+        required: true
+        type: choice
+        default: standard
+        options:
+          - standard
+          - deep
+          - quick
+      flashcard_count:
+        description: Number of interactive flashcards to append
+        required: true
+        type: choice
+        default: '12'
+        options:
+          - '0'
+          - '8'
+          - '12'
+          - '16'
+          - '20'
+      model:
+        description: Gemini model ID
+        required: false
+        default: 'gemini-2.5-flash'
+      source_text:
+        description: Lecture notes, transcript, or past-paper text
+        required: true
+      extra_instructions:
+        description: Extra exam focus instructions (optional)
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  summarize-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check GEMINI_API_KEY secret
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "Error: GEMINI_API_KEY repository secret is not configured." >&2
+            exit 1
+          fi
+
+      - name: Checkout main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate High-Yield summary and flashcards
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          INPUT_SUBJECT_SLUG: ${{ inputs.subject_slug }}
+          INPUT_SUBJECT_CODE: ${{ inputs.subject_code }}
+          INPUT_SUBJECT_TITLE: ${{ inputs.subject_title }}
+          INPUT_CHAPTER_TITLE: ${{ inputs.chapter_title }}
+          INPUT_CHAPTER_GROUP: ${{ inputs.chapter_group }}
+          INPUT_DEPTH: ${{ inputs.depth }}
+          INPUT_FLASHCARD_COUNT: ${{ inputs.flashcard_count }}
+          INPUT_MODEL: ${{ inputs.model }}
+          INPUT_SOURCE_TEXT: ${{ inputs.source_text }}
+          INPUT_EXTRA_INSTRUCTIONS: ${{ inputs.extra_instructions }}
+        run: node scripts/generate-summary-ci.mjs
+
+      - name: Commit and push updated subject files to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/subjects
+          if ! git diff --cached --quiet; then
+            git commit -m "Cloud AI Summary: ${{ inputs.subject_code }} - ${{ inputs.chapter_title }}"
+            git push origin HEAD:main
+          fi
+
+      - name: Build production bundle and deploy to gh-pages
+        run: |
+          npm run build
+          touch dist/.nojekyll
+          cd dist
+          git init -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Deploy Cloud AI Summary: ${{ inputs.subject_code }}"
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git push --force origin gh-pages
