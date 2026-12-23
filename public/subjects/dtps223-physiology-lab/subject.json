@@ -1,0 +1,68 @@
+{
+  "slug": "dtps223-physiology-lab",
+  "code": "DTPS223",
+  "monogram": "PL",
+  "title": "Physiology Laboratory",
+  "subtitle": "Osmosis, Nerve (EPT & von Frey), Skeletal/Smooth/Cardiac Muscle, Blood Typing/Hct/Protein, BP, EKG, LDF Microcirculation, Spirometry, Clotting & Urinalysis",
+  "description": "สรุปเข้มปฏิบัติการ DTPS223 / DTIP223 Physiology Laboratory for Dental Students (ปี 2 เทอม 2) อ้างอิงครบทั้ง 13 ไฟล์ใน Drive (12 แล็บ/รายงาน + Quiz_Lab_Physio) ครอบคลุม Osmosis, Nerve/EPT/Aesthesiometer II/Articaine, Frog Skeletal Muscle, Rabbit Gut Smooth Muscle, Turtle Cardiac Muscle, Blood Typing/Hematocrit/Plasma Protein, Blood Pressure, EKG Demo, Laser Doppler Flowmetry, Spirometry, Blood Clotting (Tourniquet/PT/aPTT), Urinalysis และแนวควิซ DTMU57",
+  "year": "Year 2",
+  "term": "Term 2 (Midterm)",
+  "accentHue": 245,
+  "defaultDoc": "master-guide",
+  "tags": [
+    "DTPS223",
+    "DTIP223",
+    "Physiology Lab",
+    "Osmosis",
+    "EPT",
+    "von Frey",
+    "Skeletal Muscle",
+    "Smooth Muscle",
+    "Cardiac Muscle",
+    "Blood Typing",
+    "Hematocrit",
+    "Blood Pressure",
+    "EKG",
+    "Laser Doppler Flowmetry",
+    "Spirometry",
+    "Blood Clotting",
+    "PT",
+    "aPTT",
+    "Urinalysis",
+    "DTMU57"
+  ],
+  "groupOrder": [
+    "Core Overview",
+    "High-Yield Lectures"
+  ],
+  "folderGroups": {
+    "chapters": "High-Yield Lectures"
+  },
+  "docOverrides": {
+    "master-guide.md": {
+      "id": "master-guide",
+      "shortTitle": "Master Guide (พิมพ์เขียวแล็บ & ตารางสรุปรวม)",
+      "group": "Core Overview",
+      "badge": "MAIN",
+      "order": 1
+    },
+    "chapters/01_Osmosis_Nerve_and_Muscle_Labs.md": {
+      "id": "ch01_Osmosis_Nerve_Muscle",
+      "shortTitle": "Osmosis, Nerve (EPT/von Frey) & Muscle Labs",
+      "badge": "01",
+      "order": 1
+    },
+    "chapters/02_Cardiovascular_Blood_Respiratory_and_Renal_Labs.md": {
+      "id": "ch02_CV_Blood_Resp_Renal",
+      "shortTitle": "Blood, BP, EKG, LDF, Spirometry, Clotting & Renal",
+      "badge": "02",
+      "order": 2
+    }
+  },
+  "quickLinks": [
+    { "label": "Master Guide", "docId": "master-guide" },
+    { "label": "Osmosis, Nerve & Muscle", "docId": "ch01_Osmosis_Nerve_Muscle" },
+    { "label": "Blood, CV, Resp & Renal", "docId": "ch02_CV_Blood_Resp_Renal" },
+    { "label": "Quiz & Lab Traps", "docId": "ch02_CV_Blood_Resp_Renal" }
+  ]
+}

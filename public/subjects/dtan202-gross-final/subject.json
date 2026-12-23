@@ -1,0 +1,76 @@
+{
+  "slug": "dtan202-gross-final",
+  "code": "DTAN202",
+  "monogram": "GF",
+  "title": "Essential Gross Anatomy (Final)",
+  "subtitle": "Thorax, Abdomen, GI Viscera, Urinary System, Great Vessels, Lumbar Plexus & Reproductive Systems",
+  "description": "สรุปเข้ม DTAN202 Final ครบทั้ง 8 เลกเชอร์ (Thoracic Wall, Thoracic Viscera, Abdomen & Diaphragm, GI Tract, Liver/Pancreas/Gallbladder/Spleen, Urinary/Great Vessels/Lumbar Plexus, Male & Female Reproductive Systems) พร้อมจุดปักแล็บ Final_Gross_Lab, แผนภาพ Mermaid Roadmap, ตารางเปรียบเทียบและจุดหลอกทางคลินิกครบทุกบท",
+  "year": "Year 2",
+  "term": "Term 2 (Final)",
+  "accentHue": 22,
+  "defaultDoc": "master-guide",
+  "tags": [
+    "DTAN202",
+    "Gross Anatomy",
+    "Final",
+    "Thorax",
+    "Mediastinum",
+    "Heart",
+    "Lungs",
+    "Abdomen",
+    "Peritoneum",
+    "GI Tract",
+    "Hepatobiliary",
+    "Urinary System",
+    "Great Vessels",
+    "Lumbar Plexus",
+    "Reproductive System",
+    "Lab Spotter"
+  ],
+  "groupOrder": [
+    "Core Overview",
+    "High-Yield Lectures"
+  ],
+  "folderGroups": {
+    "chapters": "High-Yield Lectures"
+  },
+  "docOverrides": {
+    "master-guide.md": {
+      "id": "master-guide",
+      "shortTitle": "Master Guide (แผนที่ร่างกาย & จุดปักแล็บ)",
+      "group": "Core Overview",
+      "badge": "MAIN",
+      "order": 1
+    },
+    "chapters/01_Thoracic_Wall_and_Viscera.md": {
+      "id": "ch01_Thorax",
+      "shortTitle": "Thoracic Wall, Pleura, Lungs & Heart",
+      "badge": "01",
+      "order": 1
+    },
+    "chapters/02_Abdominal_Wall_and_GI_Viscera.md": {
+      "id": "ch02_Abdomen_GI",
+      "shortTitle": "Abdominal Wall, Peritoneum & GI Viscera",
+      "badge": "02",
+      "order": 2
+    },
+    "chapters/03_Urinary_Great_Vessels_and_Lumbar_Plexus.md": {
+      "id": "ch03_Urinary_Vessels",
+      "shortTitle": "Urinary System, Great Vessels & Lumbar Plexus",
+      "badge": "03",
+      "order": 3
+    },
+    "chapters/04_Male_and_Female_Reproductive_Systems.md": {
+      "id": "ch04_Reproductive",
+      "shortTitle": "Male & Female Reproductive Systems",
+      "badge": "04",
+      "order": 4
+    }
+  },
+  "quickLinks": [
+    { "label": "Master Guide", "docId": "master-guide" },
+    { "label": "Thorax & Heart", "docId": "ch01_Thorax" },
+    { "label": "Abdomen & GI", "docId": "ch02_Abdomen_GI" },
+    { "label": "Urinary & Plexus", "docId": "ch03_Urinary_Vessels" }
+  ]
+}

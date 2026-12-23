@@ -1,0 +1,73 @@
+{
+  "slug": "dtid222-dental-biomaterials",
+  "code": "DTID222",
+  "monogram": "BM",
+  "title": "Dental Biomaterials (Exam 1)",
+  "subtitle": "Properties, Polymers, Alginate & Agar, Elastomeric Impressions, Dental Gypsum & Dental Waxes",
+  "description": "สรุปเข้ม DTID222 Exam 1 (Midterm) ครบทุกไฟล์ที่สกัดได้จาก Drive: สมบัติทั่วไปของทันตวัสดุ (อ.ชูชัย), พอลิเมอร์และอะคริลิกเรซิน (อ.วิชญ), วัสดุพิมพ์ปาก Hydrocolloid (Alginate & Agar) และ Elastomers (อ.อมรรัตน์), ยิปซัมทางทันตกรรม (Gypsum_1, 3, 6), ขี้ผึ้งทางทันตกรรม (ISO 15854) พร้อมวิเคราะห์จุดหลอกและตัวลวงจากข้อสอบเก่า Ans_57_Dent_Mat_1 ครบ 56 ข้อ",
+  "year": "Year 2",
+  "term": "Term 2 (Midterm)",
+  "accentHue": 205,
+  "defaultDoc": "master-guide",
+  "tags": [
+    "DTID222",
+    "Dental Biomaterials",
+    "Midterm",
+    "Exam 1",
+    "Mechanical Properties",
+    "Stress-Strain",
+    "CIELAB",
+    "Polymers",
+    "PMMA",
+    "Alginate",
+    "Agar",
+    "Elastomers",
+    "PVS",
+    "Polyether",
+    "Dental Gypsum",
+    "Dental Waxes",
+    "ISO 21563",
+    "ISO 4823",
+    "ISO 15854"
+  ],
+  "groupOrder": [
+    "Core Overview",
+    "High-Yield Lectures"
+  ],
+  "folderGroups": {
+    "chapters": "High-Yield Lectures"
+  },
+  "docOverrides": {
+    "master-guide.md": {
+      "id": "master-guide",
+      "shortTitle": "Master Guide (แผนผังสอบ & เทียบข้ามวัสดุ)",
+      "group": "Core Overview",
+      "badge": "MAIN",
+      "order": 1
+    },
+    "chapters/01_Properties_of_Dental_Materials_and_Polymers.md": {
+      "id": "ch01_Properties_Polymers",
+      "shortTitle": "Properties of Materials & Polymers",
+      "badge": "01",
+      "order": 1
+    },
+    "chapters/02_Impression_Materials_Alginate_and_Elastomers.md": {
+      "id": "ch02_Impression_Materials",
+      "shortTitle": "Impression Materials: Alginate, Agar & Elastomers",
+      "badge": "02",
+      "order": 2
+    },
+    "chapters/03_Dental_Gypsum_and_Dental_Waxes.md": {
+      "id": "ch03_Gypsum_Waxes",
+      "shortTitle": "Dental Gypsum, Waxes & Past-Exam Traps",
+      "badge": "03",
+      "order": 3
+    }
+  },
+  "quickLinks": [
+    { "label": "Master Guide", "docId": "master-guide" },
+    { "label": "Properties & Polymers", "docId": "ch01_Properties_Polymers" },
+    { "label": "Impressions", "docId": "ch02_Impression_Materials" },
+    { "label": "Gypsum, Waxes & Traps", "docId": "ch03_Gypsum_Waxes" }
+  ]
+}
