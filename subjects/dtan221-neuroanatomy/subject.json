@@ -1,0 +1,75 @@
+{
+  "slug": "dtan221-neuroanatomy",
+  "code": "DTAN221",
+  "monogram": "NR",
+  "title": "Functional Neuroanatomy (Midterm)",
+  "subtitle": "Spinal Cord, Brainstem (Medulla, Pons, Midbrain), Cerebellum & CNS Lesion Syndromes",
+  "description": "สรุปเข้ม DTAN221 Principle of Functional Neuroanatomy Midterm ครบทั้ง 9 บทบรรยาย (Brain & Spinal Cord, Internal Structure I–II & ANS, Medulla I–II, Pons I–II, Midbrain, Cerebellum) และ 4 Seminar Syndromes (Anterior Cord Syndrome, Poliomyelitis, Wallenberg, Benedikt) พร้อมตารางเปรียบเทียบ Tract/Nucleus, แผนภาพ Mermaid, จุดหลอกข้อสอบเก่า Neuro_Mid_57 และวิเคราะห์ Lab Quiz 1–7 ครบทั้ง 40 ข้อ",
+  "year": "Year 2",
+  "term": "Term 2 (Midterm)",
+  "accentHue": 268,
+  "defaultDoc": "master-guide",
+  "tags": [
+    "DTAN221",
+    "Neuroanatomy",
+    "Midterm",
+    "Spinal Cord",
+    "ANS",
+    "Medulla",
+    "Pons",
+    "Midbrain",
+    "Cerebellum",
+    "Cranial Nerves",
+    "Anterior Cord Syndrome",
+    "Poliomyelitis",
+    "Wallenberg Syndrome",
+    "Benedikt Syndrome",
+    "Lab Quiz"
+  ],
+  "groupOrder": [
+    "Core Overview",
+    "High-Yield Lectures"
+  ],
+  "folderGroups": {
+    "chapters": "High-Yield Lectures"
+  },
+  "docOverrides": {
+    "master-guide.md": {
+      "id": "master-guide",
+      "shortTitle": "Master Guide (หน้าหลักวิชา)",
+      "group": "Core Overview",
+      "badge": "MAIN",
+      "order": 1
+    },
+    "chapters/01_Brain_Organization_and_Spinal_Cord.md": {
+      "id": "ch01_Brain_Spinal_Cord",
+      "shortTitle": "Brain Organization & Spinal Cord",
+      "badge": "01",
+      "order": 1
+    },
+    "chapters/02_Medulla_Oblongata.md": {
+      "id": "ch02_Medulla",
+      "shortTitle": "Medulla Oblongata & CN IX–XII",
+      "badge": "02",
+      "order": 2
+    },
+    "chapters/03_Pons_and_Midbrain.md": {
+      "id": "ch03_Pons_Midbrain",
+      "shortTitle": "Pons, Midbrain & CN III–VIII",
+      "badge": "03",
+      "order": 3
+    },
+    "chapters/04_Cerebellum_and_CNS_Lesion_Syndromes.md": {
+      "id": "ch04_Cerebellum_Syndromes",
+      "shortTitle": "Cerebellum & CNS Lesion Syndromes",
+      "badge": "04",
+      "order": 4
+    }
+  },
+  "quickLinks": [
+    { "label": "Master Guide", "docId": "master-guide" },
+    { "label": "Spinal Cord & Tracts", "docId": "ch01_Brain_Spinal_Cord" },
+    { "label": "Pons & Midbrain", "docId": "ch03_Pons_Midbrain" },
+    { "label": "Cerebellum & Syndromes", "docId": "ch04_Cerebellum_Syndromes" }
+  ]
+}

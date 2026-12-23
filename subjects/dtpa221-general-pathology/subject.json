@@ -1,0 +1,76 @@
+{
+  "slug": "dtpa221-general-pathology",
+  "code": "DTPA221",
+  "monogram": "PA",
+  "title": "General Pathology",
+  "subtitle": "Cell Injury & Death, Growth Disorders, Neoplasia, Inflammation, Wound Healing, Immunity & Genetics",
+  "description": "สรุปเข้ม DTPA221 General Pathology ครบ 8 เลคเชอร์ (Cell Injury & Death, Disorders of Cell Growth, Neoplasia, Inflammation, Wound Healing, Infectious & Mucosal Pathology, Diseases of Immunity, Genetic Causes of Diseases) พร้อมสรุปแล็บ Lab 1 และ Lab 2 และวิเคราะห์จุดหลอกแนวข้อสอบจริง DTMU57 (44 ปรนัย + 12 แล็บ)",
+  "year": "Year 2",
+  "term": "Term 2 (Midterm)",
+  "accentHue": 348,
+  "defaultDoc": "master-guide",
+  "tags": [
+    "DTPA221",
+    "General Pathology",
+    "Cell Injury",
+    "Necrosis",
+    "Apoptosis",
+    "Cellular Adaptation",
+    "Dysplasia",
+    "Neoplasia",
+    "Carcinogenesis",
+    "Inflammation",
+    "Wound Healing",
+    "Mucosal Infections",
+    "Hypersensitivity",
+    "Autoimmunity",
+    "Genetics",
+    "DTMU57"
+  ],
+  "groupOrder": [
+    "Core Overview",
+    "High-Yield Lectures"
+  ],
+  "folderGroups": {
+    "chapters": "High-Yield Lectures"
+  },
+  "docOverrides": {
+    "master-guide.md": {
+      "id": "master-guide",
+      "shortTitle": "Master Guide (หน้าหลักวิชา)",
+      "group": "Core Overview",
+      "badge": "MAIN",
+      "order": 1
+    },
+    "chapters/01_Cell_Injury_Death_and_Growth_Disorders.md": {
+      "id": "ch01_Injury_Growth",
+      "shortTitle": "Cell Injury, Death & Growth Disorders (+Lab 1)",
+      "badge": "01",
+      "order": 1
+    },
+    "chapters/02_Neoplasia_and_Pathology_Labs.md": {
+      "id": "ch02_Neoplasia",
+      "shortTitle": "Neoplasia & Pathology Labs (+Lab 2)",
+      "badge": "02",
+      "order": 2
+    },
+    "chapters/03_Inflammation_and_Wound_Healing.md": {
+      "id": "ch03_Inflam_Healing",
+      "shortTitle": "Inflammation & Wound Healing",
+      "badge": "03",
+      "order": 3
+    },
+    "chapters/04_Infectious_Immunity_and_Genetic_Pathology.md": {
+      "id": "ch04_Infect_Imm_Gen",
+      "shortTitle": "Infectious, Immunity & Genetic Pathology",
+      "badge": "04",
+      "order": 4
+    }
+  },
+  "quickLinks": [
+    { "label": "Master Guide", "docId": "master-guide" },
+    { "label": "Injury & Growth (+Lab 1)", "docId": "ch01_Injury_Growth" },
+    { "label": "Neoplasia (+Lab 2)", "docId": "ch02_Neoplasia" },
+    { "label": "Inflammation & Healing", "docId": "ch03_Inflam_Healing" }
+  ]
+}
