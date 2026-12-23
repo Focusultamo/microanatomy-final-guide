@@ -1,0 +1,71 @@
+{
+  "slug": "dtan203-microanatomy-organs",
+  "code": "DTAN203",
+  "monogram": "MO",
+  "title": "Microanatomy of Human Organs (Midterm)",
+  "subtitle": "Vessels, Heart, Lymphatic Organs, Oral Mucosa, Tongue, TMJ, Salivary Glands, Skin & Respiratory Tract",
+  "description": "สรุปเข้ม DTAN203/DTIP243 Midterm ครบทั้ง 7 เลคเชอร์ (Blood & Lymph Vessels, Heart, Lymphatic Organs, Oral Mucosa & Tongue, Palate, TMJ, Salivary Glands, Integument และ Larynx–Trachea–Bronchi–Lung) พร้อมตารางแยกสไลด์หน้าตาคล้ายกัน (Look-Alike Slide Differential Diagnosis), แนวเฉลยและจุดหลอกจาก Quiz 1–7 และข้อสอบเก่า DTMU57 (MCQ + Lab Spotter 40 ข้อ)",
+  "year": "Year 2",
+  "term": "Term 2 (Midterm)",
+  "accentHue": 325,
+  "defaultDoc": "master-guide",
+  "tags": [
+    "DTAN203",
+    "DTIP243",
+    "Histology",
+    "Microanatomy",
+    "Midterm",
+    "Blood Vessels",
+    "Heart",
+    "Lymphatic Organs",
+    "Oral Mucosa",
+    "Tongue Papillae",
+    "Palate",
+    "TMJ",
+    "Salivary Glands",
+    "Integument",
+    "Respiratory Tract",
+    "Lab Spotter",
+    "DTMU57"
+  ],
+  "groupOrder": [
+    "Core Overview",
+    "High-Yield Lectures"
+  ],
+  "folderGroups": {
+    "chapters": "High-Yield Lectures"
+  },
+  "docOverrides": {
+    "master-guide.md": {
+      "id": "master-guide",
+      "shortTitle": "Master Guide (Differential Matrix & Traps)",
+      "group": "Core Overview",
+      "badge": "MAIN",
+      "order": 1
+    },
+    "chapters/01_Cardiovascular_and_Lymphatic_Organs.md": {
+      "id": "ch01_CV_Lymphatic",
+      "shortTitle": "CV & Lymphatic Organs",
+      "badge": "01",
+      "order": 1
+    },
+    "chapters/02_Oral_Mucosa_Tongue_TMJ_and_Salivary_Glands.md": {
+      "id": "ch02_Oral_Salivary_TMJ",
+      "shortTitle": "Oral Mucosa, Tongue, TMJ & Salivary",
+      "badge": "02",
+      "order": 2
+    },
+    "chapters/03_Integumentary_and_Respiratory_Histology.md": {
+      "id": "ch03_Skin_Resp",
+      "shortTitle": "Skin & Respiratory Histology",
+      "badge": "03",
+      "order": 3
+    }
+  },
+  "quickLinks": [
+    { "label": "Master Guide", "docId": "master-guide" },
+    { "label": "CV & Lymphatic Organs", "docId": "ch01_CV_Lymphatic" },
+    { "label": "Oral, Tongue, TMJ & Salivary", "docId": "ch02_Oral_Salivary_TMJ" },
+    { "label": "Skin & Respiratory Tract", "docId": "ch03_Skin_Resp" }
+  ]
+}

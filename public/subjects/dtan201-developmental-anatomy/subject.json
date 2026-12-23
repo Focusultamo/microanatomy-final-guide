@@ -1,0 +1,67 @@
+{
+  "slug": "dtan201-developmental-anatomy",
+  "code": "DTAN201",
+  "monogram": "DV",
+  "title": "Developmental Human Anatomy",
+  "subtitle": "Circulatory, Digestive, Urogenital, Limb, Nervous System & Special Senses Embryology",
+  "description": "สรุปเข้ม DTAN201 Embryology ครบ 6 บทที่มีในคลังเอกสาร (Circulatory, Digestive, Urogenital, Limbs, Nervous System & Special Senses) พร้อมตาราง Germ-layer Derivatives, แผนภาพ Organogenesis Timeline, ตารางเปรียบเทียบความผิดปกติแต่กำเนิด และวิเคราะห์แนวข้อสอบเก่า Ans_57_Dev_Final & Embryo_Dt57_Extra (หมายเหตุ: ไม่พบไฟล์บรรยาย Lecture 2 Respiratory ในโฟลเดอร์ Drive)",
+  "year": "Year 2",
+  "term": "Term 2 (Midterm)",
+  "accentHue": 288,
+  "defaultDoc": "master-guide",
+  "tags": [
+    "DTAN201",
+    "Embryology",
+    "Developmental Anatomy",
+    "Midterm",
+    "Circulatory System",
+    "Digestive System",
+    "Urogenital System",
+    "Limb Development",
+    "Nervous System",
+    "Special Senses",
+    "Germ Layers",
+    "Congenital Anomalies",
+    "Past Exam Analysis"
+  ],
+  "groupOrder": [
+    "Core Overview",
+    "High-Yield Lectures"
+  ],
+  "folderGroups": {
+    "chapters": "High-Yield Lectures"
+  },
+  "docOverrides": {
+    "master-guide.md": {
+      "id": "master-guide",
+      "shortTitle": "Master Guide (หน้าหลักวิชา)",
+      "group": "Core Overview",
+      "badge": "MAIN",
+      "order": 1
+    },
+    "chapters/01_Circulatory_and_Digestive_Development.md": {
+      "id": "ch01_Circ_Digestive",
+      "shortTitle": "Circulatory & Digestive Development",
+      "badge": "01",
+      "order": 1
+    },
+    "chapters/02_Urogenital_and_Limb_Development.md": {
+      "id": "ch02_Urogenital_Limbs",
+      "shortTitle": "Urogenital & Limb Development",
+      "badge": "02",
+      "order": 2
+    },
+    "chapters/03_Nervous_System_and_Special_Senses_Development.md": {
+      "id": "ch03_Nervous_Special",
+      "shortTitle": "Nervous System & Special Senses",
+      "badge": "03",
+      "order": 3
+    }
+  },
+  "quickLinks": [
+    { "label": "Master Guide", "docId": "master-guide" },
+    { "label": "Circulatory & Digestive", "docId": "ch01_Circ_Digestive" },
+    { "label": "Urogenital & Limbs", "docId": "ch02_Urogenital_Limbs" },
+    { "label": "Nervous & Special Senses", "docId": "ch03_Nervous_Special" }
+  ]
+}

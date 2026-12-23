@@ -1,0 +1,77 @@
+{
+  "slug": "dtms221-dental-occlusion",
+  "code": "DTMS221",
+  "monogram": "OC",
+  "title": "Dental Occlusion",
+  "subtitle": "TMJ Biomechanics, Posselt's Envelope, Articulators, Facebow, Determinants, Occlusal Concepts, Neurophysiology & TFO",
+  "description": "สรุปเข้ม DTMS221 ครบทั้ง 14 เลกเชอร์ (Functional Anatomy, Kinesiology + ไดอะแกรม Border Movement, Oral Topography, Articulators, Cusp Placement, Facebow, Jaw Relation Records, Types of Occlusion, Optimum Functional Occlusion, Neurophysiology, Occlusal Variations, Concepts of Occlusion, Determinants of Occlusal Morphology, Trauma from Occlusion) พร้อมแผนภาพ Mermaid, ตารางเปรียบเทียบแบบละเอียด และวิเคราะห์จุดหลอกข้อสอบเก่า DTMU57 ครบทุกข้อ",
+  "year": "Year 2",
+  "term": "Term 2 (Midterm)",
+  "accentHue": 38,
+  "defaultDoc": "master-guide",
+  "tags": [
+    "DTMS221",
+    "Dental Occlusion",
+    "TMJ",
+    "Kinesiology",
+    "Posselt Envelope",
+    "Bennett Movement",
+    "Articulator",
+    "Facebow",
+    "Jaw Relation",
+    "Cusp Placement",
+    "Occlusal Determinants",
+    "Hanau Quint",
+    "Occlusal Concepts",
+    "Neurophysiology",
+    "Malocclusion",
+    "Trauma from Occlusion",
+    "DTMU57"
+  ],
+  "groupOrder": [
+    "Core Overview",
+    "High-Yield Lectures"
+  ],
+  "folderGroups": {
+    "chapters": "High-Yield Lectures"
+  },
+  "docOverrides": {
+    "master-guide.md": {
+      "id": "master-guide",
+      "shortTitle": "Master Guide (Exam Blueprint & Determinants)",
+      "group": "Core Overview",
+      "badge": "MAIN",
+      "order": 1
+    },
+    "chapters/01_Functional_Anatomy_Kinesiology_and_Topography.md": {
+      "id": "ch01_Kinesiology",
+      "shortTitle": "Functional Anatomy, Kinesiology & Oral Topography",
+      "badge": "01",
+      "order": 1
+    },
+    "chapters/02_Articulators_Facebow_and_Jaw_Relation_Records.md": {
+      "id": "ch02_Articulators",
+      "shortTitle": "Articulators, Facebow & Jaw Relation Records",
+      "badge": "02",
+      "order": 2
+    },
+    "chapters/03_Cusp_Placement_Occlusal_Concepts_and_Determinants.md": {
+      "id": "ch03_Determinants",
+      "shortTitle": "Cusp Placement, Occlusal Concepts & Determinants",
+      "badge": "03",
+      "order": 3
+    },
+    "chapters/04_Neurophysiology_Variations_and_Trauma_from_Occlusion.md": {
+      "id": "ch04_Neuro_TFO",
+      "shortTitle": "Neurophysiology, Variations & Trauma from Occlusion",
+      "badge": "04",
+      "order": 4
+    }
+  },
+  "quickLinks": [
+    { "label": "Master Guide", "docId": "master-guide" },
+    { "label": "TMJ & Kinesiology", "docId": "ch01_Kinesiology" },
+    { "label": "Articulator & Facebow", "docId": "ch02_Articulators" },
+    { "label": "Concepts & Determinants", "docId": "ch03_Determinants" }
+  ]
+}

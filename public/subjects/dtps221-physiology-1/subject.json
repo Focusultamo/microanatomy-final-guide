@@ -1,0 +1,71 @@
+{
+  "slug": "dtps221-physiology-1",
+  "code": "DTPS221",
+  "monogram": "P1",
+  "title": "Physiology I",
+  "subtitle": "Cell Membrane, Osmosis, Transport, Membrane Potential, Nerve, Synaptic Transmission, Muscle, ANS & Reflexes",
+  "description": "สรุปเข้ม DTPS221 Physiology for Dental Students I (Year 2, Term 2 — Midterm) ครบทั้ง 8 เลกเชอร์ (Cell Membrane & Osmosis, Membrane Potential, Membrane Transport, Nerve, Synaptic & Junctional Transmission, Muscle Physiology, ANS in Dentistry, Reflexes) พร้อมโจทย์คำนวณ Nernst/GHK/Fick/Osmolarity/Starling แผนภาพ Mermaid, ตารางเปรียบเทียบ และเฉลยจับจุดหลอกข้อสอบเก่า Ans_57_PhysioI ครบทุกข้อ",
+  "year": "Year 2",
+  "term": "Term 2 (Midterm)",
+  "accentHue": 192,
+  "defaultDoc": "master-guide",
+  "tags": [
+    "DTPS221",
+    "Physiology I",
+    "Midterm",
+    "Cell Membrane",
+    "Osmosis",
+    "Tonicity",
+    "Membrane Transport",
+    "Membrane Potential",
+    "Nernst Equation",
+    "GHK Equation",
+    "Nerve",
+    "Action Potential",
+    "Synaptic Transmission",
+    "NMJ",
+    "Muscle Physiology",
+    "ANS",
+    "Reflexes"
+  ],
+  "groupOrder": [
+    "Core Overview",
+    "High-Yield Lectures"
+  ],
+  "folderGroups": {
+    "chapters": "High-Yield Lectures"
+  },
+  "docOverrides": {
+    "master-guide.md": {
+      "id": "master-guide",
+      "shortTitle": "Master Guide (แผนที่สรีรวิทยา & Cheat-Sheet)",
+      "group": "Core Overview",
+      "badge": "MAIN",
+      "order": 1
+    },
+    "chapters/01_Cell_Membrane_Osmosis_Transport_and_Potential.md": {
+      "id": "ch01_Membrane_Potential",
+      "shortTitle": "Cell Membrane, Osmosis, Transport & Potential",
+      "badge": "01",
+      "order": 1
+    },
+    "chapters/02_Nerve_Action_Potential_and_Synaptic_Transmission.md": {
+      "id": "ch02_Nerve_Synapse",
+      "shortTitle": "Nerve, Action Potential & Synaptic Transmission",
+      "badge": "02",
+      "order": 2
+    },
+    "chapters/03_Muscle_Physiology_ANS_and_Reflexes.md": {
+      "id": "ch03_Muscle_ANS_Reflex",
+      "shortTitle": "Muscle Physiology, ANS & Reflexes (+ Ans_57)",
+      "badge": "03",
+      "order": 3
+    }
+  },
+  "quickLinks": [
+    { "label": "Master Guide", "docId": "master-guide" },
+    { "label": "Membrane & Potential", "docId": "ch01_Membrane_Potential" },
+    { "label": "Nerve & Synapse", "docId": "ch02_Nerve_Synapse" },
+    { "label": "Muscle, ANS & Reflex", "docId": "ch03_Muscle_ANS_Reflex" }
+  ]
+}

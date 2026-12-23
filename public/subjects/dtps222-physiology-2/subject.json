@@ -1,0 +1,73 @@
+{
+  "slug": "dtps222-physiology-2",
+  "code": "DTPS222",
+  "monogram": "P2",
+  "title": "Physiology II (Round 1)",
+  "subtitle": "Special Senses (Vision, Hearing, Taste & Smell), Respiratory Mechanics & Control, Metabolic Rate & Blood Physiology",
+  "description": "สรุปเข้ม DTPS222 สอบกลางภาคครั้งที่ 1 (Round 1) ครบทั้ง 10 เลกเชอร์: ระบบประสาทรับความรู้สึกพิเศษ (Vision, Hearing & Equilibrium, Taste, Smell), สรีรวิทยาการหายใจและการแลกเปลี่ยน/ขนส่งแก๊ส, การควบคุมการหายใจ, อัตราเมตาบอลิซึม (BMR/Calorimetry/Thermoregulation), และสรีรวิทยาของเลือด (Hemoglobin, Plasma Proteins, WBC, Platelets & Coagulation) พร้อมตารางเปรียบเทียบ สมการ KaTeX แผนภาพ Mermaid และวิเคราะห์ข้อสอบเก่า/จุดหลอก Ans_PhysioII_Round1 ครบทุกข้อ",
+  "year": "Year 2",
+  "term": "Term 2 (Midterm)",
+  "accentHue": 222,
+  "defaultDoc": "master-guide",
+  "tags": [
+    "DTPS222",
+    "Physiology II",
+    "Midterm",
+    "Round 1",
+    "Vision",
+    "Hearing",
+    "Equilibrium",
+    "Taste",
+    "Smell",
+    "Respiratory",
+    "Gas Exchange",
+    "Blood Gas Transport",
+    "Respiratory Control",
+    "Metabolic Rate",
+    "BMR",
+    "Hemoglobin",
+    "Plasma Proteins",
+    "Hemostasis",
+    "Coagulation"
+  ],
+  "groupOrder": [
+    "Core Overview",
+    "High-Yield Lectures"
+  ],
+  "folderGroups": {
+    "chapters": "High-Yield Lectures"
+  },
+  "docOverrides": {
+    "master-guide.md": {
+      "id": "master-guide",
+      "shortTitle": "Master Guide (แผนที่รวม, สมการ & เฉลยเร็ว)",
+      "group": "Core Overview",
+      "badge": "MAIN",
+      "order": 1
+    },
+    "chapters/01_Special_Senses_Vision_Hearing_Taste_and_Smell.md": {
+      "id": "ch01_Special_Senses",
+      "shortTitle": "Special Senses: Vision, Hearing, Taste & Smell",
+      "badge": "01",
+      "order": 1
+    },
+    "chapters/02_Respiratory_Physiology_Gas_Exchange_and_Control.md": {
+      "id": "ch02_Respiratory",
+      "shortTitle": "Respiratory Mechanics, Gas Transport & Control",
+      "badge": "02",
+      "order": 2
+    },
+    "chapters/03_Metabolic_Rate_and_Blood_Physiology.md": {
+      "id": "ch03_Metabolic_Blood",
+      "shortTitle": "Metabolic Rate, Blood Physiology & Exam Analysis",
+      "badge": "03",
+      "order": 3
+    }
+  },
+  "quickLinks": [
+    { "label": "Master Guide", "docId": "master-guide" },
+    { "label": "Special Senses", "docId": "ch01_Special_Senses" },
+    { "label": "Respiration", "docId": "ch02_Respiratory" },
+    { "label": "Metabolic & Blood", "docId": "ch03_Metabolic_Blood" }
+  ]
+}

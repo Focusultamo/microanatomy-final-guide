@@ -1,4 +1,4 @@
-const CACHE_NAME = 'highyield-hub-v9';
+const CACHE_NAME = 'highyield-hub-v10';
 const MAX_MEDIA_CACHE_ITEMS = 120;
 
 async function trimCache(cacheName, maxItems = MAX_MEDIA_CACHE_ITEMS) {

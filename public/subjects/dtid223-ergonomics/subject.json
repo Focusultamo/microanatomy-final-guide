@@ -1,0 +1,71 @@
+{
+  "slug": "dtid223-ergonomics",
+  "code": "DTID223",
+  "monogram": "ER",
+  "title": "Ergonomics in Dentistry",
+  "subtitle": "Performance Logic, BHOP, Clock Positions, Four-Handed Dentistry, Mirror, Handpiece, Burs, Dental Unit & Finger Rest Control",
+  "description": "สรุปเข้ม DTID223 Ergonomics in Dental Practice ครบทั้ง 11 หัวข้อบรรยายและปฏิบัติการ (Ergonomics, Performance Logic, Posture & Four-Handed Dentistry, Stress/MPS, Mouth Mirror, Handpiece, Dental Bur, Finger Posture, Finger Rest Control, Dental Unit และ Periodontal Scaling Ergonomics) พร้อมข้อมูลจากภาพสไลด์จริง 02_Performance_Logic และ 03_Posture ตารางมุม/ตำแหน่งนาฬิกา แผนภาพ Mermaid และวิเคราะห์แนวข้อสอบ Ans_57_Ergo ครบทั้งอัตนัยและปรนัย",
+  "year": "Year 2",
+  "term": "Term 2 (Midterm)",
+  "accentHue": 142,
+  "defaultDoc": "master-guide",
+  "tags": [
+    "DTID223",
+    "Ergonomics",
+    "Performance Logic",
+    "BHOP",
+    "Posture",
+    "Clock Position",
+    "Four-Handed Dentistry",
+    "MSD",
+    "Myofascial Pain",
+    "Mouth Mirror",
+    "Handpiece",
+    "Dental Bur",
+    "ISO 6360",
+    "Dental Unit",
+    "Finger Rest",
+    "Instrument Control",
+    "Ans_57_Ergo"
+  ],
+  "groupOrder": [
+    "Core Overview",
+    "High-Yield Lectures"
+  ],
+  "folderGroups": {
+    "chapters": "High-Yield Lectures"
+  },
+  "docOverrides": {
+    "master-guide.md": {
+      "id": "master-guide",
+      "shortTitle": "Master Guide (แผนที่หลัก, Cheat-Sheet & Ans_57_Ergo)",
+      "group": "Core Overview",
+      "badge": "MAIN",
+      "order": 1
+    },
+    "chapters/01_Ergonomics_Performance_Logic_and_Posture.md": {
+      "id": "ch01_Ergo_Posture",
+      "shortTitle": "Ergonomics, Performance Logic, Posture & MSDs",
+      "badge": "01",
+      "order": 1
+    },
+    "chapters/02_Mouth_Mirror_Handpiece_Burs_and_Dental_Unit.md": {
+      "id": "ch02_Instruments_Unit",
+      "shortTitle": "Mouth Mirror, Handpiece, Dental Burs & Unit",
+      "badge": "02",
+      "order": 2
+    },
+    "chapters/03_Finger_Rests_Instrument_Control_and_Exam_Points.md": {
+      "id": "ch03_Finger_Rest_Exam",
+      "shortTitle": "Finger Rests, Instrument Control & Exam Traps",
+      "badge": "03",
+      "order": 3
+    }
+  },
+  "quickLinks": [
+    { "label": "Master Guide", "docId": "master-guide" },
+    { "label": "Posture & BHOP", "docId": "ch01_Ergo_Posture" },
+    { "label": "Handpiece & Unit", "docId": "ch02_Instruments_Unit" },
+    { "label": "Finger Rest & Exam", "docId": "ch03_Finger_Rest_Exam" }
+  ]
+}

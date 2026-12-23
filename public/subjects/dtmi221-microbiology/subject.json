@@ -1,0 +1,74 @@
+{
+  "slug": "dtmi221-microbiology",
+  "code": "DTMI221",
+  "monogram": "MB",
+  "title": "Medical Microbiology (Midterm)",
+  "subtitle": "Bacterial Structure & Genetics, Gram-Positive Cocci, Spore Formers, Gram-Negative/TB, Enterics, HAI & Lab ID",
+  "description": "สรุปเข้ม DTMI221 Fundamental of Medical Microbiology (Midterm ปี 2 เทอม 2) ครอบคลุม Lectures 01–06 และ 08–13 (พร้อมไฟล์ Noted จริงของ Staphylococcus และ Enteric Bacteria), ปฏิบัติการ Lab 01–06 ครบทุก Biochemical Test Matrix, แผนภาพ Master Bacterial Identification Algorithm และวิเคราะห์จุดออกสอบจริงจากแนวข้อสอบ DTMU57 (หมายเหตุ: Lecture 7 Host-pathogen interaction เป็นไฟล์ Placeholder ที่ต้องล็อกอิน Moodle ใน Drive จึงไม่เดาเนื้อหาที่ไม่มีต้นฉบับ)",
+  "year": "Year 2",
+  "term": "Term 2 (Midterm)",
+  "accentHue": 118,
+  "defaultDoc": "master-guide",
+  "tags": [
+    "DTMI221",
+    "Medical Microbiology",
+    "Midterm",
+    "Bacteriology",
+    "Bacterial Genetics",
+    "Staphylococcus",
+    "Streptococcus",
+    "Spore Formers",
+    "Mycobacterium tuberculosis",
+    "Enterobacteriaceae",
+    "Hospital-Acquired Infection",
+    "Lab Identification",
+    "IMViC",
+    "DTMU57"
+  ],
+  "groupOrder": [
+    "Core Overview",
+    "High-Yield Lectures"
+  ],
+  "folderGroups": {
+    "chapters": "High-Yield Lectures"
+  },
+  "docOverrides": {
+    "master-guide.md": {
+      "id": "master-guide",
+      "shortTitle": "Master Guide (หน้าหลักวิชา)",
+      "group": "Core Overview",
+      "badge": "MAIN",
+      "order": 1
+    },
+    "chapters/01_Microbial_Structure_Genetics_and_Host_Pathogen.md": {
+      "id": "ch01_Basics_Genetics",
+      "shortTitle": "Structure, Unique Bacteria, Growth & Genetics",
+      "badge": "01",
+      "order": 1
+    },
+    "chapters/02_Gram_Positive_Cocci_and_Spore_Formers.md": {
+      "id": "ch02_GramPos_Spores",
+      "shortTitle": "Gram+ Cocci & Spore Formers",
+      "badge": "02",
+      "order": 2
+    },
+    "chapters/03_Gram_Negative_Bacteria_TB_and_HAI.md": {
+      "id": "ch03_GramNeg_TB_HAI",
+      "shortTitle": "Small Gram-, TB, Enterics & HAI",
+      "badge": "03",
+      "order": 3
+    },
+    "chapters/04_Midterm_Microbiology_Lab_Identification.md": {
+      "id": "ch04_Labs_ID",
+      "shortTitle": "Labs 1–6 ID Matrix & DTMU57 Traps",
+      "badge": "04",
+      "order": 4
+    }
+  },
+  "quickLinks": [
+    { "label": "Master Guide", "docId": "master-guide" },
+    { "label": "Gram+ Cocci & Spores", "docId": "ch02_GramPos_Spores" },
+    { "label": "Gram-, TB & Enterics", "docId": "ch03_GramNeg_TB_HAI" },
+    { "label": "Lab ID & DTMU57", "docId": "ch04_Labs_ID" }
+  ]
+}
