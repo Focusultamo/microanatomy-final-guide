@@ -562,7 +562,7 @@ html[data-theme='dark'] .library-item.is-active .library-badge {
 }
 
 .reader-container {
-  max-width: 82ch;
+  max-width: 960px;
   margin: 0 auto;
   padding: 28px 28px 40px;
 }
@@ -682,6 +682,140 @@ html[data-theme='dark'] .library-item.is-active .library-badge {
   cursor: zoom-in;
   display: block;
   margin: 14px auto;
+}
+
+/* Progressive Step Heading Pill */
+.prose h3.step-heading {
+  border-left: 3.5px solid var(--accent);
+  padding: 2px 0 2px 11px;
+  border-radius: 2px;
+  color: var(--accent-text);
+}
+
+/* Study Figure Card */
+.study-figure {
+  margin: 18px 0 22px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.study-figure-media {
+  background: var(--surface-muted);
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.study-figure-media img {
+  margin: 0 auto;
+  max-height: 460px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 0;
+  background: #ffffff;
+  cursor: zoom-in;
+}
+
+.study-figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 0.8em;
+  line-height: 1.45;
+  color: var(--text-muted);
+}
+
+.study-figcaption-text {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.study-fig-zoom {
+  flex: 0 0 auto;
+  border: 1px solid var(--border);
+  background: var(--surface-muted);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 140ms ease, background 140ms ease;
+}
+
+.study-fig-zoom:hover {
+  border-color: var(--accent);
+}
+
+/* Side-by-Side Visual Learning Pair (iPad landscape / desktop >= 860px) */
+.visual-pair {
+  margin: 20px 0 24px;
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface-elevated);
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.visual-pair .study-figure {
+  margin: 0;
+}
+
+.visual-pair-notes {
+  min-width: 0;
+  color: var(--text-soft);
+}
+
+.visual-pair-title {
+  font-weight: 700;
+  color: var(--accent-text);
+  margin: 0 0 8px;
+  font-size: 0.96em;
+  line-height: 1.5;
+}
+
+.visual-pair-notes ul,
+.visual-pair-notes ol {
+  margin: 0;
+  padding-left: 1.25em;
+  font-size: 0.94em;
+  line-height: 1.65;
+}
+
+.visual-pair-notes li {
+  margin-bottom: 6px;
+}
+
+.visual-pair-notes li:last-child {
+  margin-bottom: 0;
+}
+
+@media (min-width: 860px) {
+  .visual-pair {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 18px;
+  }
+
+  .visual-pair .study-figure {
+    position: sticky;
+    top: 76px;
+  }
 }
 
 /* Scrollable GFM Tables */

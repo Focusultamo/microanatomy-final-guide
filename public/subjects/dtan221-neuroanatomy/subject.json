@@ -4,7 +4,7 @@
   "monogram": "NR",
   "title": "Functional Neuroanatomy (Midterm)",
   "subtitle": "Spinal Cord, Brainstem (Medulla, Pons, Midbrain), Cerebellum & CNS Lesion Syndromes",
-  "description": "สรุปเข้ม DTAN221 Principle of Functional Neuroanatomy Midterm ครบทั้ง 9 บทบรรยาย (Brain & Spinal Cord, Internal Structure I–II & ANS, Medulla I–II, Pons I–II, Midbrain, Cerebellum) และ 4 Seminar Syndromes (Anterior Cord Syndrome, Poliomyelitis, Wallenberg, Benedikt) พร้อมตารางเปรียบเทียบ Tract/Nucleus, แผนภาพ Mermaid, จุดหลอกข้อสอบเก่า Neuro_Mid_57 และวิเคราะห์ Lab Quiz 1–7 ครบทั้ง 40 ข้อ",
+  "description": "สรุปเข้มแบบงอกเงยความรู้ DTAN221 Principle of Functional Neuroanatomy (Midterm) ครบทั้ง 9 บทบรรยาย, 4 Seminar Syndromes (Anterior Cord, Poliomyelitis, Wallenberg, Benedikt), เอกสารปฏิบัติการ Midterm Labs 1–7 (Lab Manual 2568, Lab Sheet Spinal Cord & Medulla, Assignment Spinal Cord II), ภาพสไลด์และหน้าตัดจริง 16 ภาพแบบดูคู่คำอธิบายทีละขั้น (Side-by-Side), แผนภาพ Mermaid, จุดหลอก Neuro_Mid_57 และเฉลย Lab Quiz ครบ 40 ข้อ",
   "year": "Year 2",
   "term": "Term 2 (Midterm)",
   "accentHue": 268,
@@ -24,6 +24,8 @@
     "Poliomyelitis",
     "Wallenberg Syndrome",
     "Benedikt Syndrome",
+    "Lab Manual 1-7",
+    "Slide Figures",
     "Lab Quiz"
   ],
   "groupOrder": [

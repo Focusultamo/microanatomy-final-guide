@@ -2,13 +2,35 @@
 
 > [!IMPORTANT]
 > **ขอบเขตเนื้อหาและโครงสร้างข้อสอบ (อิงจาก `Ans_57_Ergo`, ปลายภาค 2/2568)**
-> ข้อสอบจริงประกอบด้วย **ปรนัย 43 ข้อ + อัตนัย 6 ข้อ (รวม 60 คะแนน)** ครอบคลุม 11 หัวข้อบรรยายจากคณาจารย์ 6 ท่าน ได้แก่ อ.นามรัฐ (ข้อ 1–18 + อัตนัย 1), อ.วรรธนะ (ข้อ 19–23), อ.สุนีย์ (ข้อ 24–28), อ.มุนินทร์ (ข้อ 29–33), อ.ฐิติวรรณ (ข้อ 34–38), อ.สมดุลย์ (ข้อ 39–43 — **เนื้อหาใหม่**!) และ อ.คมสัน (อัตนัย 2–6)
+> ข้อสอบจริงประกอบด้วย **ปรนัย 43 ข้อ + อัตนัย 6 ข้อ (รวม 60 คะแนน)** ครอบคลุม 11 หัวข้อบรรยายจากคณาจารย์ 6 ท่าน ได้แก่ อ.นามรัฐ (ข้อ 1–18 + อัตนัย 1), อ.วรรธนะ (ข้อ 19–23 + ข้อ X), อ.สุนีย์ (ข้อ 24–28), อ.มุนินทร์ (ข้อ 29–33), อ.ฐิติวรรณ (ข้อ 34–38), อ.สมดุลย์ (ข้อ 39–43 — **เนื้อหาใหม่**!) และ อ.คมสัน (อัตนัย 2–6)
 
 > [!NOTE]
-> **ความโปร่งใสด้านแหล่งข้อมูล (Source Transparency)**
-> - ไฟล์ภาพติดต่อ (Contact Sheets) ที่ตรวจสอบเชิงสายตาแล้วครอบคลุม **หน้า 1–20** ของ `02_Performance_Logic.pdf` และ **หน้า 1–20** ของ `03_Posture.pdf`
-> - **หน้า 21–27** ของ `02_Performance_Logic.pdf` และ **หน้า 21–38** ของ `03_Posture.pdf` อยู่นอกเหนือชุด contact sheet ที่เรนเดอร์ จึงอ้างอิงจากไฟล์สกัดข้อความ (`.txt`) เท่านั้น
-> - ไฟล์ `05_Mouth_Mirror.txt` และ `08_Finger_Posture_Note.txt` มีโน้ตลายมือที่ OCR ไม่สมบูรณ์ รายละเอียดที่เสริมจากมาตรฐานสากล (เช่น ประเภทกระจก ISO หรือนิยาม Motion Classes I–V) จะถูกระบุแยกไว้อย่างชัดเจน
+> **ความโปร่งใสด้านแหล่งข้อมูล (Source Transparency — อัปเดตไฟล์กู้คืนใหม่ครบถ้วน)**
+> - **ไฟล์กู้คืนใหม่ที่ผสานแล้ว 100%:**
+>   1. `06_Handpiece_Handout_AjKomsan.pdf` (**57 หน้า**, ไฟล์สไลด์ดิจิทัลต้นฉบับคมชัด — ตรวจทั้งข้อความ `.txt` และ Contact Sheets ครบทั้งหน้า 1–57) เสริมรายละเอียด `VDO`, `Ti-Max` ceramic ball bearings, ชุดเฟือง `Contra-angle`, ช่องต่อ 4 รู (`ท่อลมออก/ท่อลมเข้า/ท่อน้ำ/ท่อ chip air`), วงแหวน `R ↔ F`, สวิตช์เท้า `foot controller` และขั้นตอนล้าง–เป่า–สเปรย์น้ำมันพร้อมภาพเตือนถุงมือ (`p51–56`)
+>   2. `08_Finger_Posture_Slides.ppt` (**38 บล็อกข้อความ** ภาษาไทย/อังกฤษที่สกัดสะอาด) เสริม 4 หน้าที่นิ้วตามสไลด์จริง (`Supporting, Stabilizing, Sensing, Forcing`), การเคลื่อนข้อมือ 4 ทิศ, `FINGER CONTROL` 4 เสาหลัก (`consistency, contact, vector control, straight wrist`), `PREHENSION PATTERN`, `Thumb to nose grip` และ **4 ทิศทางการออกแรงของนิ้ว** (พร้อมมุม `45°` ที่ยืนยันกับภาพจริง)
+> - **ไฟล์ภาพ Contact Sheets อื่นที่ตรวจยืนยันแล้ว:** `02_Performance_Logic.pdf` (p1–20), `03_Posture.pdf` (p1–20), `04_Ergo_MU.pdf` (p9–14), `05_Mouth_Mirror.pdf` (p1–8), `07_Dental_Bur.pdf` (p1–9), `08_Finger_Posture_Note.pdf` (p1–3), `09_Finger_Rest_Control.pdf` (p1–3), `10_Dental_Unit.pdf` (p6, p25–30, p35–36, p38, p40, p44) และ `11_Ergonomic_Lecture_2566.pdf` (p1–5) — ส่วนหน้า 21–27 ของ `02_Performance_Logic` และหน้า 21–38 ของ `03_Posture` อ้างอิงจากข้อความ `.txt` เท่านั้น
+> - **ความต่างที่ตรวจพบและแก้ให้ตรงสไลด์จริง:** (ก) ลำดับ `Sequence for establishing position` บนสไลด์ `11_Ergonomic_Lecture_2566` หน้า 3 เรียง **`MY NONDOMINANT HAND` ก่อน `MY DOMINANT HAND`** (ข) สไลด์ `08_Finger_Posture_Slides` ระบุ `Forcing` เป็น 1 ใน 4 หน้าที่นิ้ว แต่เฉลย `Ans_57_Ergo` Q25 กา **`E. Forcing`** เป็น "สิ่งที่ไม่ใช่หน้าที่ของนิ้ว" — อธิบายแยกไว้ชัดทั้งสองมุมในบทที่ 03
+
+---
+
+## แผนผังลำดับการเรียน (Learning Path)
+
+คู่มือฉบับนี้จัดเรียงแบบ **"งอกเงยความรู้" (Progressive Mastery)** จาก *เหตุผลทางสรีรวิทยา → การจัดท่านั่งและพื้นที่ → เครื่องมือและยูนิต → การคุมนิ้วและสนามสอบจริง* โดยทุกหัวข้อหลักในบทที่ 01–03 แบ่งเป็น 3 ขั้นต่อเนื่อง (`ขั้นที่ 1 ภาพรวม/เหตุผล` → `ขั้นที่ 2 ไล่ขั้นตอน + ภาพสไลด์จริงพร้อมจุดชี้` → `ขั้นที่ 3 ปฏิบัติคลินิก + กับดักข้อสอบ`)
+
+```mermaid
+flowchart LR
+    S1["1. ทำไมต้อง Ergonomics? (MSD, Kyphosis, Scoliosis, Lordosis, MPS & Forward Head 5.4-19.5 kg)"] --> S2["2. จัดท่านั่งและโซน 4 หัตถ์ (Performance Logic, BHOP, Sitstanding 135 deg, Clock 7-12, Supine)"]
+    S2 --> S3["3. เชื่อมต่อเครื่องมือและยูนิต (Mouth Mirror, Handpiece 4-hole, Bur Angles & ISO 6360, Dental Unit 9 ระบบ)"]
+    S3 --> S4["4. คุมนิ้วและจุดวางจริง (Modified Pen Grasp, 4 Force Vectors, Finger Rests, Sextants & Ans_57_Ergo)"]
+```
+
+| ลำดับขั้น | คำถามหลักที่ต้องตอบได้ | บทที่ต้องอ่าน | ภาพสไลด์จริงประจำช่วง |
+| :--- | :--- | :--- | :--- |
+| **ขั้นที่ 1: รู้สาเหตุเจ็บปวด** | ทำไมทันตแพทย์ปวดหลัง–คอ–บ่า (`Microtrauma`, `Kyphosis/Scoliosis/Lordosis`, `SCM/Rhomboid/Iliopsoas`) | **[บทที่ 01](chapters/01_Ergonomics_Performance_Logic_and_Posture.md)** ส่วน 1 และ 4 | 2 ภาพ (`classic_msd_spine`, `forward_head_load`) |
+| **ขั้นที่ 2: วางท่าและโซนทำงาน** | นั่ง `BHOP` อย่างไร ปรับเก้าอี้ผู้ป่วยฟันบน/ฟันล่างต่างกันตรงไหน แบ่งโซน 4 หัตถ์อย่างไร | **[บทที่ 01](chapters/01_Ergonomics_Performance_Logic_and_Posture.md)** ส่วน 2, 3 และ 5 | 3 ภาพ (`patient_positioning`, `sitting_variations`, `four_handed_zones`) |
+| **ขั้นที่ 3: เข้าใจอุปกรณ์คู่กาย** | ใช้กระจกมองปาก ด้ามกรอความเร็วสูง/ต่ำ หัวกรอ (`ISO 6360` + สูตรมุม) และดูแลยูนิต 9 ระบบอย่างไรให้ปลอดภัย | **[บทที่ 02](chapters/02_Mouth_Mirror_Handpiece_Burs_and_Dental_Unit.md)** ส่วน 1–4 | 6 ภาพ (`mirror_indirect_vision`, `airotor_cutaway`, `handpiece_coupler_4hole`, `bur_geometry_angles`, `bur_iso6360_colors`, `dental_unit_parts`) |
+| **ขั้นที่ 4: คุมนิ้วลงคลินิก & ตะลุยข้อสอบ** | จับเครื่องมือ วาง `finger rest` ปรับโคมไฟ และตัดช้อยส์หลอกใน `Ans_57_Ergo` ได้ครบทุกข้ออย่างไร | **[บทที่ 03](chapters/03_Finger_Rests_Instrument_Control_and_Exam_Points.md)** ส่วน 1–6 | 3 ภาพ (`modified_pen_grasp`, `extraoral_finger_rests`, `lighting_patient_posture`) |
 
 ---
 
@@ -38,9 +60,9 @@ flowchart TD
 
 | บทสรุป | เอกสารต้นฉบับที่ครอบคลุม | ช่วงข้อสอบใน `Ans_57_Ergo` | จุดออกสอบเน้นหนัก (High-Yield Focus) |
 | :--- | :--- | :--- | :--- |
-| **[บทที่ 01: Ergonomics, Performance Logic, Posture & MSDs](chapters/01_Ergonomics_Performance_Logic_and_Posture.md)** | `01_Ergonomics`, `02_Performance_Logic` (+ภาพ p1–20), `03_Posture` (+ภาพ p1–20), `04_Ergo_MU`, `11_Ergonomic_Lecture_2566` | ปรนัย ข้อ 1–18, 34–43; อัตนัย ข้อ 2, 3, 4 | นิยาม `ergon/nomos`, Microtrauma, Kyphosis/Scoliosis/Lordosis, Anthropometrics, `Do = care + skill`, Task point, `BHOP`, Clock positions, Supine & `chin-up/chin-down`, Four-handed zones, Forward head load (`5.4 → 14.5 → 19.5 kg`), `SCM`, `Rhomboid`, `Iliopsoas` |
-| **[บทที่ 02: Mouth Mirror, Handpiece, Dental Burs & Unit](chapters/02_Mouth_Mirror_Handpiece_Burs_and_Dental_Unit.md)** | `05_Mouth_Mirror`, `06_Handpiece`, `07_Dental_Bur`, `10_Dental_Unit` | ปรนัย ข้อ 19–23 (+ข้อ X); อัตนัย ข้อ 1, 5, 6 | หน้าที่หลัก 3 ข้อของกระจกมองปาก, High-speed vs Low-speed, Oil lubrication & ข้อห้าม (ห้ามแช่/ห้าม ultrasonic), สูตรคำนวณมุม `Rake + Edge + Clearance = 90°`, `ISO 6360` / `ISO 2157`, 9 ระบบหลักของยูนิต, `Junction Box`, High power suction (`10 CFM / 5 inHg`), การดูแลอ่างบ้วนปากและโคมไฟ, Barrier/PPE |
-| **[บทที่ 03: Finger Rests, Instrument Control & Exam Traps](chapters/03_Finger_Rests_Instrument_Control_and_Exam_Points.md)** | `08_Finger_Posture_Note`, `09_Finger_Rest_Control`, `Ans_57_Ergo` (ฉบับเต็ม) | ปรนัย ข้อ 24–33 + วิเคราะห์จุดหลอกทุกข้อ | Power grip vs Precision pinch, Modified pen grasp vs Standard vs Palm-and-thumb, หน้าที่นิ้ว (Sighting/Supporting/Stabilizing/Sensing vs **Forcing**), จับสั้น (ฟันหน้า) vs จับยาว (ฟันหลัง), Conventional/Cross-arch/Opposite-arch/Finger-on-finger/Extraoral rests, วิเคราะห์เฉลยและ Distractor ของ `Ans_57_Ergo` |
+| **[บทที่ 01: Ergonomics, Performance Logic, Posture & MSDs](chapters/01_Ergonomics_Performance_Logic_and_Posture.md)** | `01_Ergonomics`, `02_Performance_Logic` (+ภาพ p1–20), `03_Posture` (+ภาพ p1–20), `04_Ergo_MU` (+ภาพ p9–14), `11_Ergonomic_Lecture_2566` | ปรนัย ข้อ 1–18, 34–43; อัตนัย ข้อ 2, 3, 4 | นิยาม `ergon/nomos`, Microtrauma, Kyphosis/Scoliosis/Lordosis, Anthropometrics, `Do = care + skill`, Task point, `BHOP`, Clock positions, Supine & `chin-up/chin-down`, Four-handed zones, Forward head load (`5.4 → 14.5 → 19.5 kg`), `SCM`, `Rhomboid`, `Iliopsoas` |
+| **[บทที่ 02: Mouth Mirror, Handpiece, Dental Burs & Unit](chapters/02_Mouth_Mirror_Handpiece_Burs_and_Dental_Unit.md)** | `05_Mouth_Mirror` (+ภาพ p1–8), `06_Handpiece` + **`06_Handpiece_Handout_AjKomsan` (57 หน้า)**, `07_Dental_Bur` (+ภาพ p1–9), `10_Dental_Unit` | ปรนัย ข้อ 19–23 (+ข้อ X); อัตนัย ข้อ 1, 5, 6 | หน้าที่หลัก 3 ข้อของกระจกมองปาก + การมอง 4 ช่อง (ซี่ 17), High-speed vs Low-speed, `Ti-Max` ceramic bearing, 4-hole coupler, Oil lubrication & ข้อห้าม (ห้ามแช่/ห้าม ultrasonic), สูตรคำนวณมุม `Rake + Edge + Clearance = 90°`, `ISO 6360` (`806 314 168 534 014`) + ตารางสี micron, 9 ระบบหลักของยูนิต, `Junction Box`, High power suction (`10 CFM / 5 inHg`), การดูแลอ่างบ้วนปากและโคมไฟ, Barrier/PPE |
+| **[บทที่ 03: Finger Rests, Instrument Control & Exam Traps](chapters/03_Finger_Rests_Instrument_Control_and_Exam_Points.md)** | `08_Finger_Posture_Note` + **`08_Finger_Posture_Slides` (.ppt 38 บล็อก)**, `09_Finger_Rest_Control`, `11_Ergonomic_Lecture_2566`, `Ans_57_Ergo` (ฉบับเต็ม) | ปรนัย ข้อ 24–33 + วิเคราะห์จุดหลอกทุกข้อ | Power grip vs Precision pinch, Modified pen grasp vs Standard vs Palm-and-thumb, `Thumb to nose grip`, หน้าที่นิ้ว (Sighting/Supporting/Stabilizing/Sensing vs **Forcing** + ข้อขัดแย้งสไลด์), `FINGER CONTROL` 4 เสา, 4 ทิศทางการออกแรงนิ้ว (`sagittal` / `45°`), จับสั้น (ฟันหน้า) vs จับยาว (ฟันหลัง), Intraoral/Extraoral rests, วิเคราะห์เฉลยและ Distractor ของ `Ans_57_Ergo` ครบทุกข้อ |
 
 ---
 
@@ -72,7 +94,7 @@ flowchart TD
 | **พนักเก้าอี้ผู้ป่วย — ฟันล่าง (Mandible)** | พนักเก้าอี้ยกขึ้นประมาณ **`15°`** + **`Chin-down`** (จมูกสูงกว่าคาง) + ไฟเหนือ **ศีรษะ** | ปรับคางเงย (`chin-up`) ในฟันล่าง (**จุดหลอก Q33 & Q38!**) | `11_Ergonomic_Lecture_2566` p2; `Ans_57_Ergo` Q33, Q38 |
 | **การหัน/เอียงศีรษะผู้ป่วย** | **ไม่เกิน `45°`** ซ้ายหรือขวา | ปล่อยให้หมอเอียงคอ/บิดตัวแทนการหันศีรษะคนไข้ | `11_Ergonomic_Lecture_2566` p2 |
 | **ความสูงปากผู้ป่วย** | เมื่ออ้าปาก **ต่ำกว่าระดับข้อศอกทันตแพทย์เล็กน้อย** | ปากสูงกว่าศอก → ทำให้หมอต้องยกไหล่/กางแขน | `11_Ergonomic_Lecture_2566` p2 |
-| **High-Speed vs Low-Speed RPM** | High-speed (airotor): **`300,000–500,000 rpm`** (มีน้ำ); Low-speed: **`100–40,000 rpm`** (ไม่มีน้ำ) | สับสนก้าน `FG` (`1.6 mm`, `314`) กับ `RA/CA` (`2.35 mm`, `204`) | `06_Handpiece` p1–2 |
+| **High-Speed vs Low-Speed RPM** | High-speed (airotor): **`300,000–500,000 rpm`** (มีน้ำ); Low-speed: **`100–40,000 rpm`** (ไม่มีน้ำ) | สับสนก้าน `FG` (`1.60 mm`, `314`) กับ `RA/CA` (`2.35 mm`, `204`) | `06_Handpiece_Handout_AjKomsan` p16; `07_Dental_Bur` p9 |
 | **High Power Suction** | ลม **`10 ft³/min (CFM)`**, แรงดูดปลายท่อ **`5 inHg` (นิ้วปรอท)** | ทิ้งของแข็งที่กรองแล้วลงท่อน้ำทิ้งโดยไม่ทำลายเชื้อ | `10_Dental_Unit` p36 |
 
 ---
@@ -97,7 +119,7 @@ flowchart TD
 - [ ] **Q13**: การจัดผู้ป่วยก่อนเอนนอน → นั่ง **ก้นชิดพนักรองหลัง** ก่อนเอนตัว (กันหลังคนไข้ไถล/คอพับ)
 - [ ] **Q20**: คำนวณ **`Edge angle`** เมื่อ `Clearance = 30°`, `Rake = -25°` → `90 - 30 - (-25) =` **`85°`**!
 - [ ] **Q22**: กรอ `occlusal` แคบ `gingival` กว้าง → **`Pear-shaped`** bur (เช่น `#330 / #332`)
-- [ ] **Q25**: ข้อใด **ไม่ใช่** หน้าที่ของนิ้ว → **`Forcing`** (หน้าที่ที่แท้จริง: Sighting, Supporting, Stabilizing, Sensing)
+- [ ] **Q25**: ข้อใด **ไม่ใช่** หน้าที่ของนิ้ว → **`Forcing`** (เฉลยตาม `Ans_57_Ergo`; *เทียบความต่างสไลด์ อ.สุนีย์ ในบทที่ 03!*)
 - [ ] **Q29–Q30**: กรอ **`36 O`** → จับปกติ–ยาวตามตำแหน่งฟันหลัง และ **`rest` บนฟันซี่ข้างเคียงใน arch เดียวกัน (`35 O`)** (ไม่ใช่ `32`!)
 - [ ] **Q32**: การกรอฟันที่ถูกต้อง → **A & C**: `control` นิ้วโดยดึงเข้าหามือ + หัว **`bur` ตั้งฉากกับจุดที่กรอ** (ไม่ใช่ control เฉพาะข้อมือเท่านั้น!)
 - [ ] **Q33**: ข้อใด **ไม่ถูกต้อง** → *"ผู้ป่วยควรเงยหน้าเสมอ ไม่ว่าจะวางอุปกรณ์ตำแหน่งไหน"* (ผิด! ฟันล่างต้อง `chin-down`)
@@ -107,7 +129,7 @@ flowchart TD
 
 > [!TIP]
 > **ลำดับการอ่านทบทวนแนะนำ (Exam Study Flow)**
-> 1. อ่านตาราง Cheat-Sheet ด้านบนให้แม่นตัวเลขทุกตัว (`15°`, `20°`, `30°`, `45°`, `60°`, `L3`, `7:00–12:00`, `10 CFM / 5 inHg`)
-> 2. เก็บบทที่ 01 เน้น **ภาพจาก `02_Performance_Logic` และ `03_Posture`** + หัวข้อใหม่อ.สมดุลย์ (`SCM / Rhomboid / Iliopsoas`)
-> 3. เก็บบทที่ 02 เน้น **สูตร `Edge angle`**, **`ISO 6360 / 2157`**, **Handpiece maintenance**, และ **9 ระบบยูนิต**
-> 4. ปิดท้ายด้วยบทที่ 03 ลุยข้อ **`Ans_57_Ergo` + Distractor Analysis** ทุกข้อ
+> 1. อ่าน `แผนผังลำดับการเรียน` และตาราง Cheat-Sheet ด้านบนให้แม่นตัวเลขทุกตัว (`15°`, `20°`, `30°`, `45°`, `60°`, `L3`, `7:00–12:00`, `10 CFM / 5 inHg`)
+> 2. เก็บบทที่ 01 เน้น **ภาพจริง 5 ภาพ** (`MSD spine`, `Ideal patient positioning`, `Sitting variations`, `4-handed zones`, `Forward head 5.4→19.5 kg`) + หัวข้อใหม่อ.สมดุลย์ (`SCM / Rhomboid / Iliopsoas`)
+> 3. เก็บบทที่ 02 เน้น **ภาพจริง 6 ภาพ** + **`06_Handpiece_Handout_AjKomsan`**, **สูตร `Edge angle`**, **`ISO 6360` (`806 314 168 534 014`)**, **Handpiece maintenance**, และ **9 ระบบยูนิต**
+> 4. ปิดท้ายด้วยบทที่ 03 เน้น **ภาพจริง 3 ภาพ** + **`08_Finger_Posture_Slides` (4 เสา, 4 ทิศทางแรง)** และลุยข้อ **`Ans_57_Ergo` + Distractor Analysis** ทุกข้อ

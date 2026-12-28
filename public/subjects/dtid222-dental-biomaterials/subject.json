@@ -3,8 +3,8 @@
   "code": "DTID222",
   "monogram": "BM",
   "title": "Dental Biomaterials (Exam 1)",
-  "subtitle": "Properties, Polymers, Alginate & Agar, Elastomeric Impressions, Dental Gypsum & Dental Waxes",
-  "description": "สรุปเข้ม DTID222 Exam 1 (Midterm) ครบทุกไฟล์ที่สกัดได้จาก Drive: สมบัติทั่วไปของทันตวัสดุ (อ.ชูชัย), พอลิเมอร์และอะคริลิกเรซิน (อ.วิชญ), วัสดุพิมพ์ปาก Hydrocolloid (Alginate & Agar) และ Elastomers (อ.อมรรัตน์), ยิปซัมทางทันตกรรม (Gypsum_1, 3, 6), ขี้ผึ้งทางทันตกรรม (ISO 15854) พร้อมวิเคราะห์จุดหลอกและตัวลวงจากข้อสอบเก่า Ans_57_Dent_Mat_1 ครบ 56 ข้อ",
+  "subtitle": "Properties, Polymers, Alginate & Agar, Elastomeric Impressions, Dental Gypsum (1–6) & Dental Waxes",
+  "description": "สรุปเข้ม DTID222 Exam 1 (Midterm) แบบทีละขั้น (งอกเงยความรู้) พร้อมภาพสไลด์จริง 14 ภาพ ครบทุกไฟล์ใน Drive: สมบัติทั่วไปของทันตวัสดุ (อ.ชูชัย), พอลิเมอร์และอะคริลิกเรซิน (อ.วิชญ), วัสดุพิมพ์ปาก Hydrocolloid (Alginate & Agar) และ Elastomers (อ.อมรรัตน์ + ตาราง Craig 13th ed.), ยิปซัมทางทันตกรรมครบทั้ง 6 ชุด (Gypsum_1–6 + มาตรฐาน ISO 6873:2013), ขี้ผึ้งทางทันตกรรม (ISO 15854:2005), ภาพรวมตำราทันตชีววัสดุศาสตร์พื้นฐาน 1 (ม.มหิดล) และวิเคราะห์จุดหลอกข้อสอบเก่า Ans_57_Dent_Mat_1 ครบ 56 ข้อ",
   "year": "Year 2",
   "term": "Term 2 (Midterm)",
   "accentHue": 205,
@@ -25,6 +25,7 @@
     "PVS",
     "Polyether",
     "Dental Gypsum",
+    "ISO 6873",
     "Dental Waxes",
     "ISO 21563",
     "ISO 4823",
@@ -40,7 +41,7 @@
   "docOverrides": {
     "master-guide.md": {
       "id": "master-guide",
-      "shortTitle": "Master Guide (แผนผังสอบ & เทียบข้ามวัสดุ)",
+      "shortTitle": "Master Guide (แผนผังเรียน & เทียบข้ามวัสดุ)",
       "group": "Core Overview",
       "badge": "MAIN",
       "order": 1
@@ -59,7 +60,7 @@
     },
     "chapters/03_Dental_Gypsum_and_Dental_Waxes.md": {
       "id": "ch03_Gypsum_Waxes",
-      "shortTitle": "Dental Gypsum, Waxes & Past-Exam Traps",
+      "shortTitle": "Dental Gypsum (1–6), Waxes & Past-Exam Traps",
       "badge": "03",
       "order": 3
     }

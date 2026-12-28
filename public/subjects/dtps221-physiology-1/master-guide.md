@@ -1,12 +1,30 @@
 # DTPS221 Physiology I — Master Guide
 
-คู่มือภาพรวมรายวิชา **DTPS221 Physiology for Dental Students I (Year 2, Term 2 — Midterm)** รวบรวมแก่นกลไกจากสไลด์บรรยายทั้ง 8 ไฟล์ (**Cell Membrane & Osmosis**, **Membrane Potential**, **Membrane Transport**, **Nerve**, **Synaptic & Junctional Transmission**, **Muscle Physiology**, **Autonomic Nervous System in Dentistry**, **Reflexes**) และแนวข้อสอบรุ่นพี่ **`Ans_57_PhysioI.txt`** พร้อมสมการคำนวณ ตารางตัวรับ (Receptors) และจุดดักข้อสอบครบในหน้าเดียว
+คู่มือภาพรวมรายวิชา **DTPS221 Physiology for Dental Students I (Year 2, Term 2 — Midterm)** ฉบับอัปเกรดแบบ **“งอกเงยความรู้” (Progressive Step-by-Step)** รวบรวมแก่นกลไกจากสไลด์บรรยายครบทุกชุด — รวมถึงไฟล์ที่กู้คืนเพิ่ม **`00_Intro_Medical_Physiology`** *(หน้าคั่นเปิดรายวิชา 1 หน้า: Introductory to Medical Physiology)* และ **`01b_Slide_1`** *(สไลด์คำบรรยาย Cell Membrane & Osmosis ฉบับมีเลกเชอร์โน้ตเต็ม 55 หน้า: เสริม Revised Starling/EGL, Stokes–Einstein, ตารางสัดส่วน Protein/Lipid, Leaflet asymmetry, Flippase/Scramblase, ตารางไอออน mEq/L และทิศทางการไหลของของเหลวในท่อเนื้อฟัน)* — พร้อม **ภาพสไลด์จริงความคมชัดสูง 14 ภาพ** ที่ชี้จุดสำคัญควบคู่ทีละขั้น และแนวข้อสอบรุ่นพี่ **`Ans_57_PhysioI.txt`** ครบทุกข้อ
+
+---
+
+## แผนผังลำดับการเรียน (Learning Path)
+
+เพื่อให้เข้าใจสรีรวิทยาแบบ **“งอกเงยความรู้จากศูนย์สู่คลินิก”** แนะนำให้อ่านเรียงจากระดับเยื่อหุ้มเซลล์ → สัญญาณประสาทและไซแนปส์ → กล้ามเนื้อ ระบบประสาทอัตโนมัติ และรีเฟล็กซ์ โดยแต่ละบทจะพาไล่ **ขั้นที่ 1 (ภาพรวม/พื้นฐาน)** → **ขั้นที่ 2 (กลไก+ภาพสไลด์+สมการ)** → **ขั้นที่ 3 (คลินิกทันตกรรม+จุดหลอกข้อสอบ)**
+
+```mermaid
+flowchart LR
+    S0["ขั้นที่ 0: ปูพื้นฐานรายวิชา (00_Intro_Medical_Physiology)"] --> S1["บทที่ 1: Cell Membrane, Osmosis, Transport & Potential (5 ภาพสไลด์จริง)"]
+    S1 --> S2["บทที่ 2: Nerve, Action Potential & Synaptic Transmission (5 ภาพสไลด์จริง)"]
+    S2 --> S3["บทที่ 3: Muscle Physiology, ANS & Reflexes + Ans_57 (4 ภาพสไลด์จริง)"]
+```
+
+| ลำดับ | บทเรียน (Chapter) | แหล่งสไลด์ที่รวม | จำนวนภาพสไลด์จริง | แก่นที่ “ต่อยอด” ไปยังบทถัดไป |
+| :---: | :--- | :--- | :---: | :--- |
+| **1** | **Ch 01 (`ch01_Membrane_Potential`)** Cell Membrane, Osmosis, Transport & Potential | `01_Cell_Membrane_Osmosis_2025` + **`01b_Slide_1`** + `02_Membrane_Potential` + `03_Membrane_Transport_2022` | **5 ภาพ** | ความต่างศักย์ขณะพัก (**RMP**) และ **Ion gradients** ที่สร้างโดย $\text{Na}^+\text{-K}^+$ ATPase คือ “แบตเตอรี่” ที่จุดชนวน AP ในบทที่ 2 |
+| **2** | **Ch 02 (`ch02_Nerve_Synapse`)** Nerve, Action Potential & Synaptic Transmission | `04_Nerve` + `05_Synaptic_Transmission_2024` + `02_Membrane_Potential` + `06_Muscle` (p.8) | **5 ภาพ** | **AP**, **Saltatory conduction**, **SNARE exocytosis**, **NMJ**, และ **Pain pathway (Medullary Dorsal Horn)** คือสะพานส่งคำสั่งไปกล้ามเนื้อและรีเฟล็กซ์ในบทที่ 3 |
+| **3** | **Ch 03 (`ch03_Muscle_ANS_Reflex`)** Muscle Physiology, ANS & Reflexes (+ `Ans_57`) | `06_Muscle` + `07_ANS_2025` + `08_Reflexes_2025` + **`Ans_57_PhysioI`** (Q1–Q23 & Essays 1–3) | **4 ภาพ** | รวมทุกบทเข้าสู่ **การหดตัวของกล้ามเนื้อ 3 ชนิด**, **ANS receptor ในทันตกรรม**, **Reflex arc 4 เส้นทาง** และวิเคราะห์ตัวหลอกข้อสอบเก่าครบทุกข้อ |
 
 > [!IMPORTANT]
-> **โครงสร้างบทเรียนทั้ง 3 บทในชุดสรุปนี้**
-> - **Ch 01 (`ch01_Membrane_Potential`)**: `01_Cell_Membrane_Osmosis_2025` + `02_Membrane_Potential` + `03_Membrane_Transport_2022` — Fluid Mosaic Model, Lipid rafts, Fick's law, Osmosis / van 't Hoff / Starling / Osmolarity vs Tonicity, Passive & Active transport (Na⁺-K⁺ ATPase, SGLT, NKCC2, NCC, NHE, NCX), Vesicular transport, Nernst & GHK equations, RMP genesis, Hyperkalemia และ **ตัวอย่างโจทย์คำนวณครบ 6 รูปแบบ**
-> - **Ch 02 (`ch02_Nerve_Synapse`)**: `04_Nerve` + `05_Synaptic_Transmission_2024` — Neuron & Glia, Axonal transport (kinesin/dynein), Graded vs Action Potential, Voltage-gated Na⁺/K⁺ channels, ARP vs RRP, Strength–Duration (Rheobase/Chronaxie), Saltatory conduction & MS, Erlanger–Gasser / Lloyd fiber classification, Local anesthetics / TTX, Electrical vs Chemical synapses, SNARE & Clostridial toxins, EPSP/IPSP & Summation, **กลไกปวดฟันใน Medullary Dorsal Horn (อัตนัยข้อ 2!)**, และ NMJ / Myasthenia Gravis
-> - **Ch 03 (`ch03_Muscle_ANS_Reflex`)**: `06_Muscle` + `07_ANS_2025` + `08_Reflexes_2025` + **เฉลยวิเคราะห์ตัวหลอก `Ans_57_PhysioI` ครบทุกข้อ (ปรนัย 23 ข้อ + อัตนัย 3 ข้อ)** — Skeletal / Cardiac / Smooth EC coupling, Cross-bridge cycle, Length–tension & Force–velocity, Pacemaker vs Non-pacemaker AP, Sympathetic vs Parasympathetic, Cholinergic/Adrenergic receptors & dental correlations, Reflex pathways (Stretch / GTO / Withdrawal / Crossed Extensor), และ UMN vs LMN lesion signs
+> **สรุปขอบเขตสไลด์ที่เพิ่มเข้ามาใหม่ในฉบับอัปเกรด**
+> - **`00_Intro_Medical_Physiology` (1 หน้า):** เป็นหน้าปกคั่นหัวข้อรายวิชา *“Introductory to Medical Physiology”* ไม่มีเนื้อหาคำบรรยายหรือไดอะแกรมเพิ่มเติม
+> - **`01b_Slide_1` (55 หน้า):** เป็นชุดสไลด์ *Cell Membrane & Osmosis* ของ อ.สวิช เย็นประสิทธิ์ ฉบับพร้อมโน้ตบรรยาย/ลายมือ ซึ่งให้ข้อมูลเสริมสำคัญจากฉบับคลีน (`01_Cell_Membrane_Osmosis_2025`, 48 หน้า) ได้แก่ **Protein/Lipid ratio table (p.7)**, **Flippase/Scramblase & diffusion timescales (p.15)**, **Membrane leaflet asymmetry (p.16)**, **Ergosterol ในเชื้อรา (p.17)**, **Selectin/Integrin, Chondroitin 6-sulfate/Dermatan sulfate & *Mutans Streptococci* (p.19–21)**, **Stokes–Einstein equation & Relative Permeability Scale (p.25)**, **Capillary Fluid Exchange ตัวเลข +11 / -9 mmHg (p.33)**, **Classical vs Revised Starling Principle / Endothelial Glycocalyx (p.34)**, **Inward vs Outward dentinal fluid flow (p.43–44)**, **ตาราง Ionic Composition mEq/L (p.46)** และรายละเอียดแล็บ `DTPS 223` (`p.53–54`) — บรรจุครบใน **Ch 01** พร้อมภาพ `ch01_revised_starling_egl.webp`!
 
 ---
 
@@ -16,8 +34,8 @@
 
 | หัวข้อ (Lecture Topic) | อาจารย์ผู้สอน | รูปแบบที่ออกบ่อย | จุดเน้นความจำ & Keyword สำคัญ |
 | :--- | :--- | :--- | :--- |
-| **1. Cell Membrane & Osmosis** | อ.สวิช (Aj. Swit) | ปรนัย 4 ข้อ | Fluid mosaic, integral protein ("TRACIE"), carbohydrate/glycocalyx (immune), Fick's law & partition coefficient ($\beta$), osmosis vs tonicity, 1.8% urea trap, Starling/edema, Brännström theory |
-| **2. Membrane Transport** | อ.ดุจมณี (Aj. Dutmanee) | ปรนัย | Simple vs facilitated diffusion (saturation/specificity/competition), primary vs secondary active (NKCC2, NCC, SGLT, NHE, NCX), epithelial polarity (paracellular/tight junction vs transcellular), aldosterone/ENaC, clathrin/dynamin endocytosis |
+| **1. Cell Membrane & Osmosis** | อ.สวิช (Aj. Swit) | ปรนัย 4 ข้อ | Fluid mosaic, integral protein ("TRACIE"), carbohydrate/glycocalyx (immune), Fick's law & partition coefficient ($\beta$), Stokes–Einstein, osmosis vs tonicity, 1.8% urea trap, Classical vs Revised Starling/EGL & edema, Brännström theory (inward/outward) |
+| **2. Membrane Transport** | อ.ดุจมณี (Aj. Dutmanee) | ปรนัย | Simple vs facilitated diffusion (saturation/specificity/competition, GLUT1–4), primary vs secondary active (NKCC2/loop diuretics, NCC/thiazide, SGLT, NHE, NCX), epithelial polarity (paracellular/tight junction vs transcellular), aldosterone/ENaC blockers, clathrin/dynamin endocytosis |
 | **3. Membrane Potential** | อ.ดุจมณี (Aj. Dutmanee) | ปรนัย | Nernst equation, K⁺ leak channels, Na⁺-K⁺ ATPase (<10% direct electrogenic), hyperkalemia vs hypokalemia (ECF K⁺ change → hyper/depolarization), lidocaine size rule |
 | **4. Nerve** | อ.ขนิษฐา (Aj. Kanittha) | **ปรนัย + อัตนัย 1 ข้อ** | **วาดกราฟ Action Potential** (แกน X/Y, activation vs inactivation gate, ARP/RRP, all-or-none), axonal transport (kinesin/dynein), initial segment vs dendrite vs axon, Erlanger–Gasser fiber speed (C ช้าสุด), saltatory conduction & MS |
 | **5. Synaptic & Junctional Transmission** | อ.ขนิษฐา (Aj. Kanittha) | **ปรนัย + อัตนัย 1 ข้อ** | Electrical synapse (connexon/gap junction) vs Chemical synapse, **กลไกส่งสัญญาณปวดฟัน (Glutamate + Substance P + AMPA/NMDA/NK1 ที่ medullary dorsal horn)**, SNARE/botulinum/tetanus, NMJ & Myasthenia gravis |
@@ -59,7 +77,7 @@ flowchart TD
 > **วิธีมองภาพรวม DTPS221 ใน 30 วินาที**
 > 1. **Na⁺-K⁺ ATPase คือหัวใจของทุกบท:** สร้างความต่างศักย์ (RMP) + ขับเคลื่อน Secondary active transport (SGLT, NKCC2, NCC, NHE, NCX) + ป้องกันเซลล์บวม
 > 2. **Ca²⁺ คือสวิตช์หลักของทั้งระบบ:** นอกเซลล์สูง (stabilize เมมเบรนประสาท) → ไหลเข้าปลายแอกซอนเพื่อปล่อย NT (SNARE) → ปลดล็อกกล้ามเนื้อทุกชนิด (Troponin C ในลาย/หัวใจ, Calmodulin ในเรียบ) → จุดชนวน AP ของ SA node
-> 3. **ทุกบทจบที่ "คลินิกทันตกรรม":** Hydrodynamic pain (Aδ), Hot tooth & Lidocaine block (Nav), Medullary dorsal horn pain (Glu/SP), Epinephrine ในยาชา (α₁ hemostasis vs β₁ tachycardia), Xerostomia (M₃ vs α/β), Self-strangulation ในโพรงประสาทฟัน, และ Vasovagal syncope
+> 3. **ทุกบทจบที่ “คลินิกทันตกรรม”:** Hydrodynamic pain (Aδ), Hot tooth & Lidocaine block (Nav), Medullary dorsal horn pain (Glu/SP), Epinephrine ในยาชา (α₁ hemostasis vs β₁ tachycardia), Xerostomia (M₃ vs α/β), Self-strangulation ในโพรงประสาทฟัน, และ Vasovagal syncope
 
 ---
 
@@ -68,11 +86,13 @@ flowchart TD
 | สมการ (Equation) | สูตรคำนวณ (KaTeX) | ค่าคงที่ / เงื่อนไขสำคัญ | ใช้เมื่อไร / จุดหลอก |
 | :--- | :--- | :--- | :--- |
 | **Fick's First Law (Porous)** | $J = -D \cdot A \cdot \frac{\Delta C}{\Delta x}$ | $J$ = flux (mol/s), $D$ = diffusion coeff., $A$ = area, $\Delta x$ = thickness | ระยะทาง ($\Delta x$) ยิ่งหนา ยิ่งแพร่ช้า; $\Delta C$ ยิ่งมาก ยิ่งแพร่เร็ว |
+| **Stokes–Einstein Equation** | $D = \frac{kT}{6\pi\eta r}$ | $k = 1.38\times 10^{-23}$, $r$ = radius, $\eta$ = viscosity, $T$ = Kelvin | จาก `01b_Slide_1` p.25: โมเลกุลใหญ่ ($r\uparrow$) หรือตัวกลางหนืด ($\eta\uparrow$) → $D\downarrow$ |
 | **Modified Fick's Law (Lipid)** | $\frac{J}{A} = -P \cdot \Delta C, \quad P = \frac{\beta \cdot D}{\Delta x}$ | $\beta = \frac{[\text{A}]_{\text{octanol}}}{[\text{A}]_{\text{water}}}$ (Partition coeff.) | $\beta > 1$ = ชอบไขมัน แพร่ผ่านเมมเบรนได้ดี (ไม่มีขั้ว) |
 | **Osmolarity / Osmolality** | $\text{Osm} = i \times C$ | Glucose/Urea: $i = 1$; NaCl: $i_{\text{ideal}} = 2$ (real $1.86\text{–}1.88$) | คำนวณรวมอนุภาค **ทั้งหมด** (ทั้งผ่านได้และผ่านไม่ได้) — ไม่ขึ้นกับเมมเบรน |
 | **van 't Hoff Law** | $\pi = iCRT$ | $R = 0.082\text{ L}\cdot\text{atm/mol}\cdot\text{K}$, $T$ = Kelvin ($^\circ\text{C} + 273.15$) | แรงดึงน้ำสูงสุดเมื่อตัวถูกละลายผ่านไม่ได้ ($\sigma = 1$) |
 | **Modified van 't Hoff (Tonicity)** | $\pi_{\text{eff}} = iC\sigma RT$ | $\sigma = 0$ (Urea), $0 < \sigma < 1$, $\sigma = 1$ (Albumin) | **Tonicity** = $iC\sigma$ คิดเฉพาะตัวถูกละลายที่ผ่านเมมเบรน **ไม่ได้** เท่านั้น! |
-| **Starling's Equation** | $J_{\text{CAP}} = L_p \left[(P_{\text{CAP}} - P_{\text{IF}}) - \sigma(\pi_{\text{CAP}} - \pi_{\text{IF}})\right]$ | NFP $> 0$ = filtration ออกนอกหลอดเลือด | $\pi_{\text{CAP}}$ ลด (เช่น โรคตับ/ไต/ขาดสารอาหาร) → NFP เพิ่ม → **Edema** |
+| **Classical Starling's Equation** | $J_{\text{CAP}} = L_p \left[(P_{\text{CAP}} - P_{\text{IF}}) - \sigma(\pi_{\text{CAP}} - \pi_{\text{IF}})\right]$ | NFP $> 0$ = filtration ออกนอกหลอดเลือด | $\pi_{\text{CAP}}$ ลด (เช่น โรคตับ/ไต/ขาดสารอาหาร) → NFP เพิ่ม → **Edema** |
+| **Revised Starling (Glycocalyx)** | $J_v = K_f \left[(P_c - P_i) - \sigma(\pi_c - \pi_g)\right]$ | $\pi_g$ = sub-glycocalyx oncotic pressure (`01b_Slide_1` p.34) | **“No venous reabsorption rule”** — น้ำใน IF ถูกดูดกลับ **~100% ทางท่อน้ำเหลือง**! |
 | **Nernst (Electrochemical Cell)** | $E_{\text{cell}} = E^0 - \frac{RT}{nF}\ln Q = E^0 - \frac{0.0592}{n}\log_{10} Q$ | ที่ $25^\circ\text{C}$ ($298\text{ K}$); $R = 8.314$, $F = 96{,}485$ | ไม่ใส่ของแข็ง (s) ในค่า $Q$ |
 | **Nernst (Physiological Ion)** | $E_X = \frac{RT}{zF}\ln\frac{[X]_o}{[X]_i} \approx \frac{61.5}{z}\log_{10}\frac{[X]_o}{[X]_i}$ | ที่ $37^\circ\text{C}$ ($310\text{ K}$); (ที่ $25^\circ\text{C}$ ใช้ $59.2$) | $E_{K^+} \approx -90\text{ ถึง } -94\text{ mV}$, $E_{Na^+} \approx +60\text{ ถึง } +65\text{ mV}$, $E_{Cl^-} \approx -70\text{ mV}$ |
 | **GHK Equation** | $V_m = 61.5\log_{10}\frac{P_K[K^+]_o + P_{Na}[Na^+]_o + P_{Cl}[Cl^-]_i}{P_K[K^+]_i + P_{Na}[Na^+]_i + P_{Cl}[Cl^-]_o}$ | สังเกต **$\text{Cl}^-$ สลับ $i$ ขึ้นบน, $o$ ลงล่าง!** | RMP จริงขึ้นกับไอออนที่มีค่า $P$ สูงสุด (ขณะพัก $P_K \gg P_{Na}$ ~100 เท่า) |
@@ -107,7 +127,7 @@ flowchart TD
 
 ## 5. Rapid `Ans_57_PhysioI` Pre-Exam Checklist
 
-ตารางเช็กเร็ว 100% จากข้อสอบเก่า DTMU57 (รายละเอียดวิเคราะห์ตัวหลอกครบทุกข้ออยู่ใน **Chapter 03 Section 5**):
+ตารางเช็กเร็ว 100% จากข้อสอบเก่า DTMU57 (รายละเอียดวิเคราะห์ตัวหลอกครบทุกข้ออยู่ใน **Chapter 03 Section 4**):
 
 | ข้อ | โจทย์สั้น (`Ans_57_PhysioI`) | คำตอบที่ถูกต้อง | กฎจำบรรทัดเดียว |
 | :---: | :--- | :--- | :--- |
@@ -129,8 +149,8 @@ flowchart TD
 | **Q19** | คลายกล้ามเนื้อเรียบหลอดลมผ่าน receptor ใด | **B (Beta — β₂)** | $\beta_2$ ($G_s$) → $\uparrow$ cAMP → Bronchodilation |
 | **Q20** | ยับยั้ง autonomic ganglion (ทั้ง Symp & Parasymp) | **C (Nicotinic — $N_n$)** | ทุก preganglionic fiber ทั้งสองระบบหลั่ง ACh จับ **$N_n$** |
 | **Q21** | NE หลั่งจากปลาย Symp โดยตรง เซลล์แรกคืออะไร | **C (Preganglionic sympathetic fiber)** *(ดูข้อควรระวัง wording!)* | Postganglionic หลั่ง NE; **เซลล์ตัวแรก** ที่ส่งมาสั่งคือ Preganglionic symp! |
-| **Q22** | ยาระงับ autonomic เฉพาะเจาะจง ไม่กระตุ้นโดยตรง | **C/D/A — ต้องดูโจทย์เต็ม** | ดูการจับคู่ agonist/antagonist และ Indirect blocker ใน Ch 03 Section 5 |
+| **Q22** | ยาระงับ autonomic เฉพาะเจาะจง ไม่กระตุ้นโดยตรง | **C/D/A — ต้องดูโจทย์เต็ม** | ดูการจับคู่ agonist/antagonist และ Indirect blocker ใน Ch 03 Section 4 |
 | **Q23** | Hyperthyroidism เกี่ยวข้องกับ receptor ใด | **C (Beta receptor)** | Thyroid hormone (T3/T4) **upregulate $\beta_1$-receptors** → ใจสั่น/ชีพจรเร็ว |
-| **อัตนัย 1** | วาดกราฟ AP + membrane potential & permeability | ครบแกน X/Y, $m/h$ gates, ARP/RRP, All-or-none | ดูสคริปต์วาดครบคะแนนเต็มใน **Ch 02 Section 2.3** |
-| **อัตนัย 2** | Pain impulse: NT, primary receptor, กลไก | **Glutamate + Substance P** (AMPA/NMDA/NK1) | ดูกลไก 5 ข้อใน **Medullary Dorsal Horn** (**Ch 02 Section 4.4**) |
-| **อัตนัย 3** | เลือกเหตุการณ์ 1 ข้อ แล้ววาด/อธิบาย reflex pathway | Stretch / GTO / Withdrawal + Crossed Extensor | ดูไดอะแกรมพร้อมเขียนตอบทั้ง 4 เส้นทางใน **Ch 03 Section 3.4** |
+| **อัตนัย 1** | วาดกราฟ AP + membrane potential & permeability | ครบแกน X/Y, $m/h$ gates, ARP/RRP, All-or-none | ดูสคริปต์วาดครบคะแนนเต็ม + ภาพจริงใน **Ch 02 Section 2** |
+| **อัตนัย 2** | Pain impulse: NT, primary receptor, กลไก | **Glutamate + Substance P** (AMPA/NMDA/NK1) | ดูกลไก 5 ข้อใน **Medullary Dorsal Horn** + ภาพจริงใน **Ch 02 Section 4** |
+| **อัตนัย 3** | เลือกเหตุการณ์ 1 ข้อ แล้ววาด/อธิบาย reflex pathway | Stretch / GTO / Withdrawal + Crossed Extensor | ดูไดอะแกรมพร้อมเขียนตอบทั้ง 4 เส้นทาง + ภาพจริงใน **Ch 03 Section 3** |
