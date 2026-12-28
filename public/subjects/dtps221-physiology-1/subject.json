@@ -4,7 +4,7 @@
   "monogram": "P1",
   "title": "Physiology I",
   "subtitle": "Cell Membrane, Osmosis, Transport, Membrane Potential, Nerve, Synaptic Transmission, Muscle, ANS & Reflexes",
-  "description": "สรุปเข้ม DTPS221 Physiology for Dental Students I (Year 2, Term 2 — Midterm) ครบทั้ง 8 เลกเชอร์ (Cell Membrane & Osmosis, Membrane Potential, Membrane Transport, Nerve, Synaptic & Junctional Transmission, Muscle Physiology, ANS in Dentistry, Reflexes) พร้อมโจทย์คำนวณ Nernst/GHK/Fick/Osmolarity/Starling แผนภาพ Mermaid, ตารางเปรียบเทียบ และเฉลยจับจุดหลอกข้อสอบเก่า Ans_57_PhysioI ครบทุกข้อ",
+  "description": "สรุปเข้ม DTPS221 Physiology for Dental Students I (Year 2, Term 2 — Midterm) รูปแบบไล่ขั้นงอกเงยความรู้ พร้อมภาพสไลด์จริง 14 ภาพ (Side-by-Side Walkthrough) ครอบคลุมสไลด์บรรยายหลักทั้งหมดรวมถึงไฟล์เสริม 00_Intro_Medical_Physiology และ 01b_Slide_1 (Revised Starling/EGL, Stokes–Einstein, Ionic Composition Table), โจทย์คำนวณครบ 6 รูปแบบ, แผนภาพ Mermaid, ตารางเปรียบเทียบ และเฉลยจับจุดหลอกข้อสอบเก่า Ans_57_PhysioI ครบทุกข้อ (Q1–Q23 & อัตนัย 1–3)",
   "year": "Year 2",
   "term": "Term 2 (Midterm)",
   "accentHue": 192,
@@ -16,6 +16,7 @@
     "Cell Membrane",
     "Osmosis",
     "Tonicity",
+    "Revised Starling",
     "Membrane Transport",
     "Membrane Potential",
     "Nernst Equation",
@@ -38,7 +39,7 @@
   "docOverrides": {
     "master-guide.md": {
       "id": "master-guide",
-      "shortTitle": "Master Guide (แผนที่สรีรวิทยา & Cheat-Sheet)",
+      "shortTitle": "Master Guide (แผนที่เรียน & Cheat-Sheet)",
       "group": "Core Overview",
       "badge": "MAIN",
       "order": 1

@@ -1,7 +1,27 @@
 # DTMS221 Dental Occlusion — Master Exam Guide & Rapid Checklist
 
 > [!IMPORTANT]
-> **โครงสร้างข้อสอบจริง (`Ans_57_Occlu` — ปีการศึกษา 2/2568, DTMU57):** ข้อสอบปรนัย **59 ข้อ (60 คะแนน)** มีข้อพิเศษแบบเลือกตอบได้มากกว่า 1 ข้อ (ตอบผิดติดลบ!) 1 ข้อ (Q19: การสบฟัน Cusp Placement) คะแนนกระจายสูงที่สุดอยู่ที่ **กลุ่ม อ.สุนี (Q1–19)** และ **กลุ่ม Determinants / Concepts / TFO (Q40–55)** ตามด้วย **กลุ่ม อ.ธัช (Q24–35)** ดังนั้นต้องแม่นทั้ง **กลไก 3 มิติของ TMJ**, **ตาราง Determinants**, และ **การเชื่อมโยงคลินิก TFO + Articulator/Facebow**
+> **โครงสร้างข้อสอบจริง (`Ans_57_Occlu` — ปีการศึกษา 2/2568, DTMU57):** ข้อสอบปรนัย **59 ข้อ (60 คะแนน)** มีข้อพิเศษแบบเลือกตอบได้มากกว่า 1 ข้อ (ตอบผิดติดลบ!) 1 ข้อ (Q19: การสบฟัน Cusp Placement) คะแนนกระจายสูงที่สุดอยู่ที่ **กลุ่ม อ.สุนี (Q1–19)** และ **กลุ่ม Determinants / Concepts / TFO (Q40–55)** ตามด้วย **กลุ่ม อ.ธัช (Q24–35)**
+>
+> **อัปเกรดฉบับสมบูรณ์:** บูรณาการครบทั้ง **14 เลกเชอร์หลัก**, ข้อสอบเก่า `Ans_57_Occlu`, คลังแบบฝึกหัด **`Practice_Questions_SelfMade`** และ **ทั้ง 13 ชุด `Quiz_Assignment_24_2`** (รวม 65 ข้อเฉพาะจากนักศึกษารุ่น 67 ไทยและ Inter) พร้อม **ภาพสไลด์จริง 16 ภาพ** แบบชี้จุดทีละขั้นตามแนวคิด **"งอกเงยความรู้"**
+
+---
+
+## แผนผังลำดับการเรียน (Learning Path)
+
+```mermaid
+flowchart LR
+    S1["1. Ch.01: TMJ, Kinesiology and Topography"] --> S2["2. Ch.02: Articulators, Facebow and Jaw Records"]
+    S2 --> S3["3. Ch.03: Cusp Placement, Schemes and Determinants"]
+    S3 --> S4["4. Ch.04: Neurophysiology, Variations and TFO"]
+```
+
+| ลำดับ | บทเรียน | แก่นความรู้ที่ต่อยอดจากบทก่อนหน้า | จำนวนภาพสไลด์จริง |
+| :---: | :--- | :--- | :---: |
+| **1** | **Ch.01 — Functional Anatomy, Kinesiology & Oral Topography** | เริ่มจากกายวิภาค TMJ 2 ห้อง → แกนหมุน 3 แกน → Posselt's envelope & Bennett → โค้งสบฟัน (Spee, Wilson, Monson) และ Dempster (1963) | **4 ภาพ** |
+| **2** | **Ch.02 — Articulators, Facebow & Jaw Relation Records** | จำลองกลศาสตร์จาก Ch.01 ลงเครื่องมือ: Arcon vs Non-arcon → Arbitrary vs Kinematic Facebow → บันทึก CR/MIP/Check-bite & สูตร Hanau | **4 ภาพ** |
+| **3** | **Ch.03 — Cusp Placement, Occlusal Concepts & Determinants** | ออกแบบรูปร่างฟันจากกลศาสตร์: Stamp vs Shearing / Stopper vs Equalizer / BULL-MUDL → 5 Occlusal Schemes → Vertical & Horizontal Determinants → Hanau's Quint | **5 ภาพ** |
+| **4** | **Ch.04 — Neurophysiology, Variations & Trauma from Occlusion** | ควบคุมด้วยระบบประสาท (Muscle spindle, Reflexes, CPG, Swallowing) → การสึกและความผิดปกติ → TFO 3 ระยะ → สรุปวิเคราะห์กับดักข้อสอบจริง `Ans_57_Occlu` | **3 ภาพ** |
 
 ---
 
@@ -15,6 +35,26 @@
 | **Q36–Q39** (4 ข้อ) | อ.ณัฐกานต์ โหสิริลักษณ์ | `11_Occlusal_Variation_Problems` | ปานกลาง (Case-based: tooth loss, CH, dual bite) → Ch.04 |
 | **Q40–Q55** (16 ข้อ) | อ.ชูเกียรติ วชิรลาภไพฑูรย์ (หมายเหตุ DTMU57: ออกโดย อ.สุนีแทน) | `12_Concepts_Occlusion_Chookiat`, `13_Occlusal_Morphology_Determinants`, `14_Trauma_from_Occlusion` | **สูงมาก** (เน้น Directional Rules, Bennett, Spee, TFO stages) → Ch.03 & Ch.04 |
 | **Q56–Q59** (4 ข้อ) | อ.นามรัฐ ชัชชญานนท์ | `03_Oral_Topography` | ปานกลาง (Dempster 1963, Tongue thrust, Functional cusp) → Ch.01 |
+
+### แผนที่บูรณาการคลังข้อสอบฝึกหัด (`Quiz_Assignment_24_2` ทั้ง 13 ชุด & `Practice_Questions_SelfMade`)
+
+> หมายเหตุ: ไฟล์ `Practice_Questions_SelfMade.txt` รวมโจทย์ทั้ง 13 กลุ่ม (65 ข้อไม่ซ้ำ; ครึ่งหลังของไฟล์เป็นชุดข้อความซ้ำของครึ่งแรก) เราได้คัดกรองและสอดแทรกแนวคิด-จุดหลอกครบทุกกลุ่มไว้ใน `ขั้นที่ 3` ของแต่ละบทแล้ว
+
+| กลุ่มรหัส | ประเด็นเด่นที่นำเข้าสู่สรุป | บทที่เชื่อมโยง |
+| :--- | :--- | :--- |
+| **`001–008`** | Anterior jig (Lucia's jig 5–10 นาที), Deglutition apnea/cardiac sphincter, **Closure Stoppers vs Equalizers (`Stopper < Equalizer`)**, ประโยชน์ OJ/OB, Sagittal Stage I rotation | Ch.01, Ch.02, Ch.03, Ch.04 |
+| **`009–016`** | Canine สึก → Group function (แรงเฉือนฟันหลังเพิ่ม), FOA ชน guiding cusp, Opening Stage 1 vs 2, Facebow 3 จุด → Horizontal plane, Proclination vs Spacing vs Crossbite | Ch.01, Ch.02, Ch.03 |
+| **`017–024`** | ICP anterior ต่อ CR, Arbitrary facebow = average axis, Type I muscle + spindle เฉพาะ jaw-closing + mono/poly-synaptic, Class I–IV/Arcon-only, Normal OB < 50% | Ch.01, Ch.02, Ch.04 |
+| **`025–032`** | เสียฟันน้ำนมก่อนกำหนด → Mesial shift, Non-arcon เปลี่ยนมุม condylar เมื่อเพิ่ม VD, Cusp-Fossa ลดสึกยอด cusp, Anterior ref = vertical orientation, Masseter Type I > II | Ch.01, Ch.02, Ch.03, Ch.04 |
+| **`033–040`** | OB vs Deep bite/CD/Class II/MLT ต่อ cusp height, ตั้ง condylar inclination ต่ำ → cusp เตี้ย, Abfraction wedge (ย้ำข้อถกเถียง), Rotation ใน inferior cavity, Cusp-Fossa ลด food impaction | Ch.01, Ch.03, Ch.04 |
+| **`041–048`** | Earbow (EAM) vs Snow (ผิวหนัง condyle), Supporting/Guiding/FOA, Cross-arch + Cross-tooth = Bilateral balanced, Abfraction ที่ buccal premolar, Semi-adj ปรับ Bennett ได้ | Ch.02, Ch.03, Ch.04 |
+| **`049–056`** | Large vs Small articulator (arc of closure), Flossing ไม่ใช่ปัจจัยเรียงฟัน, Left lateral pterygoid เกร็ง (Terminal hinge อยู่ sagittal!), **Indirect vs Direct mounting**, CD balanced contact | Ch.01, Ch.02, Ch.03 |
+| **`057–064`** | Mutually protected (หลังป้องหน้าใน ICP), Canine ซ้ายสึก → Frontal Left border แบน, **Cupping = Erosion**, Medial wall ห่าง condyle → cusp เตี้ย/groove กว้าง, Parafunctional duration/frequency | Ch.01, Ch.03, Ch.04 |
+| **`065–073`** | Working condyle Bennett movement, **Condylar guidance = TMJ ทั้งระบบ vs Guiding element = fossa/eminence**, VD ต่ำ → guiding incline ชนเร็ว, ลิ้น-ปากสมดุล (55 หลุด 10–12 ปี), 3rd ref varies | Ch.01, Ch.02, Ch.03 |
+| **`074–082`** | เสีย 45 → 46 mesial drift เป็น Class III molar, Clinical rest position (2 mm protrusive / 1–3 mm open), Tripodization ใน CR = optimum, Semi-adj ICD กว้างกว่า, Kinematic = 3D dynamic | Ch.01, Ch.02, Ch.03, Ch.04 |
+| **`001i–010i`** | กัดลิ้น → Nociceptive jaw-opening pathway, เสีย 46 → 16 supraeruption, Thumb sucking → Class II + proclined upper incisors, Posselt 2 รูป (CR ≠ ICP), Canine guidance 3 ข้อได้เปรียบ | Ch.01, Ch.03, Ch.04 |
+| **`011i–020i`** | Open bite + OJ → ไม่มี anterior guidance, Sphere of Monson (10 cm sphere ≠ Bonwill triangle), Plunger cusp → แก้ A+B, **Group A Type I typo alert**, Kinematic + Class IV | Ch.01, Ch.02, Ch.03, Ch.04 |
+| **`021i–030i`** | Primary vs Secondary TFO healing, เสียฟันน้ำนม → distal shift mesially ขวางฟันแท้, Full-mouth rehab + 2 mm slide → ใช้ CR, Hanau's Quint 5 ปัจจัย, Class II → ซี่ 45 ถอยไปใกล้ 16 | Ch.01, Ch.02, Ch.03, Ch.04 |
 
 ---
 
@@ -95,11 +135,13 @@ flowchart TD
 | **Freedom-in-centric (Long centric)** | **0.5–1.0 mm** (A-P และ lateral เล็กน้อย ที่ VD เดิม) | `12_Concepts` (Schuyler/PMS) |
 | **Occlusal table width** | **50–60%** ของ total B-L width | `03_Oral_Topography` |
 | **Functional : Non-functional cusp area** | **≈ 2 : 1** (FOA ≈ **1 mm**) | `03_Oral_Topography` |
-| **Normal Overjet / Overbite** | OJ **2–3 mm**; OB **1/3–1/2** ของความสูงฟันล่าง (~20–33%; Deep bite **> 50%**) | `03_Oral_Topography`, `08_Type_of_Occ` |
+| **Normal Overjet / Overbite** | OJ **2–3 mm**; OB **1/3–1/2** ของความสูงฟันล่าง (~20–33%; **< 50%** ปกติ, **> 50% = Deep bite**) | `03_Oral_Topography`, `08_Type_of_Occ` |
 | **Bonwill triangle / Sphere of Monson** | ด้านเท่า **10 cm** (4 in) / รัศมี **10 cm** (**4 inches**) | `03_Oral_Topography`, `12_Concepts` |
+| **Exfoliation timing (ฟัน 55 / E บน)** | อายุปกติ **10–12 ปี** (ถ้าหลุด 7 ขวบ = เร็วไป → 16 mesial shift) | `Quiz 065–073` |
 | **Mean value articulator (Class II)** | ICD **7–10 cm**; fixed condylar track **30°–40°**; fixed incisal guidance **10°–15°** | `04_Articulator_2026` |
 | **Bergstrom point / Beyron point** | Bergstrom: **10 mm ant** + **7 mm below** FH; Beyron: **13 mm** จากหลัง tragus บน tragus-canthus line | `06_Facebow_2025` |
 | **Whip Mix / SAM anterior ref** | **Nasion − 23 mm** (Hanau ใช้ **Orbitale**) | `06_Facebow_2025` |
+| **Anterior jig (Lucia's jig) duration** | ใส่ **5–10 นาที** เพื่อสลาย muscle engram ก่อนบันทึก CR | `07_Jaw_Relation_Record`, `Quiz 001–008` |
 | **Eccentric check bite range** | ทำที่ระยะ **4–5 mm** จาก centric เพื่อความแม่นยำสูงสุด | `07_Jaw_Relation_Record` |
 | **Hanau's formula (Non-arcon)** | `L = (H / 8) + 12` (H = protrusive condylar angle, L = Bennett angle) | `07_Jaw_Relation_Record` |
 | **Protrusive incisal path inclination** | **45°–65°** (มักชันกว่า sagittal condylar guidance **5°–10°**) | `13_Determinants` |
@@ -108,7 +150,7 @@ flowchart TD
 | **Functional vs Parafunctional force** | Chewing **0.3–0.5 sec** (**17.5 min/day**), **8–60 N/mm²** vs Bruxism **2.7–66 sec**, **1000 N/mm²** | `14_TFO` |
 | **Normal human chewing frequency** | **0.5–5 cycles/sec** (Sherrington chain reflex = 33/sec → ผิด!) | `10_Neurophysiology` |
 | **Motor unit innervation ratio** | Temporalis **1:936**, Masseter **1:640** | `10_Neurophysiology` |
-| **Swallowing duration** | Stage 1+2 ≈ **1 sec**; Stage 3 (Esophageal) ≈ **6–7 sec** | `10_Neurophysiology` |
+| **Swallowing duration** | Stage 1+2 ≈ **1 sec**; Stage 3 (Esophageal, ผ่าน **cardiac sphincter**) ≈ **6–7 sec** | `10_Neurophysiology` |
 
 ---
 

@@ -4,7 +4,7 @@
   "monogram": "ER",
   "title": "Ergonomics in Dentistry",
   "subtitle": "Performance Logic, BHOP, Clock Positions, Four-Handed Dentistry, Mirror, Handpiece, Burs, Dental Unit & Finger Rest Control",
-  "description": "สรุปเข้ม DTID223 Ergonomics in Dental Practice ครบทั้ง 11 หัวข้อบรรยายและปฏิบัติการ (Ergonomics, Performance Logic, Posture & Four-Handed Dentistry, Stress/MPS, Mouth Mirror, Handpiece, Dental Bur, Finger Posture, Finger Rest Control, Dental Unit และ Periodontal Scaling Ergonomics) พร้อมข้อมูลจากภาพสไลด์จริง 02_Performance_Logic และ 03_Posture ตารางมุม/ตำแหน่งนาฬิกา แผนภาพ Mermaid และวิเคราะห์แนวข้อสอบ Ans_57_Ergo ครบทั้งอัตนัยและปรนัย",
+  "description": "สรุปเข้ม DTID223 Ergonomics in Dental Practice แบบงอกเงยความรู้ทีละขั้น (ขั้นที่ 1–3) ครบทั้ง 11 หัวข้อบรรยายและปฏิบัติการ พร้อมผสานไฟล์กู้คืนใหม่ 06_Handpiece_Handout_AjKomsan (57 หน้า) และ 08_Finger_Posture_Slides (.ppt 38 บล็อก) คัดสรรภาพสไลด์จริง 14 ภาพ (WebP) วางคู่จุดชี้สำคัญ ตารางมุม/ตำแหน่งนาฬิกา แผนภาพ Mermaid และวิเคราะห์แนวข้อสอบ Ans_57_Ergo ครบทั้งอัตนัยและปรนัย",
   "year": "Year 2",
   "term": "Term 2 (Midterm)",
   "accentHue": 142,
@@ -38,7 +38,7 @@
   "docOverrides": {
     "master-guide.md": {
       "id": "master-guide",
-      "shortTitle": "Master Guide (แผนที่หลัก, Cheat-Sheet & Ans_57_Ergo)",
+      "shortTitle": "Master Guide (แผนผังเรียน, Cheat-Sheet & Ans_57_Ergo)",
       "group": "Core Overview",
       "badge": "MAIN",
       "order": 1

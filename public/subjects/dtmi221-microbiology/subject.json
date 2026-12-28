@@ -4,7 +4,7 @@
   "monogram": "MB",
   "title": "Medical Microbiology (Midterm)",
   "subtitle": "Bacterial Structure & Genetics, Gram-Positive Cocci, Spore Formers, Gram-Negative/TB, Enterics, HAI & Lab ID",
-  "description": "สรุปเข้ม DTMI221 Fundamental of Medical Microbiology (Midterm ปี 2 เทอม 2) ครอบคลุม Lectures 01–06 และ 08–13 (พร้อมไฟล์ Noted จริงของ Staphylococcus และ Enteric Bacteria), ปฏิบัติการ Lab 01–06 ครบทุก Biochemical Test Matrix, แผนภาพ Master Bacterial Identification Algorithm และวิเคราะห์จุดออกสอบจริงจากแนวข้อสอบ DTMU57 (หมายเหตุ: Lecture 7 Host-pathogen interaction เป็นไฟล์ Placeholder ที่ต้องล็อกอิน Moodle ใน Drive จึงไม่เดาเนื้อหาที่ไม่มีต้นฉบับ)",
+  "description": "สรุปเข้มแบบงอกเงยความรู้ DTMI221 Fundamental of Medical Microbiology (Midterm ปี 2 เทอม 2) ครอบคลุม Lectures 01–06 และ 08–13 (พร้อมไฟล์ Noted จริงของ Staphylococcus และ Enteric Bacteria), ปฏิบัติการ Lab 01–06 ครบทุก Biochemical Test Matrix พร้อมภาพสไลด์และแผ่นตาราง Lab 06 จริง 15 ภาพ, แผนภาพ Master Bacterial Identification Algorithm, การเชื่อมโยง Case Study เฉพาะส่วนที่เกี่ยวข้องกับแบคทีเรีย Midterm (หมายเหตุ: Case Study S. schenckii และ Quiz Case เป็นหัวข้อเชื้อรา Final) และวิเคราะห์จุดออกสอบจริงจากแนวข้อสอบ DTMU57 (หมายเหตุ: Lecture 7 Host-pathogen interaction เป็นไฟล์ Placeholder ที่ต้องล็อกอิน Moodle ใน Drive จึงไม่เดาเนื้อหาที่ไม่มีต้นฉบับ)",
   "year": "Year 2",
   "term": "Term 2 (Midterm)",
   "accentHue": 118,
@@ -23,6 +23,7 @@
     "Hospital-Acquired Infection",
     "Lab Identification",
     "IMViC",
+    "TSI",
     "DTMU57"
   ],
   "groupOrder": [

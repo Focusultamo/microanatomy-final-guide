@@ -1,5 +1,5 @@
-const CACHE_NAME = 'highyield-hub-v10';
-const MAX_MEDIA_CACHE_ITEMS = 120;
+const CACHE_NAME = 'highyield-hub-v11';
+const MAX_MEDIA_CACHE_ITEMS = 350;
 
 async function trimCache(cacheName, maxItems = MAX_MEDIA_CACHE_ITEMS) {
   const cache = await caches.open(cacheName);

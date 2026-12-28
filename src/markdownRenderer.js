@@ -514,16 +514,73 @@ export async function hydrateRenderedArticle(container, theme, callbacks = {}) {
     );
   }
 
-  // 5. Make article images lazy + async + zoomable
+  // 5. Make article images lazy + async + zoomable, wrapped in Figure Cards and side-by-side visual pairs
+  const PAIR_LEAD_RE = /^(?:คำอธิบาย|ชี้จุด|อ่านภาพ|ดูภาพ|จุดสังเกตในภาพ|ไล่ดูในภาพ|วิเคราะห์ภาพ|step-by-step)/i;
   const imgs = Array.from(container.querySelectorAll('img')).filter(
-    (img) => !img.closest('.carousel-widget')
+    (img) => !img.closest('.carousel-widget') && !img.closest('.flashcard-deck-slot')
   );
   for (const img of imgs) {
     img.loading = 'lazy';
     img.decoding = 'async';
-    img.addEventListener('click', () => {
-      callbacks.onZoomImage?.({ src: img.src, caption: img.alt || fallbackCaption });
-    });
+    const captionText = img.alt || fallbackCaption;
+    const openZoom = () => {
+      callbacks.onZoomImage?.({ src: img.src, caption: captionText });
+    };
+    img.addEventListener('click', openZoom);
+
+    const parent = img.parentElement;
+    if (parent && parent.tagName === 'P') {
+      const onlyThisImg = Array.from(parent.childNodes).every(
+        (node) => node === img || (node.nodeType === 3 && !node.textContent.trim())
+      );
+      if (onlyThisImg) {
+        const fig = document.createElement('figure');
+        fig.className = 'study-figure';
+
+        const mediaWrap = document.createElement('div');
+        mediaWrap.className = 'study-figure-media';
+        mediaWrap.appendChild(img);
+
+        const figCap = document.createElement('figcaption');
+        figCap.className = 'study-figcaption';
+        const capSpan = document.createElement('span');
+        capSpan.className = 'study-figcaption-text';
+        capSpan.textContent = captionText;
+        const zoomBtn = document.createElement('button');
+        zoomBtn.type = 'button';
+        zoomBtn.className = 'study-fig-zoom';
+        zoomBtn.setAttribute('aria-label', 'ขยายภาพเต็มจอ');
+        zoomBtn.textContent = 'ขยายภาพ';
+        zoomBtn.addEventListener('click', openZoom);
+        figCap.appendChild(capSpan);
+        figCap.appendChild(zoomBtn);
+
+        fig.appendChild(mediaWrap);
+        fig.appendChild(figCap);
+        parent.replaceWith(fig);
+
+        // Smart Side-by-Side Pairing with immediate walkthrough caption + optional list
+        const nextEl = fig.nextElementSibling;
+        if (nextEl && nextEl.tagName === 'P' && PAIR_LEAD_RE.test(nextEl.textContent.trim())) {
+          const pairSection = document.createElement('section');
+          pairSection.className = 'visual-pair';
+          const notesWrap = document.createElement('div');
+          notesWrap.className = 'visual-pair-notes';
+
+          fig.parentNode.insertBefore(pairSection, fig);
+          pairSection.appendChild(fig);
+          pairSection.appendChild(notesWrap);
+
+          nextEl.classList.add('visual-pair-title');
+          const afterLead = nextEl.nextElementSibling;
+          notesWrap.appendChild(nextEl);
+
+          if (afterLead && (afterLead.tagName === 'UL' || afterLead.tagName === 'OL')) {
+            notesWrap.appendChild(afterLead);
+          }
+        }
+      }
+    }
   }
 
   // 6. Build TOC headings synchronously & notify immediately
@@ -532,6 +589,9 @@ export async function hydrateRenderedArticle(container, theme, callbacks = {}) {
   const tocItems = [];
   headings.forEach((h, index) => {
     const raw = h.textContent.trim();
+    if (h.tagName === 'H3' && /^(?:ขั้นที่|Step\s)/i.test(raw)) {
+      h.classList.add('step-heading');
+    }
     const slug = slugifyHeading(raw) || `section-${index + 1}`;
     let unique = slug;
     let suffix = 2;
