@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "sync": "node scripts/sync-content.mjs && node scripts/build-registry.mjs",
+    "sync": "node scripts/build-registry.mjs",
     "registry": "node scripts/build-registry.mjs",
     "optimize:images": "python3 scripts/optimize-images.py",
     "subject:list": "node scripts/manage-subject.mjs list",
@@ -23,5 +23,10 @@
     "katex": "^0.19.1",
     "marked": "^18.4.0",
     "mermaid": "^12.4.1"
+  },
+  "overrides": {
+    "mermaid": {
+      "katex": "$katex"
+    }
   }
 }
