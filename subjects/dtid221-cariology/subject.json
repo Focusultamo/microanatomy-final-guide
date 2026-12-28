@@ -1,0 +1,75 @@
+{
+  "slug": "dtid221-cariology",
+  "code": "DTID221",
+  "monogram": "CR",
+  "title": "Cariology",
+  "subtitle": "Foundations, Mineralized Tissues, Saliva, Demin/Remin, Oral Microbes, Immunology, Diet, Histopathology, Risk Assessment, Labs & Seminars",
+  "description": "สรุปเข้ม DTID221 Cariology I แบบทีละขั้นงอกเงยความรู้ ครบทั้ง 24 แหล่งข้อมูล (Lecture 01 Intro + Lecture 02–11 + 5 รายงานแล็บ + 6 สัมมนา Cario Seminar + เฉลยเจาะลึก Ans_57_Cario 60 ปรนัย / 3 อัตนัย + Quiz_Lab_Cario_I ทั้ง 5 ชุด) พร้อมภาพสไลด์จริง 14 ภาพประกอบคำอธิบายชี้จุดควบคู่",
+  "year": "Year 2",
+  "term": "Term 2 (Midterm)",
+  "accentHue": 174,
+  "defaultDoc": "master-guide",
+  "tags": [
+    "DTID221",
+    "DTIP226",
+    "Cariology",
+    "Mineralized Tissues",
+    "Saliva",
+    "AQP5",
+    "Demineralization",
+    "Remineralization",
+    "Fluoride",
+    "Oral Microbiology",
+    "Streptococcus mutans",
+    "Immunology",
+    "Diet",
+    "Glycemic Index",
+    "Xylitol",
+    "Histopathology",
+    "Caries Risk Assessment",
+    "Snyder Test",
+    "Cariogram",
+    "Lab Reports",
+    "Seminars"
+  ],
+  "groupOrder": [
+    "Core Overview",
+    "High-Yield Lectures"
+  ],
+  "folderGroups": {
+    "chapters": "High-Yield Lectures"
+  },
+  "docOverrides": {
+    "master-guide.md": {
+      "id": "master-guide",
+      "shortTitle": "Master Guide (แผนที่โรคฟันผุ & เช็กลิสต์ข้อสอบ)",
+      "group": "Core Overview",
+      "badge": "MAIN",
+      "order": 1
+    },
+    "chapters/01_Mineralized_Tissues_Saliva_and_Demin_Remin.md": {
+      "id": "ch01_Mineral_Saliva_Demin",
+      "shortTitle": "Mineralized Tissues, Saliva & Demin/Remin",
+      "badge": "01",
+      "order": 1
+    },
+    "chapters/02_Oral_Microbiology_Immunology_and_Diet_in_Caries.md": {
+      "id": "ch02_Microbes_Immuno_Diet",
+      "shortTitle": "Oral Microbiology, Immunology & Diet",
+      "badge": "02",
+      "order": 2
+    },
+    "chapters/03_Caries_Histopathology_and_Risk_Assessment.md": {
+      "id": "ch03_Histo_Risk_Exams",
+      "shortTitle": "Histopathology, Risk Tests & Past Exams",
+      "badge": "03",
+      "order": 3
+    }
+  },
+  "quickLinks": [
+    { "label": "Master Guide", "docId": "master-guide" },
+    { "label": "Mineralized & Saliva", "docId": "ch01_Mineral_Saliva_Demin" },
+    { "label": "Microbes & Diet", "docId": "ch02_Microbes_Immuno_Diet" },
+    { "label": "Histo, Risk & Exams", "docId": "ch03_Histo_Risk_Exams" }
+  ]
+}
