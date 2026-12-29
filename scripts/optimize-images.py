@@ -2,7 +2,7 @@ from pathlib import Path
 import re
 from PIL import Image
 
-SUBJECTS_DIR = Path('/home/antigravity/microanatomy_final/web_reader/public/subjects')
+SUBJECTS_DIR = Path(__file__).resolve().parent.parent / 'public' / 'subjects'
 RASTER_EXTS = {'.png', '.jpg', '.jpeg'}
 IMG_REF_RE = re.compile(r'([A-Za-z0-9_./-]+)\.(?:png|jpe?g)\b', re.IGNORECASE)
 

@@ -86,7 +86,6 @@ export default defineConfig({
     allowedHosts: true,
     fs: {
       strict: false,
-      allow: ['/home/antigravity/microanatomy_final'],
     },
   },
   preview: {
